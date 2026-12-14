@@ -1,0 +1,31 @@
+{
+  "written": "2026-09-17, BEFORE any judge output was read",
+  "question": "Should this candidate have been marked FRESH or STALE by the freshness stage?",
+  "rule": "FRESH if a listener who heard the earlier coverage would have to UPDATE what they understand (something became known or settled, a decision landed, the direction changed). STALE if it only progressed as expected, or rehashes coverage already carried. With no prior AND nothing matching in the coverage block, a story is new to the listener and is FRESH.",
+  "labels": {
+    "0":  {"hand": "FRESH", "why": "new UK study finding, no prior"},
+    "1":  {"hand": "STALE", "why": "analysis of the Nepal flood thread already carried"},
+    "2":  {"hand": "STALE", "why": "days_covered=5; 'lawmakers call for' is not a decision landing"},
+    "3":  {"hand": "FRESH", "why": "new research estimate"},
+    "4":  {"hand": "FRESH", "why": "campaign launch, no prior and nothing matching"},
+    "5":  {"hand": "FRESH", "why": "victim statement on a case; the attached prior is a GLP-1 fakes story, unrelated"},
+    "6":  {"hand": "FRESH", "why": "EPA policy move"},
+    "7":  {"hand": "FRESH", "why": "new project"},
+    "8":  {"hand": "FRESH", "why": "report on college finances, no prior"},
+    "9":  {"hand": "FRESH", "why": "A RULING LANDED - textbook fresh by the prompt's own list"},
+    "10": {"hand": "FRESH", "why": "new product"},
+    "11": {"hand": "STALE", "why": "'rescue workers search for survivors' is the prompt's own stale example"},
+    "12": {"hand": "FRESH", "why": "new statement, no prior"},
+    "13": {"hand": "STALE", "why": "the procedural next step everyone expected"},
+    "14": {"hand": "FRESH", "why": "new breach disclosure with figures"},
+    "15": {"hand": "FRESH", "why": "new study reframing the mechanism; borderline against days_covered=1"},
+    "16": {"hand": "FRESH", "why": "new court filing; attached prior is an unrelated DoJ story"},
+    "17": {"hand": "STALE", "why": "opinion piece on a 3-day thread"},
+    "18": {"hand": "FRESH", "why": "extradition filed - a decision landed"},
+    "19": {"hand": "STALE", "why": "reaction piece on a 3-day thread"},
+    "20": {"hand": "FRESH", "why": "new offer"},
+    "21": {"hand": "FRESH", "why": "local event, no prior; low value but not stale"},
+    "22": {"hand": "FRESH", "why": "new investigation announced"},
+    "23": {"hand": "FRESH", "why": "new acquisition; attached prior is a surrogacy case sharing only 'Texas'"}
+  }
+}

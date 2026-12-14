@@ -1,0 +1,324 @@
+services:
+  llm:
+    image: ghcr.io/ggml-org/llama.cpp:server
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./llm-models:/models:ro
+    command:
+      - "-m"
+      - "/models/${LLM_MODEL_FILE:-gemma-4-26B-A4B-it-qat-UD-Q4_K_XL.gguf}"
+      - "--host"
+      - "0.0.0.0"
+      - "--port"
+      - "8080"
+      - "-t"
+      - "6"
+      - "-tb"
+      - "12"
+      # Prefill batch sizes. Raising these to 4096/2048 was MEASURED on
+      # 2026-09-15 and changed prefill not at all (~45 tok/s either way), so
+      # they stay at the values the rest of the tuning was done against.
+      - "-b"
+      - "2048"
+      - "-ub"
+      - "512"
+      - "-c"
+      - "32768"
+      - "--flash-attn"
+      - "on"
+      - "--cache-type-k"
+      - "q8_0"
+      - "--cache-type-v"
+      - "q8_0"
+      - "--load-mode"
+      - "mmap+mlock"
+      # Measured 2026-09-15: dropping to 1 slot does NOT restore cross-batch
+      # prefix caching (cached_tokens stayed at 1), so the two slots are not the
+      # reason the instruction prefix is re-prefilled. Left at 2.
+      - "--parallel"
+      - "2"
+      - "--cont-batching"
+      - "--metrics"
+    # Pin to performance cores. These values are one machine-specific example;
+    # adjust or remove for your CPU topology.
+    # Intel hybrid example: 0-11 = P-cores (6 physical with HT: siblings 0-1, 2-3,
+    # 4-5, 6-7, 8-9, 10-11), 12-15 = E-cores. The even CPUs are one logical
+    # thread per physical core, so -t 6 gives decode an uncontended core each
+    # while the freed HT siblings absorb other containers' load; -tb 12 keeps
+    # prefill at full width over the same 6 cores. Decode is bandwidth-bound -
+    # measured 2026-09-22 in docs/experiments/2026-09-22-scheduler-affinity.md.
+    # Remove this line if your system has fewer than 12 logical cores.
+    cpuset: "0,2,4,6,8,10"
+    cap_add:
+      - IPC_LOCK
+    ulimits:
+      memlock:
+        soft: -1
+        hard: -1
+    restart: unless-stopped
+    # memory: total RAM limit. memswap_limit: RAM+swap combined.
+    # Setting equal disables swap for this container. Size both for your host
+    # and model; this value is a machine-specific example.
+    mem_limit: 64G
+    memswap_limit: 64G
+    healthcheck:
+      test: ["CMD-SHELL", "curl -sf http://localhost:8080/health || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 30
+      start_period: 120s
+
+  # Embeddings, served locally and always available.
+  #
+  # The cosine prior-gate pre-filter was first pointed at the M5, which is a
+  # LAPTOP: measured unreachable from every layer at 07:00 on 2026-09-16, and
+  # the morning pipeline runs 00:15-06:15. An M5-only pre-filter therefore
+  # no-ops during exactly the runs that matter and silently buys nothing.
+  #
+  # Same model and quant as the M5 (Qwen3-Embedding-4B Q4_K_M, 2560 dims) so
+  # the measured 0.58 threshold transfers without recalibration.
+  embed:
+    image: ghcr.io/ggml-org/llama.cpp:server
+    container_name: podbrief-embed-1
+    restart: unless-stopped
+    volumes:
+      - ./llm-models:/models:ro
+    command:
+      - "-m"
+      - "/models/Qwen3-Embedding-4B-Q4_K_M.gguf"
+      - "--host"
+      - "0.0.0.0"
+      - "--port"
+      - "8090"
+      - "--embeddings"
+      - "-t"
+      - "4"
+      # 8192 was a guess and it cost a run: a 1200-pair calibration OOM-KILLED
+      # this container partway through (docker `oom` event, then `die`, then
+      # `start`), and llama.cpp answers 503 "loading model" while it reloads - so
+      # 752 of 1200 pairs came back as errors and the run was void. Our inputs
+      # are title + 300 chars of summary, ~100 tokens; nothing here needs 8K.
+      - "-c"
+      - "4096"
+      # ONE SLOT. The kill was a CONSTRAINT_MEMCG OOM at 11:27:22 UTC on
+      # 2026-09-16 (anon-rss 8.0 GiB + file-rss 2.3 GiB against an 8 GiB limit)
+      # while the host had ~70 GB free - a container-limit problem, not a
+      # machine-sizing one. Raising the ceiling only moves the cliff: at 16 GiB
+      # with 4 slots this still sat at 7.49 GiB under an ordinary batch.
+      #
+      # llama.cpp defaults to `n_slots = 4`, and the startup line reads
+      # `n_slots = 4, n_ctx_slot = 4096, kv_unified = 'true'` - so each slot got
+      # the FULL 4096 context, not -c divided among them. Four unified-KV slots
+      # is where the 8 GiB of anon went.
+      #
+      # Nothing here wants the concurrency: the prior gate embeds one request at
+      # a time, so extra slots only queue. Same finding as the main LLM, where
+      # two workers measured 0.94x - `--parallel` helps when the bottleneck is
+      # latency, not when the cores are saturated, and -t 4 on 4 E-cores is
+      # saturated.
+      - "--parallel"
+      - "1"
+      # Pinned rather than left to the auto-clamp. With --embeddings the server
+      # logs "setting n_batch = n_ubatch = 512 to avoid assertion failure" and
+      # silently overrides them, so the effective values were already 512/512.
+      # Stating them keeps the memory profile from moving under a version bump.
+      - "-b"
+      - "512"
+      - "-ub"
+      - "512"
+      - "--pooling"
+      - "last"
+    # E-CORES ONLY in this machine-specific example. The host has 6 P-cores
+    # (threads 0-11, where the LLM is pinned by `cpuset: "0-11"`) and 4 E-cores.
+    # Adjust the cpuset for your CPU topology. The prior gate runs DURING the
+    # pipeline, so an unpinned embedder competes with Gemma for the exact cores
+    # Gemma is bottlenecked on.
+    cpuset: "12-15"
+    # The cgroup counts PAGE CACHE from the mmap'd model against this limit, so
+    # the ceiling has to sit well above the 2.4GB of weights. It idled at 2.8G
+    # and still died at 8G under sustained load. Size this for your host; the
+    # measured machine had 65G available.
+    mem_limit: 16G
+    memswap_limit: 16G
+    # The IMAGE ships `curl -f http://localhost:8080/health`, hardcoded to 8080,
+    # and we serve 8090 - so the built-in check could NEVER pass and the
+    # container sat permanently "unhealthy". A health signal that is always red
+    # cannot report a real outage, which is the same defect class as a deploy
+    # gate that fails open.
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8090/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 120s
+
+  podbrief:
+    build: .
+    ports:
+      - "5124:5124"
+    # Xvfb gives Chromium a real display: DataDome serves its challenge to both
+    # of playwright's headless modes but passes a headed browser (measured
+    # 2026-09-30). Plain Xvfb, not xvfb-run - xvfb-run needs xauth, which the
+    # slim image does not ship, and the container crash-loops without it. The
+    # rm clears the stale lock Xvfb leaves in the container's /tmp across
+    # restarts, which otherwise makes every subsequent launch refuse :99.
+    # If Xvfb ever fails the browser path just falls back to headless and then
+    # to the pre-browser behaviour; nothing else uses the display.
+    command: sh -c "rm -f /tmp/.X99-lock /tmp/.X11-unix/X99; Xvfb :99 -screen 0 1280x800x24 & exec python app.py"
+    volumes:
+      - ./data:/app/data
+      # Mounted so an experiment survives a container recreate. Every rebuild
+      # was silently wiping docker cp'd scripts mid-run, which killed the
+      # overnight chain twice.
+      - ./scripts:/app/scripts:ro
+      - ./secrets:/app/secrets:ro
+      - ./templates:/app/templates:ro
+      - ./static:/app/static:ro
+      - ./app.py:/app/app.py:ro
+      - ./routes:/app/routes:ro
+      - ./config.py:/app/config.py:ro
+      - ./config:/app/config:ro
+      - ./pipeline:/app/pipeline:ro
+      - ./models:/app/models:ro
+      - ./sources:/app/sources:ro
+    environment:
+      - LLM_PROVIDER=${LLM_PROVIDER:-llamacpp}
+      # Bearer for the read-only MCP server. Unset means the endpoint refuses
+      # every request, so a missing token cannot silently publish the DB.
+      - MCP_BEARER_TOKEN=${MCP_BEARER_TOKEN:-}
+      # NYT Top Stories - entity tags only, never article text.
+      - NYT_API_KEY=${NYT_API_KEY:-}
+      # Dedicated topic-routing call after the scorer batch. Measured +12.7pp
+      # routing accuracy (18 of 19 disagreements, independent judge) and 1
+      # niche-into-technology widening against the combined prompt's 10 - but
+      # it costs a full re-prefill, ~96s a batch, about +49% on scoring,
+      # because the cached shape it was designed for breaks the scorer.
+      # "1" enables; anything else disables.
+      # OFF as of 2026-09-16, and the case is STRONGER than first written.
+      #
+      # I originally recorded that it "works - reclassification fell from ~30% to
+      # 22.2% the day it was enabled". That comparison was wrong: 22.2% was a
+      # PARTIAL day measured mid-evening against full days. The completed figure
+      # for 09-16 is 25.9%, and the rate without the stage ranges 25.6-32.4%
+      # across 09-11..09-15. The day after it was disabled reads 22.6%. So the
+      # day-to-day variation swamps any effect and **the benefit is not
+      # established**, while the cost is:
+      #
+      #   09-15 stage off   pool 1477   79 calls   395 min scoring
+      #   09-16 stage on    pool 1306  126 calls   530 min scoring   (+34% on a
+      #                                                              12% SMALLER pool)
+      #
+      # That is ~90 min on the afternoon run, which shipped 2h11m late (EP420,
+      # 431 min against a slot that allows ~350). With it off the existing
+      # schedule fits: user 1 finishes ~17:37 for an 18:30 slot and user 2 ~21:10
+      # for 21:30.
+      #
+      # What it bought is a routing refinement, and the harmful direction -
+      # niche topics draining into their generic parent, which is what put
+      # Phoronix content in user 2's feed - is already blocked by GENERIC_PARENT
+      # for free. Re-enable when it is cheaper: its batch size is pinned to the
+      # scorer's 20 for no reason, and its instruction block is ~44% of each
+      # call, so batching 60 at a time would cut the overhead substantially.
+      - SCORER_TOPIC_STAGE=${SCORER_TOPIC_STAGE:-0}
+      # Local embeddings. The M5 is a laptop and is asleep during the morning
+      # runs, so the pre-filter must not depend on it.
+      # DEFAULTS TO EMPTY, which means the cosine pre-filter is OFF and the
+      # prior gate runs LLM-only. This used to default to http://embed:8090,
+      # which would have silently enabled the pre-filter on the next recreate of
+      # this container - measured at +93% cost per pair (5.70s embed on the
+      # E-cores + 0.26 x 3.40s verify, against the gate's own 3.40s ledger
+      # figure) while losing 9.8% of real CONTINUES links. Set it deliberately,
+      # and only against a stack whose threshold has been calibrated - see
+      # docs/experiments/2026-09-15-embedding-prior-gate.md.
+      - EMBED_BASE_URL=${EMBED_BASE_URL:-}
+      # Guardian open platform, free non-commercial. Five full-text Guardian
+      # sources are SKIPPED without this - deliberately not counted as a fetch
+      # failure, so the only trace is a log line. Note that putting it in .env
+      # alone does nothing: compose whitelists env vars explicitly, so a var
+      # missing from THIS list never reaches the container however it is set.
+      - GUARDIAN_API_KEY=${GUARDIAN_API_KEY:-}
+      - LLAMACPP_BASE_URL=http://llm:8080
+      # Faster task model for DSPy evaluation (M5 Max on the LAN, same
+      # weights as production). Probed at run start; falls back to the
+      # llm service above when the laptop is asleep or off-network.
+      - DSPY_TASK_LM_BASE_URL=${DSPY_TASK_LM_BASE_URL:-}
+      # M5 pre-run pool screen (pipeline/m5_screen.py). OPTIONAL by design:
+      # the M5 is a laptop that is not guaranteed on the LAN, so an unset or
+      # unreachable endpoint means no screen - never a blocked run. Same
+      # comma-separated failover convention as DSPY_TASK_LM_BASE_URL; all
+      # judging uses the authenticated llama.cpp endpoint (:9931), never the
+      # unauthenticated Ollama port.
+      - M5_BASE_URL=${M5_BASE_URL:-}
+      # Local-news geography: the near-town ring, deal-eligible regions, and
+      # the prose descriptions the scorer/judge prompts route "local" against.
+      # See pipeline/geo_scope.py - unset means every town-level story faces
+      # the stricter far-town bar, a safe default for a new install.
+      - PODBRIEF_NEAR_TOWNS=${PODBRIEF_NEAR_TOWNS:-}
+      - PODBRIEF_DEAL_REGIONS=${PODBRIEF_DEAL_REGIONS:-}
+      - PODBRIEF_HOME_AREA=${PODBRIEF_HOME_AREA:-}
+      - PODBRIEF_LOCAL_REGION=${PODBRIEF_LOCAL_REGION:-}
+      - M5_SCREEN=${M5_SCREEN:-1}
+      - M5_API_KEY=${M5_API_KEY:-}
+      # TTS provider: kokoro (local, offline floor) | edge (free Microsoft
+      # Edge neural voices via edge-tts) | gemini (paid, ~$0.90/audio-hour,
+      # needs GEMINI_API_KEY). Any remote failure falls back to Kokoro per
+      # segment, so a broken endpoint can never cost an episode.
+      - TTS_BACKEND=${TTS_BACKEND:-edge}
+      - EDGE_VOICE=${EDGE_VOICE:-en-US-AvaNeural}
+      - EDGE_RATE=${EDGE_RATE:-+0%}
+      - EDGE_PITCH=${EDGE_PITCH:-+0Hz}
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+      - GEMINI_TTS_MODEL=${GEMINI_TTS_MODEL:-gemini-2.5-flash-tts}
+      - GEMINI_TTS_VOICE=${GEMINI_TTS_VOICE:-Kore}
+      # Local judge (Qwen 3.8 27B via Ollama). Falls back to the Anthropic
+      # judge automatically when the laptop is not reachable.
+      - DSPY_JUDGE_BASE_URL=${DSPY_JUDGE_BASE_URL:-}
+      - DSPY_JUDGE_MODEL=${DSPY_JUDGE_MODEL:-qwen3.8:27b-mlx}
+      - DSPY_PROPOSER=${DSPY_PROPOSER:-}
+      - OLLAMA_BASE_URL=${OLLAMA_BASE_URL:-http://ollama:11434}
+      - LLM_MODEL=${LLM_MODEL:-gemma-4-26b-a4b}
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-}
+      - OPENAI_API_KEY=${OPENAI_API_KEY:-}
+      - FLASK_SECRET_KEY=${FLASK_SECRET_KEY:-podbrief-change-me}
+      - FLASK_PORT=5124
+      - PYTHONUNBUFFERED=1
+      - MALLOC_ARENA_MAX=4
+      - DAILY_GENERATION_HOUR=${DAILY_GENERATION_HOUR:-10}
+      - DAILY_GENERATION_MINUTE=${DAILY_GENERATION_MINUTE:-15}
+      - SPOTIFY_CLIENT_ID=${SPOTIFY_CLIENT_ID:-}
+      - SPOTIFY_CLIENT_SECRET=${SPOTIFY_CLIENT_SECRET:-}
+      - SPOTIFY_REDIRECT_URI=${SPOTIFY_REDIRECT_URI:-}
+      # Continuous shared enrichment: fetch + LLM-score every N minutes so listener
+      # runs find the pool already enriched. "0" disables. Ticks never start while
+      # a run is pending/running and yield between batches when one is due.
+      - SHARED_ENRICHMENT=${SHARED_ENRICHMENT:-1}
+      - ENRICH_INTERVAL_MIN=${ENRICH_INTERVAL_MIN:-30}
+      # The Xvfb display `command` starts above - headed Chromium needs it
+      # because DataDome passes headed browsers and challenges headless ones.
+      - DISPLAY=:99
+    depends_on:
+      llm:
+        condition: service_healthy
+    restart: unless-stopped
+    # Machine-specific memory ceiling; adjust for the host.
+    mem_limit: 32G
+    memswap_limit: 32G
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:5124/api/users')"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+
+  tunnel:
+    image: cloudflare/cloudflared:latest
+    command: tunnel --no-autoupdate --config /config/tunnel.yml run
+    volumes:
+      - ./cloudflare/tunnel.yml:/config/tunnel.yml:ro
+      - ./cloudflare/credentials:/etc/cloudflared:ro
+    depends_on:
+      podbrief:
+        condition: service_healthy
+    restart: unless-stopped
+    profiles:
+      - tunnel

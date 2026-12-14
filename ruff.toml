@@ -1,0 +1,17 @@
+line-length = 150
+
+[lint]
+# F = Pyflakes (unused imports, undefined names - real bugs)
+# E9 = Runtime errors (syntax errors, etc)
+# W6 = Deprecated features
+select = ["F", "E9", "W6"]
+
+# Ignore unused imports in __init__.py files (re-exports)
+# Ignore F401 in files that use conditional/lazy imports heavily
+per-file-ignores = {"__init__.py" = ["F401"], "models/db.py" = ["F401"], "app.py" = ["F401", "E402"]}
+
+# Don't check generated/data files
+exclude = ["data/", "llm-models/", "static/dist/", ".venv/", "venv/"]
+
+[format]
+quote-style = "double"

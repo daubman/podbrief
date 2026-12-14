@@ -1,0 +1,3352 @@
+[
+  {
+    "variant": "15 minute citie",
+    "canonical": "15 minute city",
+    "case_sensitive": false
+  },
+  {
+    "variant": "1malaysia development berhad",
+    "canonical": "1mdb scandal",
+    "case_sensitive": false
+  },
+  {
+    "variant": "2026 emmy awards",
+    "canonical": "2026 primetime emmys",
+    "case_sensitive": false
+  },
+  {
+    "variant": "2026 primetime emmy awards",
+    "canonical": "2026 primetime emmys",
+    "case_sensitive": false
+  },
+  {
+    "variant": "3d printers",
+    "canonical": "3d printer",
+    "case_sensitive": false
+  },
+  {
+    "variant": "46 countrie",
+    "canonical": "46 country",
+    "case_sensitive": false
+  },
+  {
+    "variant": "a.i.",
+    "canonical": "ai",
+    "case_sensitive": false
+  },
+  {
+    "variant": "a350-900",
+    "canonical": "a350",
+    "case_sensitive": false
+  },
+  {
+    "variant": "aa admirals' club",
+    "canonical": "american airlines",
+    "case_sensitive": false
+  },
+  {
+    "variant": "aadvantage",
+    "canonical": "american airlines",
+    "case_sensitive": false
+  },
+  {
+    "variant": "aadvantage executive card",
+    "canonical": "american airlines",
+    "case_sensitive": false
+  },
+  {
+    "variant": "aadvantage executive mastercard",
+    "canonical": "american airlines",
+    "case_sensitive": false
+  },
+  {
+    "variant": "acting attorney general blanche",
+    "canonical": "todd blanche",
+    "case_sensitive": false
+  },
+  {
+    "variant": "agrivoltaic",
+    "canonical": "agrivoltaics",
+    "case_sensitive": false
+  },
+  {
+    "variant": "ai agent",
+    "canonical": "ai agents",
+    "case_sensitive": false
+  },
+  {
+    "variant": "ai companie",
+    "canonical": "ai company",
+    "case_sensitive": false
+  },
+  {
+    "variant": "ai data center",
+    "canonical": "ai data centers",
+    "case_sensitive": false
+  },
+  {
+    "variant": "ai firm",
+    "canonical": "ai firms",
+    "case_sensitive": false
+  },
+  {
+    "variant": "ai security institute",
+    "canonical": "aisi",
+    "case_sensitive": false
+  },
+  {
+    "variant": "ai-generated artist",
+    "canonical": "ai artists",
+    "case_sensitive": false
+  },
+  {
+    "variant": "al qaeda",
+    "canonical": "al qaida",
+    "case_sensitive": false
+  },
+  {
+    "variant": "al-qaida",
+    "canonical": "al qaida",
+    "case_sensitive": false
+  },
+  {
+    "variant": "alabama attorney general's office",
+    "canonical": "alabama attorney general",
+    "case_sensitive": false
+  },
+  {
+    "variant": "alaska atmos rewards",
+    "canonical": "alaska airlines",
+    "case_sensitive": false
+  },
+  {
+    "variant": "alexandria ocasio-cortez",
+    "canonical": "aoc",
+    "case_sensitive": false
+  },
+  {
+    "variant": "alibaba cloud",
+    "canonical": "alibaba",
+    "case_sensitive": false
+  },
+  {
+    "variant": "altman",
+    "canonical": "altman",
+    "case_sensitive": false
+  },
+  {
+    "variant": "alzheimer's dementia",
+    "canonical": "alzheimer's disease",
+    "case_sensitive": false
+  },
+  {
+    "variant": "amazon prime",
+    "canonical": "amazon",
+    "case_sensitive": false
+  },
+  {
+    "variant": "amazon web services",
+    "canonical": "aws",
+    "case_sensitive": false
+  },
+  {
+    "variant": "amazon web services inc",
+    "canonical": "aws",
+    "case_sensitive": false
+  },
+  {
+    "variant": "amazon.com",
+    "canonical": "amazon",
+    "case_sensitive": false
+  },
+  {
+    "variant": "american",
+    "canonical": "americans",
+    "case_sensitive": false
+  },
+  {
+    "variant": "american aadvantage",
+    "canonical": "american airlines",
+    "case_sensitive": false
+  },
+  {
+    "variant": "american express",
+    "canonical": "amex",
+    "case_sensitive": false
+  },
+  {
+    "variant": "amsterdam schiphol airport",
+    "canonical": "schiphol",
+    "case_sensitive": false
+  },
+  {
+    "variant": "animal storie",
+    "canonical": "animal story",
+    "case_sensitive": false
+  },
+  {
+    "variant": "anthony albanese",
+    "canonical": "albanese",
+    "case_sensitive": false
+  },
+  {
+    "variant": "anthony fauci",
+    "canonical": "fauci",
+    "case_sensitive": false
+  },
+  {
+    "variant": "anthony j. kazmierczak",
+    "canonical": "anthony kazmierczak",
+    "case_sensitive": false
+  },
+  {
+    "variant": "anthropic pbc",
+    "canonical": "anthropic",
+    "case_sensitive": false
+  },
+  {
+    "variant": "ap-norc poll",
+    "canonical": "ap norc",
+    "case_sensitive": false
+  },
+  {
+    "variant": "app store policie",
+    "canonical": "app store policy",
+    "case_sensitive": false
+  },
+  {
+    "variant": "apple ceo cook",
+    "canonical": "tim cook",
+    "case_sensitive": false
+  },
+  {
+    "variant": "apple ceo tim cook",
+    "canonical": "tim cook",
+    "case_sensitive": false
+  },
+  {
+    "variant": "apple inc.",
+    "canonical": "apple",
+    "case_sensitive": false
+  },
+  {
+    "variant": "aquarium accessorie",
+    "canonical": "aquarium accessory",
+    "case_sensitive": false
+  },
+  {
+    "variant": "archer",
+    "canonical": "archer aviation",
+    "case_sensitive": false
+  },
+  {
+    "variant": "artificial intelligence",
+    "canonical": "ai",
+    "case_sensitive": false
+  },
+  {
+    "variant": "artist companie",
+    "canonical": "artist company",
+    "case_sensitive": false
+  },
+  {
+    "variant": "asheville, n.c.",
+    "canonical": "asheville",
+    "case_sensitive": false
+  },
+  {
+    "variant": "astra zeneca",
+    "canonical": "astrazeneca",
+    "case_sensitive": false
+  },
+  {
+    "variant": "atmos rewards",
+    "canonical": "alaska airlines",
+    "case_sensitive": false
+  },
+  {
+    "variant": "authentication vulnerabilitie",
+    "canonical": "authentication vulnerability",
+    "case_sensitive": false
+  },
+  {
+    "variant": "avian specie",
+    "canonical": "avian species",
+    "case_sensitive": false
+  },
+  {
+    "variant": "barack obama",
+    "canonical": "obama",
+    "case_sensitive": false
+  },
+  {
+    "variant": "batterie",
+    "canonical": "battery",
+    "case_sensitive": false
+  },
+  {
+    "variant": "battery energy storage",
+    "canonical": "battery storage",
+    "case_sensitive": false
+  },
+  {
+    "variant": "battery energy storage facilitie",
+    "canonical": "battery energy storage facility",
+    "case_sensitive": false
+  },
+  {
+    "variant": "battery storage facility",
+    "canonical": "battery storage",
+    "case_sensitive": false
+  },
+  {
+    "variant": "battery storage systems",
+    "canonical": "battery storage",
+    "case_sensitive": false
+  },
+  {
+    "variant": "beatles",
+    "canonical": "the beatles",
+    "case_sensitive": false
+  },
+  {
+    "variant": "benjamin netanyahu",
+    "canonical": "netanyahu",
+    "case_sensitive": false
+  },
+  {
+    "variant": "bess",
+    "canonical": "battery storage",
+    "case_sensitive": false
+  },
+  {
+    "variant": "bhote koshi",
+    "canonical": "bhotekoshi river",
+    "case_sensitive": false
+  },
+  {
+    "variant": "biden administration",
+    "canonical": "biden",
+    "case_sensitive": false
+  },
+  {
+    "variant": "bilt cash",
+    "canonical": "bilt",
+    "case_sensitive": false
+  },
+  {
+    "variant": "bilt rewards",
+    "canonical": "bilt",
+    "case_sensitive": false
+  },
+  {
+    "variant": "bird specie",
+    "canonical": "bird species",
+    "case_sensitive": false
+  },
+  {
+    "variant": "bloomberg.com",
+    "canonical": "bloomberg",
+    "case_sensitive": false
+  },
+  {
+    "variant": "bolsonaro",
+    "canonical": "jair bolsonaro",
+    "case_sensitive": false
+  },
+  {
+    "variant": "boring company",
+    "canonical": "the boring company",
+    "case_sensitive": false
+  },
+  {
+    "variant": "boundarie",
+    "canonical": "boundary",
+    "case_sensitive": false
+  },
+  {
+    "variant": "bristol myers",
+    "canonical": "bristol myers squibb",
+    "case_sensitive": false
+  },
+  {
+    "variant": "bristol-myers squibb",
+    "canonical": "bristol myers squibb",
+    "case_sensitive": false
+  },
+  {
+    "variant": "britain",
+    "canonical": "united kingdom",
+    "case_sensitive": false
+  },
+  {
+    "variant": "bronx",
+    "canonical": "the bronx",
+    "case_sensitive": false
+  },
+  {
+    "variant": "business entitie",
+    "canonical": "business entity",
+    "case_sensitive": false
+  },
+  {
+    "variant": "c.i.a.",
+    "canonical": "cia",
+    "case_sensitive": false
+  },
+  {
+    "variant": "california lawmakers",
+    "canonical": "california legislature",
+    "case_sensitive": false
+  },
+  {
+    "variant": "ccsa",
+    "canonical": "coalition for community solar access",
+    "case_sensitive": false
+  },
+  {
+    "variant": "centers for disease control",
+    "canonical": "cdc",
+    "case_sensitive": false
+  },
+  {
+    "variant": "chairman warsh",
+    "canonical": "warsh",
+    "case_sensitive": false
+  },
+  {
+    "variant": "chase sapphire preferred",
+    "canonical": "chase sapphire",
+    "case_sensitive": false
+  },
+  {
+    "variant": "chase sapphire reserve",
+    "canonical": "chase sapphire",
+    "case_sensitive": false
+  },
+  {
+    "variant": "chevron texaco",
+    "canonical": "chevron",
+    "case_sensitive": false
+  },
+  {
+    "variant": "chicago o'hare international airport",
+    "canonical": "chicago o'hare",
+    "case_sensitive": false
+  },
+  {
+    "variant": "child care subsidie",
+    "canonical": "child care subsidy",
+    "case_sensitive": false
+  },
+  {
+    "variant": "CHIP",
+    "canonical": "chip (program)",
+    "case_sensitive": true
+  },
+  {
+    "variant": "citi thankyou",
+    "canonical": "citi",
+    "case_sensitive": false
+  },
+  {
+    "variant": "citibank",
+    "canonical": "citi",
+    "case_sensitive": false
+  },
+  {
+    "variant": "citigroup",
+    "canonical": "citi",
+    "case_sensitive": false
+  },
+  {
+    "variant": "civil libertie",
+    "canonical": "civil liberty",
+    "case_sensitive": false
+  },
+  {
+    "variant": "civilian casualtie",
+    "canonical": "civilian casualty",
+    "case_sensitive": false
+  },
+  {
+    "variant": "climate policie",
+    "canonical": "climate policy",
+    "case_sensitive": false
+  },
+  {
+    "variant": "coastal communitie",
+    "canonical": "coastal community",
+    "case_sensitive": false
+  },
+  {
+    "variant": "commerce department",
+    "canonical": "department of commerce",
+    "case_sensitive": false
+  },
+  {
+    "variant": "commoditie",
+    "canonical": "commodity",
+    "case_sensitive": false
+  },
+  {
+    "variant": "communication technologie",
+    "canonical": "communication technology",
+    "case_sensitive": false
+  },
+  {
+    "variant": "community storie",
+    "canonical": "community story",
+    "case_sensitive": false
+  },
+  {
+    "variant": "computer accessorie",
+    "canonical": "computer accessory",
+    "case_sensitive": false
+  },
+  {
+    "variant": "computing facilitie",
+    "canonical": "computing facility",
+    "case_sensitive": false
+  },
+  {
+    "variant": "congo",
+    "canonical": "drc",
+    "case_sensitive": false
+  },
+  {
+    "variant": "conifer specie",
+    "canonical": "conifer species",
+    "case_sensitive": false
+  },
+  {
+    "variant": "conspiracy theorie",
+    "canonical": "conspiracy theory",
+    "case_sensitive": false
+  },
+  {
+    "variant": "consumer studie",
+    "canonical": "consumer study",
+    "case_sensitive": false
+  },
+  {
+    "variant": "costco.com",
+    "canonical": "costco",
+    "case_sensitive": false
+  },
+  {
+    "variant": "crab specie",
+    "canonical": "crab species",
+    "case_sensitive": false
+  },
+  {
+    "variant": "credit card",
+    "canonical": "credit cards",
+    "case_sensitive": false
+  },
+  {
+    "variant": "credit card companie",
+    "canonical": "credit card company",
+    "case_sensitive": false
+  },
+  {
+    "variant": "crimson",
+    "canonical": "the crimson",
+    "case_sensitive": false
+  },
+  {
+    "variant": "crown prince mohammed bin salman",
+    "canonical": "mbs",
+    "case_sensitive": false
+  },
+  {
+    "variant": "crypto",
+    "canonical": "crypto.com",
+    "case_sensitive": false
+  },
+  {
+    "variant": "cves",
+    "canonical": "cve",
+    "case_sensitive": false
+  },
+  {
+    "variant": "cybersecurity vulnerabilitie",
+    "canonical": "cybersecurity vulnerability",
+    "case_sensitive": false
+  },
+  {
+    "variant": "dead bodie",
+    "canonical": "dead body",
+    "case_sensitive": false
+  },
+  {
+    "variant": "defense companie",
+    "canonical": "defense company",
+    "case_sensitive": false
+  },
+  {
+    "variant": "defense department",
+    "canonical": "department of defense",
+    "case_sensitive": false
+  },
+  {
+    "variant": "defense secretary hegseth",
+    "canonical": "pete hegseth",
+    "case_sensitive": false
+  },
+  {
+    "variant": "democratic national committee",
+    "canonical": "dnc",
+    "case_sensitive": false
+  },
+  {
+    "variant": "democratic republic of the congo",
+    "canonical": "drc",
+    "case_sensitive": false
+  },
+  {
+    "variant": "department of homeland security",
+    "canonical": "dhs",
+    "case_sensitive": false
+  },
+  {
+    "variant": "department of justice",
+    "canonical": "doj",
+    "case_sensitive": false
+  },
+  {
+    "variant": "department of labor",
+    "canonical": "labor department",
+    "case_sensitive": false
+  },
+  {
+    "variant": "department of state",
+    "canonical": "state department",
+    "case_sensitive": false
+  },
+  {
+    "variant": "designer protein therapie",
+    "canonical": "designer protein therapy",
+    "case_sensitive": false
+  },
+  {
+    "variant": "developing countrie",
+    "canonical": "developing country",
+    "case_sensitive": false
+  },
+  {
+    "variant": "digital boundarie",
+    "canonical": "digital boundary",
+    "case_sensitive": false
+  },
+  {
+    "variant": "digital health communitie",
+    "canonical": "digital health community",
+    "case_sensitive": false
+  },
+  {
+    "variant": "displaced familie",
+    "canonical": "displaced family",
+    "case_sensitive": false
+  },
+  {
+    "variant": "distant galaxie",
+    "canonical": "distant galaxy",
+    "case_sensitive": false
+  },
+  {
+    "variant": "donald j trump",
+    "canonical": "trump",
+    "case_sensitive": false
+  },
+  {
+    "variant": "donald j. trump",
+    "canonical": "trump",
+    "case_sensitive": false
+  },
+  {
+    "variant": "donald trump",
+    "canonical": "trump",
+    "case_sensitive": false
+  },
+  {
+    "variant": "dover port",
+    "canonical": "port of dover",
+    "case_sensitive": false
+  },
+  {
+    "variant": "dr congo",
+    "canonical": "drc",
+    "case_sensitive": false
+  },
+  {
+    "variant": "dr fauci",
+    "canonical": "fauci",
+    "case_sensitive": false
+  },
+  {
+    "variant": "dr. fauci",
+    "canonical": "fauci",
+    "case_sensitive": false
+  },
+  {
+    "variant": "duane \"keffe d\" davis",
+    "canonical": "duane davis",
+    "case_sensitive": false
+  },
+  {
+    "variant": "e.u.",
+    "canonical": "eu",
+    "case_sensitive": false
+  },
+  {
+    "variant": "education department",
+    "canonical": "department of education",
+    "case_sensitive": false
+  },
+  {
+    "variant": "electric utilitie",
+    "canonical": "electric utility",
+    "case_sensitive": false
+  },
+  {
+    "variant": "electric vehicle batterie",
+    "canonical": "electric vehicle battery",
+    "case_sensitive": false
+  },
+  {
+    "variant": "electronic",
+    "canonical": "electronics",
+    "case_sensitive": false
+  },
+  {
+    "variant": "endangered specie",
+    "canonical": "endangered species",
+    "case_sensitive": false
+  },
+  {
+    "variant": "energy and utilitie",
+    "canonical": "energy and utility",
+    "case_sensitive": false
+  },
+  {
+    "variant": "energy companie",
+    "canonical": "energy company",
+    "case_sensitive": false
+  },
+  {
+    "variant": "energy department",
+    "canonical": "department of energy",
+    "case_sensitive": false
+  },
+  {
+    "variant": "energy subsidie",
+    "canonical": "energy subsidy",
+    "case_sensitive": false
+  },
+  {
+    "variant": "engagement strategie",
+    "canonical": "engagement strategy",
+    "case_sensitive": false
+  },
+  {
+    "variant": "environmental protection agency",
+    "canonical": "epa",
+    "case_sensitive": false
+  },
+  {
+    "variant": "esther perel",
+    "canonical": "perel",
+    "case_sensitive": false
+  },
+  {
+    "variant": "etfs",
+    "canonical": "etf",
+    "case_sensitive": false
+  },
+  {
+    "variant": "european commission president",
+    "canonical": "von der leyen",
+    "case_sensitive": false
+  },
+  {
+    "variant": "european union",
+    "canonical": "eu",
+    "case_sensitive": false
+  },
+  {
+    "variant": "evan spiegel",
+    "canonical": "spiegel",
+    "case_sensitive": false
+  },
+  {
+    "variant": "exotic specie",
+    "canonical": "exotic species",
+    "case_sensitive": false
+  },
+  {
+    "variant": "familial hypercholesterolaemia",
+    "canonical": "familial hypercholesterolemia",
+    "case_sensitive": false
+  },
+  {
+    "variant": "fed chair warsh",
+    "canonical": "warsh",
+    "case_sensitive": false
+  },
+  {
+    "variant": "federal agencie",
+    "canonical": "federal agency",
+    "case_sensitive": false
+  },
+  {
+    "variant": "federal bureau of investigation",
+    "canonical": "fbi",
+    "case_sensitive": false
+  },
+  {
+    "variant": "federal reserve",
+    "canonical": "fed",
+    "case_sensitive": false
+  },
+  {
+    "variant": "federal trade commission",
+    "canonical": "ftc",
+    "case_sensitive": false
+  },
+  {
+    "variant": "fh gene therapy",
+    "canonical": "familial hypercholesterolemia",
+    "case_sensitive": false
+  },
+  {
+    "variant": "Fifa",
+    "canonical": "fifa",
+    "case_sensitive": false
+  },
+  {
+    "variant": "fifa president infantino",
+    "canonical": "infantino",
+    "case_sensitive": false
+  },
+  {
+    "variant": "film studie",
+    "canonical": "film study",
+    "case_sensitive": false
+  },
+  {
+    "variant": "finance ministry",
+    "canonical": "ministry of finance",
+    "case_sensitive": false
+  },
+  {
+    "variant": "firefox.com",
+    "canonical": "firefox",
+    "case_sensitive": false
+  },
+  {
+    "variant": "fish specie",
+    "canonical": "fish species",
+    "case_sensitive": false
+  },
+  {
+    "variant": "flow batterie",
+    "canonical": "flow battery",
+    "case_sensitive": false
+  },
+  {
+    "variant": "food and drug administration",
+    "canonical": "fda",
+    "case_sensitive": false
+  },
+  {
+    "variant": "fuel subsidie",
+    "canonical": "fuel subsidy",
+    "case_sensitive": false
+  },
+  {
+    "variant": "galaxie",
+    "canonical": "galaxy",
+    "case_sensitive": false
+  },
+  {
+    "variant": "gambia",
+    "canonical": "the gambia",
+    "case_sensitive": false
+  },
+  {
+    "variant": "gas condensate facilitie",
+    "canonical": "gas condensate facility",
+    "case_sensitive": false
+  },
+  {
+    "variant": "gaza strip",
+    "canonical": "gaza",
+    "case_sensitive": false
+  },
+  {
+    "variant": "gianni infantino",
+    "canonical": "infantino",
+    "case_sensitive": false
+  },
+  {
+    "variant": "gitlab.com",
+    "canonical": "gitlab",
+    "case_sensitive": false
+  },
+  {
+    "variant": "global citie",
+    "canonical": "global city",
+    "case_sensitive": false
+  },
+  {
+    "variant": "gov. newsom",
+    "canonical": "gavin newsom",
+    "case_sensitive": false
+  },
+  {
+    "variant": "government agencie",
+    "canonical": "government agency",
+    "case_sensitive": false
+  },
+  {
+    "variant": "governor abbott",
+    "canonical": "greg abbott",
+    "case_sensitive": false
+  },
+  {
+    "variant": "governor desantis",
+    "canonical": "desantis",
+    "case_sensitive": false
+  },
+  {
+    "variant": "governor newsom",
+    "canonical": "gavin newsom",
+    "case_sensitive": false
+  },
+  {
+    "variant": "gpus",
+    "canonical": "gpu",
+    "case_sensitive": false
+  },
+  {
+    "variant": "great britain",
+    "canonical": "united kingdom",
+    "case_sensitive": false
+  },
+  {
+    "variant": "green policie",
+    "canonical": "green policy",
+    "case_sensitive": false
+  },
+  {
+    "variant": "grid batterie",
+    "canonical": "grid battery",
+    "case_sensitive": false
+  },
+  {
+    "variant": "guardian",
+    "canonical": "the guardian",
+    "case_sensitive": false
+  },
+  {
+    "variant": "hardware companie",
+    "canonical": "hardware company",
+    "case_sensitive": false
+  },
+  {
+    "variant": "hardware vulnerabilitie",
+    "canonical": "hardware vulnerability",
+    "case_sensitive": false
+  },
+  {
+    "variant": "healthcare subsidie",
+    "canonical": "healthcare subsidy",
+    "case_sensitive": false
+  },
+  {
+    "variant": "hefh",
+    "canonical": "familial hypercholesterolemia",
+    "case_sensitive": false
+  },
+  {
+    "variant": "heterozygous familial hypercholesterolemia",
+    "canonical": "familial hypercholesterolemia",
+    "case_sensitive": false
+  },
+  {
+    "variant": "high income countrie",
+    "canonical": "high income country",
+    "case_sensitive": false
+  },
+  {
+    "variant": "higher income familie",
+    "canonical": "higher income family",
+    "case_sensitive": false
+  },
+  {
+    "variant": "home batterie",
+    "canonical": "home battery",
+    "case_sensitive": false
+  },
+  {
+    "variant": "hormuz",
+    "canonical": "strait of hormuz",
+    "case_sensitive": false
+  },
+  {
+    "variant": "hormuz strait",
+    "canonical": "strait of hormuz",
+    "case_sensitive": false
+  },
+  {
+    "variant": "houthis",
+    "canonical": "houthi",
+    "case_sensitive": false
+  },
+  {
+    "variant": "hurricanes",
+    "canonical": "hurricane",
+    "case_sensitive": false
+  },
+  {
+    "variant": "hyperfunction theorie",
+    "canonical": "hyperfunction theory",
+    "case_sensitive": false
+  },
+  {
+    "variant": "ICE",
+    "canonical": "ice (agency)",
+    "case_sensitive": true
+  },
+  {
+    "variant": "immigrant communitie",
+    "canonical": "immigrant community",
+    "case_sensitive": false
+  },
+  {
+    "variant": "immigrant familie",
+    "canonical": "immigrant family",
+    "case_sensitive": false
+  },
+  {
+    "variant": "immigration and customs enforcement",
+    "canonical": "ice (agency)",
+    "case_sensitive": false
+  },
+  {
+    "variant": "industrial and commercial bank of china",
+    "canonical": "industrial & commercial bank of china",
+    "case_sensitive": false
+  },
+  {
+    "variant": "industrial companie",
+    "canonical": "industrial company",
+    "case_sensitive": false
+  },
+  {
+    "variant": "industrialized countrie",
+    "canonical": "industrialized country",
+    "case_sensitive": false
+  },
+  {
+    "variant": "infrastructure companie",
+    "canonical": "infrastructure company",
+    "case_sensitive": false
+  },
+  {
+    "variant": "internal revenue service",
+    "canonical": "irs",
+    "case_sensitive": false
+  },
+  {
+    "variant": "international energy agency",
+    "canonical": "iea",
+    "case_sensitive": false
+  },
+  {
+    "variant": "invasive specie",
+    "canonical": "invasive species",
+    "case_sensitive": false
+  },
+  {
+    "variant": "investment strategie",
+    "canonical": "investment strategy",
+    "case_sensitive": false
+  },
+  {
+    "variant": "iran revolutionary guard corps",
+    "canonical": "irgc",
+    "case_sensitive": false
+  },
+  {
+    "variant": "islamic revolutionary guard corps",
+    "canonical": "irgc",
+    "case_sensitive": false
+  },
+  {
+    "variant": "jeffrey epstein",
+    "canonical": "epstein",
+    "case_sensitive": false
+  },
+  {
+    "variant": "joe biden",
+    "canonical": "biden",
+    "case_sensitive": false
+  },
+  {
+    "variant": "john f kennedy center for the performing arts",
+    "canonical": "kennedy center",
+    "case_sensitive": false
+  },
+  {
+    "variant": "john f. kennedy center for the performing arts",
+    "canonical": "kennedy center",
+    "case_sensitive": false
+  },
+  {
+    "variant": "joseph biden",
+    "canonical": "biden",
+    "case_sensitive": false
+  },
+  {
+    "variant": "josh kushner",
+    "canonical": "joshua kushner",
+    "case_sensitive": false
+  },
+  {
+    "variant": "jp morgan",
+    "canonical": "jpmorgan",
+    "case_sensitive": false
+  },
+  {
+    "variant": "jpmorgan chase",
+    "canonical": "jpmorgan",
+    "case_sensitive": false
+  },
+  {
+    "variant": "jpmorgan chase & co",
+    "canonical": "jpmorgan",
+    "case_sensitive": false
+  },
+  {
+    "variant": "justice ministry",
+    "canonical": "ministry of justice",
+    "case_sensitive": false
+  },
+  {
+    "variant": "justice sotomayor",
+    "canonical": "sotomayor",
+    "case_sensitive": false
+  },
+  {
+    "variant": "kamala harris",
+    "canonical": "kamala",
+    "case_sensitive": false
+  },
+  {
+    "variant": "kennedy, john f, center for the performing arts",
+    "canonical": "kennedy center",
+    "case_sensitive": false
+  },
+  {
+    "variant": "kevin warsh",
+    "canonical": "warsh",
+    "case_sensitive": false
+  },
+  {
+    "variant": "king charles",
+    "canonical": "king charles iii",
+    "case_sensitive": false
+  },
+  {
+    "variant": "king of the united kingdom charles iii",
+    "canonical": "king charles iii",
+    "case_sensitive": false
+  },
+  {
+    "variant": "kospi",
+    "canonical": "south korea",
+    "case_sensitive": false
+  },
+  {
+    "variant": "leonardo dicaprio",
+    "canonical": "dicaprio",
+    "case_sensitive": false
+  },
+  {
+    "variant": "lilly",
+    "canonical": "eli lilly",
+    "case_sensitive": false
+  },
+  {
+    "variant": "lithium ion batterie",
+    "canonical": "lithium ion battery",
+    "case_sensitive": false
+  },
+  {
+    "variant": "logistics companie",
+    "canonical": "logistics company",
+    "case_sensitive": false
+  },
+  {
+    "variant": "low income countrie",
+    "canonical": "low income country",
+    "case_sensitive": false
+  },
+  {
+    "variant": "low income familie",
+    "canonical": "low income family",
+    "case_sensitive": false
+  },
+  {
+    "variant": "luiz inacio lula da silva",
+    "canonical": "lula",
+    "case_sensitive": false
+  },
+  {
+    "variant": "luxury propertie",
+    "canonical": "luxury property",
+    "case_sensitive": false
+  },
+  {
+    "variant": "majorca",
+    "canonical": "mallorca",
+    "case_sensitive": false
+  },
+  {
+    "variant": "make america healthy again",
+    "canonical": "maha",
+    "case_sensitive": false
+  },
+  {
+    "variant": "marco rubio",
+    "canonical": "marco rubio",
+    "case_sensitive": false
+  },
+  {
+    "variant": "mark zuckerberg",
+    "canonical": "zuckerberg",
+    "case_sensitive": false
+  },
+  {
+    "variant": "master planned communitie",
+    "canonical": "master planned community",
+    "case_sensitive": false
+  },
+  {
+    "variant": "match.com",
+    "canonical": "match group",
+    "case_sensitive": false
+  },
+  {
+    "variant": "meta ceo zuckerberg",
+    "canonical": "zuckerberg",
+    "case_sensitive": false
+  },
+  {
+    "variant": "metabolic therapie",
+    "canonical": "metabolic therapy",
+    "case_sensitive": false
+  },
+  {
+    "variant": "microsoft ceo nadella",
+    "canonical": "nadella",
+    "case_sensitive": false
+  },
+  {
+    "variant": "midterm primarie",
+    "canonical": "midterm primary",
+    "case_sensitive": false
+  },
+  {
+    "variant": "migrant communitie",
+    "canonical": "migrant community",
+    "case_sensitive": false
+  },
+  {
+    "variant": "mobile accessorie",
+    "canonical": "mobile accessory",
+    "case_sensitive": false
+  },
+  {
+    "variant": "mohammed bin salman",
+    "canonical": "mbs",
+    "case_sensitive": false
+  },
+  {
+    "variant": "mortgage rate",
+    "canonical": "mortgage rates",
+    "case_sensitive": false
+  },
+  {
+    "variant": "music royaltie",
+    "canonical": "music royalty",
+    "case_sensitive": false
+  },
+  {
+    "variant": "musk",
+    "canonical": "elon musk",
+    "case_sensitive": false
+  },
+  {
+    "variant": "nasdaq 100",
+    "canonical": "nasdaq",
+    "case_sensitive": false
+  },
+  {
+    "variant": "nasdaq-100",
+    "canonical": "nasdaq",
+    "case_sensitive": false
+  },
+  {
+    "variant": "national institutes of health",
+    "canonical": "nih",
+    "case_sensitive": false
+  },
+  {
+    "variant": "national security agency",
+    "canonical": "nsa",
+    "case_sensitive": false
+  },
+  {
+    "variant": "native plant specie",
+    "canonical": "native plant species",
+    "case_sensitive": false
+  },
+  {
+    "variant": "naval familie",
+    "canonical": "naval family",
+    "case_sensitive": false
+  },
+  {
+    "variant": "new frog specie",
+    "canonical": "new frog species",
+    "case_sensitive": false
+  },
+  {
+    "variant": "new specie",
+    "canonical": "new species",
+    "case_sensitive": false
+  },
+  {
+    "variant": "nikolay mladenov",
+    "canonical": "mladenov",
+    "case_sensitive": false
+  },
+  {
+    "variant": "nims purja",
+    "canonical": "purja",
+    "case_sensitive": false
+  },
+  {
+    "variant": "nirmal purja",
+    "canonical": "purja",
+    "case_sensitive": false
+  },
+  {
+    "variant": "novo",
+    "canonical": "novo nordisk",
+    "case_sensitive": false
+  },
+  {
+    "variant": "o'hare international airport",
+    "canonical": "chicago o'hare",
+    "case_sensitive": false
+  },
+  {
+    "variant": "oil facilitie",
+    "canonical": "oil facility",
+    "case_sensitive": false
+  },
+  {
+    "variant": "oil price",
+    "canonical": "oil prices",
+    "case_sensitive": false
+  },
+  {
+    "variant": "omada access point",
+    "canonical": "tp link omada",
+    "case_sensitive": false
+  },
+  {
+    "variant": "omada cloud",
+    "canonical": "tp link omada",
+    "case_sensitive": false
+  },
+  {
+    "variant": "omada controller",
+    "canonical": "tp link omada",
+    "case_sensitive": false
+  },
+  {
+    "variant": "omada network",
+    "canonical": "tp link omada",
+    "case_sensitive": false
+  },
+  {
+    "variant": "omada networks",
+    "canonical": "tp link omada",
+    "case_sensitive": false
+  },
+  {
+    "variant": "omada router",
+    "canonical": "tp link omada",
+    "case_sensitive": false
+  },
+  {
+    "variant": "omada sdn",
+    "canonical": "tp link omada",
+    "case_sensitive": false
+  },
+  {
+    "variant": "omada switch",
+    "canonical": "tp link omada",
+    "case_sensitive": false
+  },
+  {
+    "variant": "omar abdi said",
+    "canonical": "omar abdi",
+    "case_sensitive": false
+  },
+  {
+    "variant": "omda",
+    "canonical": "omada health",
+    "case_sensitive": false
+  },
+  {
+    "variant": "online communitie",
+    "canonical": "online community",
+    "case_sensitive": false
+  },
+  {
+    "variant": "online travel agencie",
+    "canonical": "online travel agency",
+    "case_sensitive": false
+  },
+  {
+    "variant": "openai ceo altman",
+    "canonical": "altman",
+    "case_sensitive": false
+  },
+  {
+    "variant": "organic flow batterie",
+    "canonical": "organic flow battery",
+    "case_sensitive": false
+  },
+  {
+    "variant": "ovarie",
+    "canonical": "ovary",
+    "case_sensitive": false
+  },
+  {
+    "variant": "p&g",
+    "canonical": "procter & gamble",
+    "case_sensitive": false
+  },
+  {
+    "variant": "pacific gas and electric",
+    "canonical": "pacific gas & electric",
+    "case_sensitive": false
+  },
+  {
+    "variant": "palestinian",
+    "canonical": "palestinians",
+    "case_sensitive": false
+  },
+  {
+    "variant": "parenting subsidie",
+    "canonical": "parenting subsidy",
+    "case_sensitive": false
+  },
+  {
+    "variant": "pay as you go batterie",
+    "canonical": "pay as you go battery",
+    "case_sensitive": false
+  },
+  {
+    "variant": "peanut allergie",
+    "canonical": "peanut allergy",
+    "case_sensitive": false
+  },
+  {
+    "variant": "pedro s\u00e1nchez",
+    "canonical": "pedro sanchez",
+    "case_sensitive": false
+  },
+  {
+    "variant": "pet accessorie",
+    "canonical": "pet accessory",
+    "case_sensitive": false
+  },
+  {
+    "variant": "petrochemical companie",
+    "canonical": "petrochemical company",
+    "case_sensitive": false
+  },
+  {
+    "variant": "pharmaceutical companie",
+    "canonical": "pharmaceutical company",
+    "case_sensitive": false
+  },
+  {
+    "variant": "pharmaceutical subsidie",
+    "canonical": "pharmaceutical subsidy",
+    "case_sensitive": false
+  },
+  {
+    "variant": "physic",
+    "canonical": "physics",
+    "case_sensitive": false
+  },
+  {
+    "variant": "plant specie",
+    "canonical": "plant species",
+    "case_sensitive": false
+  },
+  {
+    "variant": "plastic companie",
+    "canonical": "plastic company",
+    "case_sensitive": false
+  },
+  {
+    "variant": "pm netanyahu",
+    "canonical": "netanyahu",
+    "case_sensitive": false
+  },
+  {
+    "variant": "pm sanchez",
+    "canonical": "pedro sanchez",
+    "case_sensitive": false
+  },
+  {
+    "variant": "political primarie",
+    "canonical": "political primary",
+    "case_sensitive": false
+  },
+  {
+    "variant": "polycystic ovarie",
+    "canonical": "polycystic ovary",
+    "case_sensitive": false
+  },
+  {
+    "variant": "port facilitie",
+    "canonical": "port facility",
+    "case_sensitive": false
+  },
+  {
+    "variant": "president biden",
+    "canonical": "biden",
+    "case_sensitive": false
+  },
+  {
+    "variant": "president bolsonaro",
+    "canonical": "jair bolsonaro",
+    "case_sensitive": false
+  },
+  {
+    "variant": "president donald trump",
+    "canonical": "trump",
+    "case_sensitive": false
+  },
+  {
+    "variant": "president lula",
+    "canonical": "lula",
+    "case_sensitive": false
+  },
+  {
+    "variant": "president putin",
+    "canonical": "putin",
+    "case_sensitive": false
+  },
+  {
+    "variant": "president trump",
+    "canonical": "trump",
+    "case_sensitive": false
+  },
+  {
+    "variant": "president zelensky",
+    "canonical": "zelensky",
+    "case_sensitive": false
+  },
+  {
+    "variant": "pricing strategie",
+    "canonical": "pricing strategy",
+    "case_sensitive": false
+  },
+  {
+    "variant": "primarie",
+    "canonical": "primary",
+    "case_sensitive": false
+  },
+  {
+    "variant": "prime minister netanyahu",
+    "canonical": "netanyahu",
+    "case_sensitive": false
+  },
+  {
+    "variant": "processor vulnerabilitie",
+    "canonical": "processor vulnerability",
+    "case_sensitive": false
+  },
+  {
+    "variant": "procter and gamble",
+    "canonical": "procter & gamble",
+    "case_sensitive": false
+  },
+  {
+    "variant": "railway facilitie",
+    "canonical": "railway facility",
+    "case_sensitive": false
+  },
+  {
+    "variant": "reactive oxygen specie",
+    "canonical": "reactive oxygen species",
+    "case_sensitive": false
+  },
+  {
+    "variant": "record companie",
+    "canonical": "record company",
+    "case_sensitive": false
+  },
+  {
+    "variant": "rejuvenation therapie",
+    "canonical": "rejuvenation therapy",
+    "case_sensitive": false
+  },
+  {
+    "variant": "rental propertie",
+    "canonical": "rental property",
+    "case_sensitive": false
+  },
+  {
+    "variant": "republican national committee",
+    "canonical": "rnc",
+    "case_sensitive": false
+  },
+  {
+    "variant": "repurposed ev batterie",
+    "canonical": "repurposed ev battery",
+    "case_sensitive": false
+  },
+  {
+    "variant": "rfk jr.",
+    "canonical": "rfk jr",
+    "case_sensitive": false
+  },
+  {
+    "variant": "robert f kennedy jr",
+    "canonical": "rfk jr",
+    "case_sensitive": false
+  },
+  {
+    "variant": "robert f. kennedy jr.",
+    "canonical": "rfk jr",
+    "case_sensitive": false
+  },
+  {
+    "variant": "robert f. kennedy junior",
+    "canonical": "rfk jr",
+    "case_sensitive": false
+  },
+  {
+    "variant": "robert kennedy jr",
+    "canonical": "rfk jr",
+    "case_sensitive": false
+  },
+  {
+    "variant": "rocky horror picture show",
+    "canonical": "the rocky horror picture show",
+    "case_sensitive": false
+  },
+  {
+    "variant": "ron desantis",
+    "canonical": "desantis",
+    "case_sensitive": false
+  },
+  {
+    "variant": "royaltie",
+    "canonical": "royalty",
+    "case_sensitive": false
+  },
+  {
+    "variant": "royalty familie",
+    "canonical": "royalty family",
+    "case_sensitive": false
+  },
+  {
+    "variant": "s&p 500",
+    "canonical": "sp500",
+    "case_sensitive": false
+  },
+  {
+    "variant": "s&p500",
+    "canonical": "sp500",
+    "case_sensitive": false
+  },
+  {
+    "variant": "satya nadella",
+    "canonical": "nadella",
+    "case_sensitive": false
+  },
+  {
+    "variant": "saudi crown prince",
+    "canonical": "mbs",
+    "case_sensitive": false
+  },
+  {
+    "variant": "saudi crown prince mbs",
+    "canonical": "mbs",
+    "case_sensitive": false
+  },
+  {
+    "variant": "schiphol airport",
+    "canonical": "schiphol",
+    "case_sensitive": false
+  },
+  {
+    "variant": "schiphol international airport",
+    "canonical": "schiphol",
+    "case_sensitive": false
+  },
+  {
+    "variant": "scott bessent",
+    "canonical": "bessent",
+    "case_sensitive": false
+  },
+  {
+    "variant": "seattle times",
+    "canonical": "the seattle times",
+    "case_sensitive": false
+  },
+  {
+    "variant": "SEC",
+    "canonical": "sec (agency)",
+    "case_sensitive": true
+  },
+  {
+    "variant": "secretary rubio",
+    "canonical": "marco rubio",
+    "case_sensitive": false
+  },
+  {
+    "variant": "securities and exchange commission",
+    "canonical": "sec (agency)",
+    "case_sensitive": false
+  },
+  {
+    "variant": "security vulnerabilitie",
+    "canonical": "security vulnerability",
+    "case_sensitive": false
+  },
+  {
+    "variant": "sen. collins",
+    "canonical": "susan collins",
+    "case_sensitive": false
+  },
+  {
+    "variant": "senator collins",
+    "canonical": "susan collins",
+    "case_sensitive": false
+  },
+  {
+    "variant": "senator rubio",
+    "canonical": "marco rubio",
+    "case_sensitive": false
+  },
+  {
+    "variant": "sensory based therapie",
+    "canonical": "sensory based therapy",
+    "case_sensitive": false
+  },
+  {
+    "variant": "short storie",
+    "canonical": "short story",
+    "case_sensitive": false
+  },
+  {
+    "variant": "six countrie",
+    "canonical": "six country",
+    "case_sensitive": false
+  },
+  {
+    "variant": "SNAP",
+    "canonical": "snap (program)",
+    "case_sensitive": true
+  },
+  {
+    "variant": "snap ceo spiegel",
+    "canonical": "spiegel",
+    "case_sensitive": false
+  },
+  {
+    "variant": "social media companie",
+    "canonical": "social media company",
+    "case_sensitive": false
+  },
+  {
+    "variant": "sodium ion batterie",
+    "canonical": "sodium ion battery",
+    "case_sensitive": false
+  },
+  {
+    "variant": "software categorie",
+    "canonical": "software category",
+    "case_sensitive": false
+  },
+  {
+    "variant": "software companie",
+    "canonical": "software company",
+    "case_sensitive": false
+  },
+  {
+    "variant": "software vulnerabilitie",
+    "canonical": "software vulnerability",
+    "case_sensitive": false
+  },
+  {
+    "variant": "solar and battery storage",
+    "canonical": "battery storage",
+    "case_sensitive": false
+  },
+  {
+    "variant": "solar energy industrie",
+    "canonical": "solar energy industry",
+    "case_sensitive": false
+  },
+  {
+    "variant": "solid state batterie",
+    "canonical": "solid state battery",
+    "case_sensitive": false
+  },
+  {
+    "variant": "sonia sotomayor",
+    "canonical": "sotomayor",
+    "case_sensitive": false
+  },
+  {
+    "variant": "southern poverty law center",
+    "canonical": "splc",
+    "case_sensitive": false
+  },
+  {
+    "variant": "spacexai",
+    "canonical": "xai",
+    "case_sensitive": false
+  },
+  {
+    "variant": "sponge specie",
+    "canonical": "sponge species",
+    "case_sensitive": false
+  },
+  {
+    "variant": "sports injurie",
+    "canonical": "sports injury",
+    "case_sensitive": false
+  },
+  {
+    "variant": "spy agencie",
+    "canonical": "spy agency",
+    "case_sensitive": false
+  },
+  {
+    "variant": "stadium subsidie",
+    "canonical": "stadium subsidy",
+    "case_sensitive": false
+  },
+  {
+    "variant": "stem cell therapie",
+    "canonical": "stem cell therapy",
+    "case_sensitive": false
+  },
+  {
+    "variant": "streaming royaltie",
+    "canonical": "streaming royalty",
+    "case_sensitive": false
+  },
+  {
+    "variant": "subsidie",
+    "canonical": "subsidy",
+    "case_sensitive": false
+  },
+  {
+    "variant": "summit plant communitie",
+    "canonical": "summit plant community",
+    "case_sensitive": false
+  },
+  {
+    "variant": "supplemental nutrition assistance program",
+    "canonical": "snap (program)",
+    "case_sensitive": false
+  },
+  {
+    "variant": "supreme court",
+    "canonical": "scotus",
+    "case_sensitive": false
+  },
+  {
+    "variant": "suu kyi",
+    "canonical": "aung san suu kyi",
+    "case_sensitive": false
+  },
+  {
+    "variant": "system utilitie",
+    "canonical": "system utility",
+    "case_sensitive": false
+  },
+  {
+    "variant": "tech companie",
+    "canonical": "tech company",
+    "case_sensitive": false
+  },
+  {
+    "variant": "technology companie",
+    "canonical": "technology company",
+    "case_sensitive": false
+  },
+  {
+    "variant": "technology history",
+    "canonical": "history of technology",
+    "case_sensitive": false
+  },
+  {
+    "variant": "tenni",
+    "canonical": "tennis",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the associated press",
+    "canonical": "associated press",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the australian national university",
+    "canonical": "australian national university",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the black hole",
+    "canonical": "black hole",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the bolt",
+    "canonical": "bolt",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the boston globe",
+    "canonical": "boston globe",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the cdc",
+    "canonical": "cdc",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the cia",
+    "canonical": "cia",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the clay mathematics institute",
+    "canonical": "clay mathematics institute",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the dhs",
+    "canonical": "dhs",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the dnc",
+    "canonical": "dnc",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the doj",
+    "canonical": "doj",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the duchess of sussex",
+    "canonical": "duchess of sussex",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the economist",
+    "canonical": "economist",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the epa",
+    "canonical": "epa",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the eu",
+    "canonical": "eu",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the fbi",
+    "canonical": "fbi",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the fda",
+    "canonical": "fda",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the fed",
+    "canonical": "fed",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the federal reserve",
+    "canonical": "fed",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the general partnership",
+    "canonical": "general partnership",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the greens",
+    "canonical": "greens",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the harris poll",
+    "canonical": "harris poll",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the houthis",
+    "canonical": "houthi",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the ice",
+    "canonical": "ice (agency)",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the internet",
+    "canonical": "internet",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the irs",
+    "canonical": "irs",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the isley brothers",
+    "canonical": "isley brothers",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the jungle",
+    "canonical": "jungle",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the kremlin",
+    "canonical": "kremlin",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the legend of zelda",
+    "canonical": "legend of zelda",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the mac",
+    "canonical": "mac",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the middle east",
+    "canonical": "middle east",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the moneyist",
+    "canonical": "moneyist",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the new york times",
+    "canonical": "new york times",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the nih",
+    "canonical": "nih",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the nsa",
+    "canonical": "nsa",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the odyssey",
+    "canonical": "odyssey",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the ohio state university",
+    "canonical": "ohio state university",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the oregon trail",
+    "canonical": "oregon trail",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the pentagon",
+    "canonical": "pentagon",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the real brokerage",
+    "canonical": "real brokerage",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the rnc",
+    "canonical": "rnc",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the sec",
+    "canonical": "sec (agency)",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the supreme court",
+    "canonical": "scotus",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the u.s.",
+    "canonical": "us",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the un",
+    "canonical": "un",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the university of manchester",
+    "canonical": "university of manchester",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the university of osaka",
+    "canonical": "university of osaka",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the university of queensland",
+    "canonical": "university of queensland",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the us",
+    "canonical": "us",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the vatican",
+    "canonical": "vatican",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the wall street journal",
+    "canonical": "wall street journal",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the washington post",
+    "canonical": "washington post",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the weeknight 100",
+    "canonical": "weeknight 100",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the white house",
+    "canonical": "white house",
+    "case_sensitive": false
+  },
+  {
+    "variant": "the x files",
+    "canonical": "x files",
+    "case_sensitive": false
+  },
+  {
+    "variant": "trade dutie",
+    "canonical": "trade duty",
+    "case_sensitive": false
+  },
+  {
+    "variant": "travel accessorie",
+    "canonical": "travel accessory",
+    "case_sensitive": false
+  },
+  {
+    "variant": "travel policie",
+    "canonical": "travel policy",
+    "case_sensitive": false
+  },
+  {
+    "variant": "treasury",
+    "canonical": "us treasury",
+    "case_sensitive": false
+  },
+  {
+    "variant": "treasury department",
+    "canonical": "us treasury",
+    "case_sensitive": false
+  },
+  {
+    "variant": "treasury secretary bessent",
+    "canonical": "bessent",
+    "case_sensitive": false
+  },
+  {
+    "variant": "trillion dollar companie",
+    "canonical": "trillion dollar company",
+    "case_sensitive": false
+  },
+  {
+    "variant": "tropical citie",
+    "canonical": "tropical city",
+    "case_sensitive": false
+  },
+  {
+    "variant": "trump administration",
+    "canonical": "trump",
+    "case_sensitive": false
+  },
+  {
+    "variant": "turks & caicos",
+    "canonical": "turks and caicos",
+    "case_sensitive": false
+  },
+  {
+    "variant": "twitter",
+    "canonical": "x",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.k.",
+    "canonical": "united kingdom",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s.",
+    "canonical": "us",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. adults",
+    "canonical": "us adults",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. airports",
+    "canonical": "us airports",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. allies",
+    "canonical": "us allies",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. ambassador",
+    "canonical": "us ambassador",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. animal food industry",
+    "canonical": "us animal food industry",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. appeals court",
+    "canonical": "us appeals court",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. arctic research commission",
+    "canonical": "us arctic research commission",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. army",
+    "canonical": "us army",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. army reserve",
+    "canonical": "us army reserve",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. attorney leah foley",
+    "canonical": "us attorney leah foley",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. bank",
+    "canonical": "us bank",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. banks",
+    "canonical": "us banks",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. bases",
+    "canonical": "us bases",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. battery storage",
+    "canonical": "us battery storage",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. bonds",
+    "canonical": "us bonds",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. budget deficit",
+    "canonical": "us budget deficit",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. bureau of labor statistics",
+    "canonical": "us bureau of labor statistics",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. bureau of reclamation",
+    "canonical": "us bureau of reclamation",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. businesses",
+    "canonical": "us businesses",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. canada trade war",
+    "canonical": "us canada trade war",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. canning industry",
+    "canonical": "us canning industry",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. capitol",
+    "canonical": "us capitol",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. ceasefire",
+    "canonical": "us ceasefire",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. census",
+    "canonical": "us census",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. census bureau",
+    "canonical": "us census bureau",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. central command",
+    "canonical": "us central command",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. commission of fine arts",
+    "canonical": "us commission of fine arts",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. companies",
+    "canonical": "us companies",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. congress",
+    "canonical": "congress",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. constitution",
+    "canonical": "us constitution",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. consulate",
+    "canonical": "us consulate",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. consumer",
+    "canonical": "us consumer",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. consumer debt",
+    "canonical": "us consumer debt",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. consumer price index",
+    "canonical": "us consumer price index",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. corporate bonds",
+    "canonical": "us corporate bonds",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. court",
+    "canonical": "us court",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. court of appeals for the district of columbia circuit",
+    "canonical": "us court of appeals for the district of columbia circuit",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. cpi",
+    "canonical": "us cpi",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. crude oil",
+    "canonical": "us crude oil",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. currency",
+    "canonical": "us currency",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. customs and border protection",
+    "canonical": "us customs and border protection",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. cyber command",
+    "canonical": "us cyber command",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. data center",
+    "canonical": "us data center",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. debt",
+    "canonical": "us debt",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. department of agriculture",
+    "canonical": "us department of agriculture",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. department of commerce",
+    "canonical": "us department of commerce",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. department of defense",
+    "canonical": "us department of defense",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. department of education",
+    "canonical": "us department of education",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. department of energy",
+    "canonical": "us department of energy",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. department of health and human services",
+    "canonical": "us department of health and human services",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. department of labor",
+    "canonical": "us department of labor",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. department of state",
+    "canonical": "us department of state",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. department of the treasury",
+    "canonical": "us department of the treasury",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. department of transportation",
+    "canonical": "us department of transportation",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. department of treasury",
+    "canonical": "us department of treasury",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. department of war",
+    "canonical": "us department of war",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. diesel",
+    "canonical": "us diesel",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. district court",
+    "canonical": "us district court",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. district court for the district of delaware",
+    "canonical": "us district court for the district of delaware",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. district court for the district of new jersey",
+    "canonical": "us district court for the district of new jersey",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. district court in denver",
+    "canonical": "us district court in denver",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. district judge f. dennis saylor iv",
+    "canonical": "us district judge f. dennis saylor iv",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. dollar",
+    "canonical": "us dollar",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. economy",
+    "canonical": "us economy",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. education department",
+    "canonical": "us education department",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. electrical grid",
+    "canonical": "us electrical grid",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. embassies",
+    "canonical": "us embassies",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. employment report",
+    "canonical": "us employment report",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. energy department",
+    "canonical": "us energy department",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. energy information administration",
+    "canonical": "us energy information administration",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. energy storage market",
+    "canonical": "us energy storage market",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. equity market",
+    "canonical": "us equity market",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. farmland",
+    "canonical": "us farmland",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. federal court",
+    "canonical": "us federal court",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. food and drug administration",
+    "canonical": "fda",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. food safety system",
+    "canonical": "us food safety system",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. forces",
+    "canonical": "us forces",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. forest service",
+    "canonical": "us forest service",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. futures",
+    "canonical": "us futures",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. general services administration",
+    "canonical": "us general services administration",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. geological survey",
+    "canonical": "us geological survey",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. government",
+    "canonical": "us government",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. government bonds",
+    "canonical": "us government bonds",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. government debt",
+    "canonical": "us government debt",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. green building council",
+    "canonical": "us green building council",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. health system",
+    "canonical": "us health system",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. history",
+    "canonical": "us history",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. homebuilders",
+    "canonical": "us homebuilders",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. homebuilding",
+    "canonical": "us homebuilding",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. house",
+    "canonical": "us house",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. house committee",
+    "canonical": "us house committee",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. house of representatives",
+    "canonical": "us house of representatives",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. indexes",
+    "canonical": "us indexes",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. inflation",
+    "canonical": "us inflation",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. iran deal",
+    "canonical": "us iran deal",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. job market",
+    "canonical": "us job market",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. jobs data",
+    "canonical": "us jobs data",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. jobs report",
+    "canonical": "us jobs report",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. justice department",
+    "canonical": "us justice department",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. labor department",
+    "canonical": "us labor department",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. large cap funds",
+    "canonical": "us large cap funds",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. marine",
+    "canonical": "us marine",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. marshals service",
+    "canonical": "us marshals service",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. medical groups",
+    "canonical": "us medical groups",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. midterm elections",
+    "canonical": "us midterm elections",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. military",
+    "canonical": "us military",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. military academy",
+    "canonical": "us military academy",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. military bases",
+    "canonical": "us military bases",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. military strike",
+    "canonical": "us military strike",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. mint",
+    "canonical": "us mint",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. national parks",
+    "canonical": "us national parks",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. national science foundation",
+    "canonical": "us national science foundation",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. national study on violence experiences across the lifespan",
+    "canonical": "us national study on violence experiences across the lifespan",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. news & world report",
+    "canonical": "us news & world report",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. officials",
+    "canonical": "us officials",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. oil benchmarks",
+    "canonical": "us oil benchmarks",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. open",
+    "canonical": "us open",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. pacific",
+    "canonical": "us pacific",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. patent and trademark office",
+    "canonical": "us patent and trademark office",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. payrolls",
+    "canonical": "us payrolls",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. postal service",
+    "canonical": "us postal service",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. prestige spf market",
+    "canonical": "us prestige spf market",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. prison",
+    "canonical": "us prison",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. public lands",
+    "canonical": "us public lands",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. recorded music",
+    "canonical": "us recorded music",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. regulator",
+    "canonical": "us regulator",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. renewable energy developer",
+    "canonical": "us renewable energy developer",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. restaurants",
+    "canonical": "us restaurants",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. retail sales",
+    "canonical": "us retail sales",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. secret service",
+    "canonical": "us secret service",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. secretary of energy",
+    "canonical": "us secretary of energy",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. senate",
+    "canonical": "senate",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. senate homeland security committee",
+    "canonical": "us senate homeland security committee",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. senate judiciary subcommittee on crime and counterterrorism",
+    "canonical": "us senate judiciary subcommittee on crime and counterterrorism",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. small cap stocks",
+    "canonical": "us small cap stocks",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. space force",
+    "canonical": "us space force",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. stock futures",
+    "canonical": "us stock futures",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. stock market",
+    "canonical": "us stock market",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. stocks",
+    "canonical": "us stocks",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. strategic petroleum reserve",
+    "canonical": "us strategic petroleum reserve",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. treasury",
+    "canonical": "us treasury",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. treasury bonds",
+    "canonical": "us treasury bonds",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. universities",
+    "canonical": "us universities",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. vehicle sales",
+    "canonical": "us vehicle sales",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. virgin islands",
+    "canonical": "us virgin islands",
+    "case_sensitive": false
+  },
+  {
+    "variant": "u.s. water facilities",
+    "canonical": "us water facilities",
+    "case_sensitive": false
+  },
+  {
+    "variant": "uk",
+    "canonical": "united kingdom",
+    "case_sensitive": false
+  },
+  {
+    "variant": "union of european football associations",
+    "canonical": "uefa",
+    "case_sensitive": false
+  },
+  {
+    "variant": "united nations",
+    "canonical": "un",
+    "case_sensitive": false
+  },
+  {
+    "variant": "united states",
+    "canonical": "us",
+    "case_sensitive": false
+  },
+  {
+    "variant": "united states air force",
+    "canonical": "us air force",
+    "case_sensitive": false
+  },
+  {
+    "variant": "united states appellate court",
+    "canonical": "us appellate court",
+    "case_sensitive": false
+  },
+  {
+    "variant": "united states army",
+    "canonical": "us army",
+    "case_sensitive": false
+  },
+  {
+    "variant": "united states attorney's office",
+    "canonical": "us attorney's office",
+    "case_sensitive": false
+  },
+  {
+    "variant": "united states capitol",
+    "canonical": "us capitol",
+    "case_sensitive": false
+  },
+  {
+    "variant": "united states census",
+    "canonical": "us census",
+    "case_sensitive": false
+  },
+  {
+    "variant": "united states central command",
+    "canonical": "us central command",
+    "case_sensitive": false
+  },
+  {
+    "variant": "united states commerce department",
+    "canonical": "us commerce department",
+    "case_sensitive": false
+  },
+  {
+    "variant": "united states congress",
+    "canonical": "congress",
+    "case_sensitive": false
+  },
+  {
+    "variant": "united states consulate",
+    "canonical": "us consulate",
+    "case_sensitive": false
+  },
+  {
+    "variant": "united states department of justice",
+    "canonical": "us department of justice",
+    "case_sensitive": false
+  },
+  {
+    "variant": "united states department of state",
+    "canonical": "us department of state",
+    "case_sensitive": false
+  },
+  {
+    "variant": "united states department of transportation",
+    "canonical": "us department of transportation",
+    "case_sensitive": false
+  },
+  {
+    "variant": "united states district court for the central district of california",
+    "canonical": "us district court for the central district of california",
+    "case_sensitive": false
+  },
+  {
+    "variant": "united states dollar",
+    "canonical": "us dollar",
+    "case_sensitive": false
+  },
+  {
+    "variant": "united states energy department",
+    "canonical": "us energy department",
+    "case_sensitive": false
+  },
+  {
+    "variant": "united states environmental protection agency",
+    "canonical": "us environmental protection agency",
+    "case_sensitive": false
+  },
+  {
+    "variant": "united states government",
+    "canonical": "us government",
+    "case_sensitive": false
+  },
+  {
+    "variant": "united states government accountability office",
+    "canonical": "us government accountability office",
+    "case_sensitive": false
+  },
+  {
+    "variant": "united states house",
+    "canonical": "us house",
+    "case_sensitive": false
+  },
+  {
+    "variant": "united states house of representatives",
+    "canonical": "us house of representatives",
+    "case_sensitive": false
+  },
+  {
+    "variant": "united states military",
+    "canonical": "us military",
+    "case_sensitive": false
+  },
+  {
+    "variant": "united states mint",
+    "canonical": "us mint",
+    "case_sensitive": false
+  },
+  {
+    "variant": "united states navy",
+    "canonical": "us navy",
+    "case_sensitive": false
+  },
+  {
+    "variant": "united states post office",
+    "canonical": "us post office",
+    "case_sensitive": false
+  },
+  {
+    "variant": "united states postal service",
+    "canonical": "us postal service",
+    "case_sensitive": false
+  },
+  {
+    "variant": "united states presidency",
+    "canonical": "us presidency",
+    "case_sensitive": false
+  },
+  {
+    "variant": "united states secret service",
+    "canonical": "us secret service",
+    "case_sensitive": false
+  },
+  {
+    "variant": "united states senate",
+    "canonical": "senate",
+    "case_sensitive": false
+  },
+  {
+    "variant": "united states space academy",
+    "canonical": "us space academy",
+    "case_sensitive": false
+  },
+  {
+    "variant": "united states space force",
+    "canonical": "us space force",
+    "case_sensitive": false
+  },
+  {
+    "variant": "united states state department",
+    "canonical": "us state department",
+    "case_sensitive": false
+  },
+  {
+    "variant": "united states supreme court",
+    "canonical": "scotus",
+    "case_sensitive": false
+  },
+  {
+    "variant": "united states tennis association",
+    "canonical": "us tennis association",
+    "case_sensitive": false
+  },
+  {
+    "variant": "united states trade representative",
+    "canonical": "us trade representative",
+    "case_sensitive": false
+  },
+  {
+    "variant": "united states treasury",
+    "canonical": "us treasury",
+    "case_sensitive": false
+  },
+  {
+    "variant": "universitie",
+    "canonical": "university",
+    "case_sensitive": false
+  },
+  {
+    "variant": "unknown specie",
+    "canonical": "unknown species",
+    "case_sensitive": false
+  },
+  {
+    "variant": "ursula von der leyen",
+    "canonical": "von der leyen",
+    "case_sensitive": false
+  },
+  {
+    "variant": "us congress",
+    "canonical": "congress",
+    "case_sensitive": false
+  },
+  {
+    "variant": "us department of defense",
+    "canonical": "department of defense",
+    "case_sensitive": false
+  },
+  {
+    "variant": "us federal reserve",
+    "canonical": "fed",
+    "case_sensitive": false
+  },
+  {
+    "variant": "us food and drug administration",
+    "canonical": "fda",
+    "case_sensitive": false
+  },
+  {
+    "variant": "us news and world report",
+    "canonical": "us news & world report",
+    "case_sensitive": false
+  },
+  {
+    "variant": "us senate",
+    "canonical": "senate",
+    "case_sensitive": false
+  },
+  {
+    "variant": "us supreme court",
+    "canonical": "scotus",
+    "case_sensitive": false
+  },
+  {
+    "variant": "utilitie",
+    "canonical": "utility",
+    "case_sensitive": false
+  },
+  {
+    "variant": "utility companie",
+    "canonical": "utility company",
+    "case_sensitive": false
+  },
+  {
+    "variant": "verge",
+    "canonical": "the verge",
+    "case_sensitive": false
+  },
+  {
+    "variant": "vice president harris",
+    "canonical": "kamala",
+    "case_sensitive": false
+  },
+  {
+    "variant": "vladimir putin",
+    "canonical": "putin",
+    "case_sensitive": false
+  },
+  {
+    "variant": "volodymyr zelensky",
+    "canonical": "zelensky",
+    "case_sensitive": false
+  },
+  {
+    "variant": "volodymyr zelenskyy",
+    "canonical": "zelensky",
+    "case_sensitive": false
+  },
+  {
+    "variant": "vulnerabilitie",
+    "canonical": "vulnerability",
+    "case_sensitive": false
+  },
+  {
+    "variant": "walmart.com",
+    "canonical": "walmart",
+    "case_sensitive": false
+  },
+  {
+    "variant": "war casualtie",
+    "canonical": "war casualty",
+    "case_sensitive": false
+  },
+  {
+    "variant": "water companie",
+    "canonical": "water company",
+    "case_sensitive": false
+  },
+  {
+    "variant": "water utilitie",
+    "canonical": "water utility",
+    "case_sensitive": false
+  },
+  {
+    "variant": "weather emergencie",
+    "canonical": "weather emergency",
+    "case_sensitive": false
+  },
+  {
+    "variant": "wellnes",
+    "canonical": "wellness",
+    "case_sensitive": false
+  },
+  {
+    "variant": "wordpress.com",
+    "canonical": "wordpress",
+    "case_sensitive": false
+  },
+  {
+    "variant": "wordpress.org",
+    "canonical": "wordpress",
+    "case_sensitive": false
+  },
+  {
+    "variant": "world health organization",
+    "canonical": "who",
+    "case_sensitive": false
+  },
+  {
+    "variant": "x corp",
+    "canonical": "x",
+    "case_sensitive": false
+  },
+  {
+    "variant": "x.com",
+    "canonical": "x",
+    "case_sensitive": false
+  },
+  {
+    "variant": "zelenskyy",
+    "canonical": "zelensky",
+    "case_sensitive": false
+  },
+  {
+    "variant": "zero day vulnerabilitie",
+    "canonical": "zero day vulnerability",
+    "case_sensitive": false
+  },
+  {
+    "variant": "zillow.com",
+    "canonical": "zillow",
+    "case_sensitive": false
+  }
+]

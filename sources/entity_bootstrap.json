@@ -1,0 +1,1257 @@
+{
+  "_comment": "Bootstrap entity data for new PodBrief installations. Aliases map variant names to canonical forms. Relationships define parent-child entity hierarchies. Associations are bidirectional links (CEO/founder) that don't fit parent-child.",
+  "aliases": {
+    "us_politics": {
+      "donald trump": "trump",
+      "donald j. trump": "trump",
+      "donald j trump": "trump",
+      "president trump": "trump",
+      "president donald trump": "trump",
+      "joe biden": "biden",
+      "president biden": "biden",
+      "joseph biden": "biden",
+      "kamala harris": "kamala",
+      "vice president harris": "kamala",
+      "ron desantis": "desantis",
+      "governor desantis": "desantis",
+      "rfk jr.": "rfk jr",
+      "robert f. kennedy jr.": "rfk jr",
+      "robert kennedy jr": "rfk jr",
+      "robert f kennedy jr": "rfk jr",
+      "robert f. kennedy junior": "rfk jr",
+      "defense secretary hegseth": "pete hegseth",
+      "amy klobuchar": "klobuchar",
+      "senator klobuchar": "klobuchar",
+      "make america healthy again": "maha",
+      "kushner": "jared kushner",
+      "ivanka": "ivanka trump",
+      "donald trump jr.": "donald trump jr",
+      "donald trump junior": "donald trump jr",
+      "don jr": "donald trump jr",
+      "the democrats": "democratic party",
+      "democrat": "democratic party",
+      "democrats": "democratic party",
+      "the republicans": "republican party",
+      "republicans": "republican party",
+      "gop": "republican party",
+      "grand old party": "republican party",
+      "representative peltola": "mary peltola",
+      "mangione": "luigi mangione",
+      "senator graham": "lindsey graham",
+      "senator collins": "susan collin",
+      "senator schumer": "chuck schumer",
+      "senator mcconnell": "mitch mcconnell",
+      "senator cassidy": "bill cassidy",
+      "rubio": "marco rubio",
+      "secretary rubio": "marco rubio",
+      "jd vance": "vance",
+      "j.d. vance": "vance",
+      "vice president vance": "vance",
+      "alexandria ocasio-cortez": "aoc",
+      "alexandria ocasio cortez": "aoc",
+      "ocasio-cortez": "aoc",
+      "ocasio cortez": "aoc"
+    },
+    "international_leaders": {
+      "volodymyr zelensky": "zelensky",
+      "volodymyr zelenskyy": "zelensky",
+      "president zelensky": "zelensky",
+      "zelenskyy": "zelensky",
+      "vladimir putin": "putin",
+      "president putin": "putin",
+      "mohammed bin salman": "mbs",
+      "crown prince mohammed bin salman": "mbs",
+      "saudi crown prince": "mbs",
+      "saudi crown prince mbs": "mbs",
+      "gianni infantino": "infantino",
+      "fifa president infantino": "infantino",
+      "luiz inacio lula da silva": "lula",
+      "president lula": "lula",
+      "benjamin netanyahu": "netanyahu",
+      "prime minister netanyahu": "netanyahu",
+      "pm netanyahu": "netanyahu",
+      "ursula von der leyen": "von der leyen",
+      "european commission president": "von der leyen",
+      "president bolsonaro": "jair bolsonaro",
+      "bolsonaro": "jair bolsonaro",
+      "suu kyi": "aung san suu kyi",
+      "erdogan": "recep tayyip erdogan",
+      "president erdogan": "recep tayyip erdogan",
+      "recep erdogan": "recep tayyip erdogan"
+    },
+    "us_institutions": {
+      "federal reserve": "fed",
+      "the fed": "fed",
+      "the federal reserve": "fed",
+      "us federal reserve": "fed",
+      "kevin warsh": "warsh",
+      "fed chair warsh": "warsh",
+      "chairman warsh": "warsh",
+      "european union": "eu",
+      "the eu": "eu",
+      "united nations": "un",
+      "the un": "un",
+      "department of justice": "doj",
+      "the doj": "doj",
+      "centers for disease control": "cdc",
+      "the cdc": "cdc",
+      "us congress": "congress",
+      "u.s. congress": "congress",
+      "us senate": "senate",
+      "u.s. senate": "senate",
+      "supreme court": "scotus",
+      "the supreme court": "scotus",
+      "us supreme court": "scotus",
+      "u.s. treasury": "us treasury",
+      "treasury": "us treasury",
+      "treasury department": "us treasury",
+      "supplemental nutrition assistance program": "snap (program)",
+      "democratic national committee": "dnc",
+      "the dnc": "dnc",
+      "republican national committee": "rnc",
+      "the rnc": "rnc",
+      "environmental protection agency": "epa",
+      "the epa": "epa",
+      "securities and exchange commission": "sec (agency)",
+      "national security agency": "nsa",
+      "the nsa": "nsa",
+      "internal revenue service": "irs",
+      "the irs": "irs",
+      "immigration and customs enforcement": "ice (agency)",
+      "department of homeland security": "dhs",
+      "the dhs": "dhs",
+      "national institutes of health": "nih",
+      "the nih": "nih",
+      "the navy": "us navy",
+      "navy": "us navy",
+      "air force": "us air force",
+      "federal aviation administration": "faa",
+      "the faa": "faa",
+      "in vitro fertilization": "ivf",
+      "in-vitro fertilization": "ivf",
+      "invitro fertilization": "ivf",
+      "in vitro fertilisation": "ivf"
+    },
+    "international_organizations": {
+      "southern poverty law center": "splc",
+      "the splc": "splc",
+      "international energy agency": "iea",
+      "the iea": "iea",
+      "world health organization": "who",
+      "the who": "who",
+      "cybersecurity and infrastructure security agency": "cisa",
+      "the cisa": "cisa",
+      "north atlantic treaty organization": "nato",
+      "the nato": "nato",
+      "international monetary fund": "imf",
+      "the imf": "imf",
+      "world trade organization": "wto",
+      "iran revolutionary guard corps": "irgc",
+      "houthis": "houthi",
+      "the houthis": "houthi",
+      "dr congo": "drc",
+      "democratic republic of the congo": "drc",
+      "congo": "drc",
+      "national basketball association": "nba",
+      "the nba": "nba",
+      "national football league": "nfl",
+      "the nfl": "nfl",
+      "major league baseball": "mlb",
+      "the mlb": "mlb",
+      "national hockey league": "nhl",
+      "the nhl": "nhl",
+      "professional golfers association": "pga",
+      "association of tennis professionals": "atp",
+      "ultimate fighting championship": "ufc"
+    },
+    "tech_people": {
+      "mark zuckerberg": "zuckerberg",
+      "meta ceo zuckerberg": "zuckerberg",
+      "satya nadella": "nadella",
+      "microsoft ceo nadella": "nadella",
+      "sam altman": "altman",
+      "openai ceo altman": "altman",
+      "anthony fauci": "fauci",
+      "dr. fauci": "fauci",
+      "dr fauci": "fauci",
+      "bob iger": "iger",
+      "robert iger": "iger",
+      "josh kushner": "joshua kushner",
+      "sonia sotomayor": "sotomayor",
+      "justice sotomayor": "sotomayor",
+      "scott bessent": "bessent",
+      "treasury secretary bessent": "bessent",
+      "evan spiegel": "spiegel",
+      "snap ceo spiegel": "spiegel",
+      "jeffrey epstein": "epstein",
+      "nirmal purja": "purja",
+      "nims purja": "purja",
+      "esther perel": "perel"
+    },
+    "companies": {
+      "eli lilly and company": "eli lilly",
+      "lilly": "eli lilly",
+      "novo nordisk a/s": "novo nordisk",
+      "korean air lines": "korean air",
+      "bristol myers": "bristol myers squibb",
+      "bristol-myers squibb": "bristol myers squibb",
+      "twitter": "x",
+      "x corp": "x",
+      "x.com": "x",
+      "spacexai": "xai",
+      "delta airlines": "delta air lines",
+      "sam altman": "altman",
+      "openai ceo": "altman",
+      "mark zuckerberg": "zuckerberg",
+      "meta ceo zuckerberg": "zuckerberg",
+      "tik tok": "tiktok",
+      "weight loss drugs": "weight loss drug",
+      "fashion deals": "fashion deal",
+      "spotify technology": "spotify",
+      "spotify technology sa": "spotify",
+      "gustav soederstroem": "gustav soderstrom",
+      "gustav söderström": "gustav soderstrom",
+      "gustav soderstroem": "gustav soderstrom",
+      "alex norström": "alex norstrom",
+      "alex nordstrom": "alex norstrom",
+      "alex nordström": "alex norstrom",
+      "alex norstroem": "alex norstrom",
+      "jeff bezos": "bezos",
+      "bob iger": "iger",
+      "robert iger": "iger",
+      "crypto": "crypto.com"
+    },
+    "products": {
+      "chase sapphire reserve": "chase sapphire",
+      "chase sapphire preferred": "chase sapphire",
+      "generic cialis": "tadalafil",
+      "generic viagra": "sildenafil",
+      "tadalafil (cialis)": "cialis",
+      "sildenafil (viagra)": "viagra",
+      "ed drugs": "erectile dysfunction",
+      "ed medication": "erectile dysfunction",
+      "erectile dysfunction drugs": "erectile dysfunction",
+      "glp-1 drugs": "glp 1",
+      "glp 1 drugs": "glp 1",
+      "glp 1 drug": "glp 1",
+      "glp-1 drug": "glp 1",
+      "glp-1s": "glp 1",
+      "glp 1s": "glp 1",
+      "glp-1 medications": "glp 1",
+      "glp 1 medications": "glp 1",
+      "glp 1 medication": "glp 1",
+      "glp-1 medication": "glp 1",
+      "glp-1 receptor agonists": "glp 1",
+      "glp 1 receptor agonists": "glp 1",
+      "glp 1 receptor agonist": "glp 1",
+      "glp-1 receptor agonist": "glp 1",
+      "glp-1 agonists": "glp 1",
+      "glp 1 agonists": "glp 1",
+      "glp 1 agonist": "glp 1",
+      "glp-1 receptor agonist drugs": "glp 1"
+    },
+    "geographic": {
+      "united states": "us",
+      "u.s.": "us",
+      "the us": "us",
+      "the u.s.": "us",
+      "the washington post": "washington post",
+      "nasdaq-100": "nasdaq",
+      "nasdaq 100": "nasdaq",
+      "s&p 500": "sp500",
+      "s&p500": "sp500"
+    }
+  },
+  "case_sensitive_acronyms": {
+    "ICE": "ice (agency)",
+    "SEC": "sec (agency)",
+    "SNAP": "snap (program)",
+    "CHIP": "chip (program)"
+  },
+  "relationships": [
+    {
+      "child": "xai",
+      "parent": "elon musk",
+      "type": "subsidiary"
+    },
+    {
+      "child": "spacex",
+      "parent": "elon musk",
+      "type": "subsidiary"
+    },
+    {
+      "child": "tesla",
+      "parent": "elon musk",
+      "type": "subsidiary"
+    },
+    {
+      "child": "neuralink",
+      "parent": "elon musk",
+      "type": "subsidiary"
+    },
+    {
+      "child": "boring company",
+      "parent": "elon musk",
+      "type": "subsidiary"
+    },
+    {
+      "child": "x",
+      "parent": "elon musk",
+      "type": "subsidiary"
+    },
+    {
+      "child": "starlink",
+      "parent": "spacex",
+      "type": "subsidiary"
+    },
+    {
+      "child": "grok",
+      "parent": "xai",
+      "type": "product"
+    },
+    {
+      "child": "google deepmind",
+      "parent": "google",
+      "type": "division"
+    },
+    {
+      "child": "youtube",
+      "parent": "google",
+      "type": "subsidiary"
+    },
+    {
+      "child": "instagram",
+      "parent": "meta",
+      "type": "subsidiary"
+    },
+    {
+      "child": "whatsapp",
+      "parent": "meta",
+      "type": "subsidiary"
+    },
+    {
+      "child": "trump media & technology group",
+      "parent": "trump",
+      "type": "subsidiary"
+    },
+    {
+      "child": "truth social",
+      "parent": "trump",
+      "type": "product"
+    },
+    {
+      "child": "aws",
+      "parent": "amazon",
+      "type": "division"
+    },
+    {
+      "child": "azure",
+      "parent": "microsoft",
+      "type": "division"
+    },
+    {
+      "child": "chatgpt",
+      "parent": "openai",
+      "type": "product"
+    },
+    {
+      "child": "claude",
+      "parent": "anthropic",
+      "type": "product"
+    },
+    {
+      "child": "gemini",
+      "parent": "google",
+      "type": "product"
+    },
+    {
+      "child": "ozempic",
+      "parent": "novo nordisk",
+      "type": "product"
+    },
+    {
+      "child": "wegovy",
+      "parent": "novo nordisk",
+      "type": "product"
+    },
+    {
+      "child": "mounjaro",
+      "parent": "eli lilly",
+      "type": "product"
+    },
+    {
+      "child": "zepbound",
+      "parent": "eli lilly",
+      "type": "product"
+    },
+    {
+      "child": "retatrutide",
+      "parent": "eli lilly",
+      "type": "product"
+    },
+    {
+      "child": "foundayo",
+      "parent": "eli lilly",
+      "type": "product"
+    },
+    {
+      "child": "cialis",
+      "parent": "eli lilly",
+      "type": "product"
+    },
+    {
+      "child": "tadalafil",
+      "parent": "eli lilly",
+      "type": "product"
+    },
+    {
+      "child": "viagra",
+      "parent": "pfizer",
+      "type": "product"
+    },
+    {
+      "child": "sildenafil",
+      "parent": "pfizer",
+      "type": "product"
+    },
+    {
+      "child": "flying blue",
+      "parent": "air france",
+      "type": "product"
+    },
+    {
+      "child": "marriott bonvoy",
+      "parent": "marriott",
+      "type": "product"
+    },
+    {
+      "child": "avios",
+      "parent": "british airways",
+      "type": "product"
+    },
+    {
+      "child": "chase sapphire",
+      "parent": "chase",
+      "type": "product"
+    },
+    {
+      "child": "threads",
+      "parent": "meta",
+      "type": "product"
+    },
+    {
+      "child": "oculus",
+      "parent": "meta",
+      "type": "product"
+    },
+    {
+      "child": "siri",
+      "parent": "apple",
+      "type": "product"
+    },
+    {
+      "child": "iphone",
+      "parent": "apple",
+      "type": "product"
+    },
+    {
+      "child": "vision pro",
+      "parent": "apple",
+      "type": "product"
+    },
+    {
+      "child": "alexa",
+      "parent": "amazon",
+      "type": "product"
+    },
+    {
+      "child": "ring",
+      "parent": "amazon",
+      "type": "subsidiary"
+    },
+    {
+      "child": "twitch",
+      "parent": "amazon",
+      "type": "subsidiary"
+    },
+    {
+      "child": "copilot",
+      "parent": "microsoft",
+      "type": "product"
+    },
+    {
+      "child": "linkedin",
+      "parent": "microsoft",
+      "type": "subsidiary"
+    },
+    {
+      "child": "github",
+      "parent": "microsoft",
+      "type": "subsidiary"
+    },
+    {
+      "child": "waymo",
+      "parent": "google",
+      "type": "subsidiary"
+    },
+    {
+      "child": "android",
+      "parent": "google",
+      "type": "product"
+    },
+    {
+      "child": "chrome",
+      "parent": "google",
+      "type": "product"
+    },
+    {
+      "child": "pixel",
+      "parent": "google",
+      "type": "product"
+    },
+    {
+      "child": "doge",
+      "parent": "us government",
+      "type": "division"
+    },
+    {
+      "child": "amazon ai",
+      "parent": "amazon",
+      "type": "division"
+    },
+    {
+      "child": "google ai",
+      "parent": "google",
+      "type": "division"
+    },
+    {
+      "child": "apple ai",
+      "parent": "apple",
+      "type": "division"
+    },
+    {
+      "child": "microsoft ai",
+      "parent": "microsoft",
+      "type": "division"
+    },
+    {
+      "child": "vmware",
+      "parent": "broadcom",
+      "type": "subsidiary"
+    },
+    {
+      "child": "vcenter",
+      "parent": "vmware",
+      "type": "product"
+    },
+    {
+      "child": "esxi",
+      "parent": "vmware",
+      "type": "product"
+    },
+    {
+      "child": "vsphere",
+      "parent": "vmware",
+      "type": "product"
+    },
+    {
+      "child": "jared kushner",
+      "parent": "trump",
+      "type": "family"
+    },
+    {
+      "child": "ivanka trump",
+      "parent": "trump",
+      "type": "family"
+    },
+    {
+      "child": "donald trump jr",
+      "parent": "trump",
+      "type": "family"
+    },
+    {
+      "child": "eric trump",
+      "parent": "trump",
+      "type": "family"
+    },
+    {
+      "child": "world liberty financial",
+      "parent": "trump",
+      "type": "subsidiary"
+    },
+    {
+      "child": "democratic party",
+      "parent": "us government",
+      "type": "division"
+    },
+    {
+      "child": "republican party",
+      "parent": "us government",
+      "type": "division"
+    },
+    {
+      "child": "intel core",
+      "parent": "intel",
+      "type": "product"
+    },
+    {
+      "child": "intel arc",
+      "parent": "intel",
+      "type": "product"
+    },
+    {
+      "child": "ryzen",
+      "parent": "amd",
+      "type": "product"
+    },
+    {
+      "child": "radeon",
+      "parent": "amd",
+      "type": "product"
+    },
+    {
+      "child": "snapdragon",
+      "parent": "qualcomm",
+      "type": "product"
+    },
+    {
+      "child": "disney plus",
+      "parent": "disney",
+      "type": "product"
+    },
+    {
+      "child": "hulu",
+      "parent": "disney",
+      "type": "subsidiary"
+    },
+    {
+      "child": "marvel",
+      "parent": "disney",
+      "type": "subsidiary"
+    },
+    {
+      "child": "lucasfilm",
+      "parent": "disney",
+      "type": "subsidiary"
+    },
+    {
+      "child": "aeroplan",
+      "parent": "air canada",
+      "type": "product"
+    },
+    {
+      "child": "world of hyatt",
+      "parent": "hyatt",
+      "type": "product"
+    },
+    {
+      "child": "choice privileges",
+      "parent": "choice hotels",
+      "type": "product"
+    },
+    {
+      "child": "ultimate rewards",
+      "parent": "chase",
+      "type": "product"
+    },
+    {
+      "child": "decart",
+      "parent": "anthropic",
+      "type": "subsidiary"
+    },
+    {
+      "child": "claude code",
+      "parent": "anthropic",
+      "type": "product"
+    },
+    {
+      "child": "claude fable 5",
+      "parent": "anthropic",
+      "type": "product"
+    },
+    {
+      "child": "mytho",
+      "parent": "anthropic",
+      "type": "related"
+    },
+    {
+      "child": "situational awareness",
+      "parent": "jane street",
+      "type": "subsidiary"
+    },
+    {
+      "child": "tiktok",
+      "parent": "bytedance",
+      "type": "product"
+    },
+    {
+      "child": "snapchat",
+      "parent": "snap",
+      "type": "product"
+    },
+    {
+      "child": "tim cook",
+      "parent": "apple",
+      "type": "executive"
+    },
+    {
+      "child": "ios",
+      "parent": "apple",
+      "type": "product"
+    },
+    {
+      "child": "macos",
+      "parent": "apple",
+      "type": "product"
+    },
+    {
+      "child": "app store",
+      "parent": "apple",
+      "type": "product"
+    },
+    {
+      "child": "zuckerberg",
+      "parent": "meta",
+      "type": "executive"
+    },
+    {
+      "child": "altman",
+      "parent": "openai",
+      "type": "executive"
+    },
+    {
+      "child": "brad lightcap",
+      "parent": "openai",
+      "type": "executive"
+    },
+    {
+      "child": "gpt-5.6 sol",
+      "parent": "openai",
+      "type": "product"
+    },
+    {
+      "child": "gpt-5.6",
+      "parent": "openai",
+      "type": "product"
+    },
+    {
+      "child": "jeff dean",
+      "parent": "google",
+      "type": "executive"
+    },
+    {
+      "child": "demis hassabis",
+      "parent": "google deepmind",
+      "type": "executive"
+    },
+    {
+      "child": "google play",
+      "parent": "google",
+      "type": "product"
+    },
+    {
+      "child": "pixel watch 5",
+      "parent": "google",
+      "type": "product"
+    },
+    {
+      "child": "windows",
+      "parent": "microsoft",
+      "type": "product"
+    },
+    {
+      "child": "xbox",
+      "parent": "microsoft",
+      "type": "product"
+    },
+    {
+      "child": "minecraft",
+      "parent": "microsoft",
+      "type": "product"
+    },
+    {
+      "child": "microsoft sharepoint",
+      "parent": "microsoft",
+      "type": "product"
+    },
+    {
+      "child": "netanyahu",
+      "parent": "israel",
+      "type": "executive"
+    },
+    {
+      "child": "zelensky",
+      "parent": "ukraine",
+      "type": "executive"
+    },
+    {
+      "child": "putin",
+      "parent": "russia",
+      "type": "executive"
+    },
+    {
+      "child": "albanese",
+      "parent": "australia",
+      "type": "executive"
+    },
+    {
+      "child": "lula",
+      "parent": "brazil",
+      "type": "executive"
+    },
+    {
+      "child": "sheikh hasina",
+      "parent": "bangladesh",
+      "type": "executive"
+    },
+    {
+      "child": "pete hegseth",
+      "parent": "pentagon",
+      "type": "executive"
+    },
+    {
+      "child": "karoline leavitt",
+      "parent": "white house",
+      "type": "executive"
+    },
+    {
+      "child": "bessent",
+      "parent": "us treasury",
+      "type": "executive"
+    },
+    {
+      "child": "warsh",
+      "parent": "fed",
+      "type": "executive"
+    },
+    {
+      "child": "fauci",
+      "parent": "nih",
+      "type": "executive"
+    },
+    {
+      "child": "rfk jr",
+      "parent": "hhs",
+      "type": "executive"
+    },
+    {
+      "child": "brian thompson",
+      "parent": "unitedhealthcare",
+      "type": "executive"
+    },
+    {
+      "child": "luigi mangione",
+      "parent": "unitedhealthcare",
+      "type": "related"
+    },
+    {
+      "child": "sean duffy",
+      "parent": "omada health",
+      "type": "executive"
+    },
+    {
+      "child": "wei-li shao",
+      "parent": "omada health",
+      "type": "executive"
+    },
+    {
+      "child": "steven cook",
+      "parent": "omada health",
+      "type": "executive"
+    },
+    {
+      "child": "thomas tsang",
+      "parent": "omada health",
+      "type": "executive"
+    },
+    {
+      "child": "carolyn jasik",
+      "parent": "omada health",
+      "type": "executive"
+    },
+    {
+      "child": "william dougherty",
+      "parent": "omada health",
+      "type": "executive"
+    },
+    {
+      "child": "jeryl hilleman",
+      "parent": "omada health",
+      "type": "executive"
+    },
+    {
+      "child": "daniel ek",
+      "parent": "spotify",
+      "type": "executive"
+    },
+    {
+      "child": "gustav soderstrom",
+      "parent": "spotify",
+      "type": "executive"
+    },
+    {
+      "child": "alex norstrom",
+      "parent": "spotify",
+      "type": "executive"
+    },
+    {
+      "child": "christian luiga",
+      "parent": "spotify",
+      "type": "executive"
+    },
+    {
+      "child": "equal program",
+      "parent": "spotify",
+      "type": "product"
+    },
+    {
+      "child": "infantino",
+      "parent": "fifa",
+      "type": "executive"
+    },
+    {
+      "child": "nigel farage",
+      "parent": "reform uk",
+      "type": "executive"
+    },
+    {
+      "child": "jim cramer",
+      "parent": "cnbc",
+      "type": "executive"
+    },
+    {
+      "child": "hilton honors",
+      "parent": "hilton",
+      "type": "product"
+    },
+    {
+      "child": "aadvantage",
+      "parent": "american airline",
+      "type": "product"
+    },
+    {
+      "child": "capital one shopping",
+      "parent": "capital one",
+      "type": "product"
+    },
+    {
+      "child": "ozempic",
+      "parent": "glp 1",
+      "type": "product"
+    },
+    {
+      "child": "wegovy",
+      "parent": "glp 1",
+      "type": "product"
+    },
+    {
+      "child": "semaglutide",
+      "parent": "glp 1",
+      "type": "product"
+    },
+    {
+      "child": "tirzepatide",
+      "parent": "glp 1",
+      "type": "product"
+    },
+    {
+      "child": "zepbound",
+      "parent": "glp 1",
+      "type": "product"
+    },
+    {
+      "child": "mounjaro",
+      "parent": "glp 1",
+      "type": "product"
+    },
+    {
+      "child": "retatrutide",
+      "parent": "glp 1",
+      "type": "product"
+    }
+  ],
+  "concept_home_topics": {
+    "_comment": "Default home_topics for common concepts. Set on first encounter so reclassification and preferences work immediately.",
+    "battery storage": "solar_energy",
+    "climate change": "climate_environment",
+    "gene therapy": "longevity_health",
+    "ransomware": "cybersecurity",
+    "malware": "cybersecurity",
+    "cyberattack": "cybersecurity",
+    "data breach": "cybersecurity",
+    "data theft": "cybersecurity",
+    "data privacy": "cybersecurity",
+    "zero-day vulnerability": "cybersecurity",
+    "cyber espionage": "cybersecurity",
+    "interest rate": "finance",
+    "mortgage rate": "real_estate",
+    "private credit": "finance",
+    "bond market": "finance",
+    "hedge fund": "finance",
+    "venture capital": "finance",
+    "credit card": "personal_finance_fire",
+    "student loan": "personal_finance_fire",
+    "personal finance": "personal_finance_fire",
+    "real estate": "real_estate",
+    "mortgage insurance": "real_estate",
+    "home equity": "real_estate",
+    "ai infrastructure": "ai_technology",
+    "ai agent": "ai_technology",
+    "ai model": "ai_technology",
+    "ai safety": "ai_technology",
+    "self-hosted software": "homelab",
+    "solar power": "solar_energy",
+    "renewable energy": "solar_energy",
+    "energy storage": "solar_energy",
+    "community solar": "solar_energy",
+    "electric vehicle": "electric_vehicles",
+    "autonomous driving": "electric_vehicles",
+    "clinical trial": "longevity_health",
+    "cancer": "longevity_health",
+    "public health": "longevity_health",
+    "food safety": "longevity_health",
+    "mental health": "longevity_health",
+    "weight loss drugs": "glp1_weight_loss",
+    "ivf": "fertility",
+    "infertility": "fertility",
+    "death penalty": "us_news",
+    "gun control": "us_news",
+    "immigration policy": "us_news",
+    "gender-affirming care": "longevity_health",
+    "higher education": "education_edtech",
+    "conservation": "animal_nature",
+    "biodiversity": "animal_nature",
+    "wildlife": "animal_nature",
+    "space exploration": "space_astronomy",
+    "quantum computing": "ai_technology",
+    "nuclear energy": "climate_environment",
+    "foster care": "parenting_family",
+    "cryptocurrency regulation": "finance",
+    "surrogacy": "surrogacy",
+    "postpartum psychosis": "longevity_health",
+    "gestational carrier": "surrogacy",
+    "ebola": "world_news",
+    "stock market": "finance",
+    "inflation": "finance",
+    "ai data center": "ai_technology",
+    "llm": "ai_technology",
+    "oil price": "finance",
+    "self-hosting": "homelab",
+    "tariff": "finance",
+    "ai persona": "ai_technology",
+    "cyclospora": "longevity_health",
+    "covid-19": "longevity_health",
+    "prediction market": "finance",
+    "generative ai": "ai_technology",
+    "housing market": "real_estate",
+    "el nino": "climate_environment",
+    "ai watermarking": "ai_technology",
+    "stock price": "finance",
+    "alzheimer's disease": "longevity_health",
+    "prostate cancer": "longevity_health",
+    "agentic ai": "ai_technology",
+    "ai music": "music_tech",
+    "business class": "travel_points",
+    "hiv": "longevity_health",
+    "private equity": "finance",
+    "treasury yield": "finance",
+    "home server": "homelab",
+    "extreme heat": "climate_environment",
+    "egg freezing": "fertility",
+    "eu ai act": "ai_technology",
+    "hpv": "longevity_health",
+    "strength training": "running_weightlifting",
+    "obesity": "glp1_weight_loss",
+    "zero-day": "cybersecurity",
+    "oil spill": "climate_environment",
+    "fossil fuel": "climate_environment",
+    "neuroscience": "longevity_health",
+    "credit card debt": "personal_finance_fire",
+    "hepatitis c": "longevity_health",
+    "semiconductor": "technology",
+    "dementia": "longevity_health",
+    "reproductive right": "fertility",
+    "bitcoin mining": "finance",
+    "measles": "longevity_health",
+    "rock climbing": "outdoor_activities",
+    "relationship psychology": "relationships",
+    "robotaxis": "technology",
+    "solar panel recycling": "solar_energy",
+    "gene editing": "science_discovery",
+    "surrogate": "surrogacy",
+    "intended parents": "surrogacy",
+    "dermatology": "beauty_aesthetics",
+    "cosmetic dermatology": "beauty_aesthetics",
+    "dermal filler": "beauty_aesthetics",
+    "lip filler": "beauty_aesthetics",
+    "conservationist": "animal_nature",
+    "wildlife conservation": "animal_nature",
+    "black hole": "space_astronomy",
+    "ebola virus": "world_news",
+    "physics": "science_discovery",
+    "sexual wellness": "sex_sexuality",
+    "sexual health": "sex_sexuality",
+    "sex therapy": "sex_sexuality",
+    "intimacy": "sex_sexuality",
+    "libido": "sex_sexuality",
+    "erectile dysfunction": "longevity_health",
+    "men's health": "longevity_health",
+    "tadalafil": "longevity_health",
+    "sildenafil": "longevity_health",
+    "pde5 inhibitor": "longevity_health",
+    "skincare": "beauty_aesthetics",
+    "skincare routine": "beauty_aesthetics",
+    "retinol": "beauty_aesthetics",
+    "botox": "beauty_aesthetics",
+    "cosmetic surgery": "beauty_aesthetics",
+    "aesthetic procedures": "beauty_aesthetics",
+    "anti-aging": "beauty_aesthetics",
+    "hyaluronic acid": "beauty_aesthetics",
+    "microneedling": "beauty_aesthetics",
+    "capsule wardrobe": "beauty_aesthetics",
+    "fashion deals": "beauty_aesthetics",
+    "glp 1": "glp1_weight_loss"
+  },
+  "blocked_entities": [
+    "_comment: Entities that should never be created. Too generic, topic labels, or noise.",
+    "world news",
+    "us news",
+    "finance",
+    "technology",
+    "cybersecurity",
+    "real estate",
+    "homelab",
+    "astronomy",
+    "ai",
+    "longevity & health",
+    "relationships & psychology",
+    "ai & artificial intelligence",
+    "artificial intelligence",
+    "shooting",
+    "drones",
+    "storms",
+    "siege",
+    "trust",
+    "dogs",
+    "oil",
+    "sun",
+    "crime",
+    "assault",
+    "murder",
+    "tanker",
+    "fires",
+    "immigration",
+    "football",
+    "athletics",
+    "robotics",
+    "renovation",
+    "discrimination",
+    "extortion",
+    "stalking",
+    "homicide",
+    "warfare",
+    "diplomacy",
+    "agriculture",
+    "social media",
+    "tourism",
+    "aviation",
+    "airline",
+    "mortgage",
+    "economy",
+    "manufacturing",
+    "hardware",
+    "education",
+    "music",
+    "security",
+    "citizen",
+    "americans",
+    "lower",
+    "irregular",
+    "revenue",
+    "earnings",
+    "stocks",
+    "bonds",
+    "crypto",
+    "investing",
+    "gold",
+    "running",
+    "travel",
+    "privacy",
+    "infrastructure",
+    "fertility",
+    "surrogacy",
+    "aging",
+    "genetics",
+    "school",
+    "blogging",
+    "programming",
+    "ceo",
+    "weather",
+    "pornography",
+    "midterms",
+    "western civilization",
+    "spot",
+    "beauty",
+    "astronomer",
+    "death toll",
+    "migrant",
+    "filler",
+    "policing",
+    "wildlife",
+    "flooding",
+    "drought",
+    "wildfire",
+    "surveillance",
+    "psychology",
+    "vulnerability",
+    "migration",
+    "geopolitics",
+    "ethics",
+    "governance",
+    "history",
+    "demographics",
+    "gaming",
+    "employment",
+    "silicon",
+    "basic materials",
+    "states",
+    "permits",
+    "hiking",
+    "legal ethics",
+    "contract law",
+    "swaps",
+    "gambling laws",
+    "venture capital",
+    "market share",
+    "regulation",
+    "lawsuit",
+    "legislation",
+    "investigation",
+    "settlement",
+    "acquisition",
+    "valuation",
+    "funding",
+    "policy",
+    "research",
+    "study",
+    "safety",
+    "prices",
+    "growth",
+    "investment",
+    "consumers",
+    "customers",
+    "employees",
+    "workers",
+    "students",
+    "parents",
+    "children",
+    "women",
+    "men",
+    "associated press",
+    "the associated press",
+    "reuters staff",
+    "agence france-presse",
+    "pa media",
+    "afp"
+  ]
+}

@@ -1,0 +1,34 @@
+flask>=3.1.0
+flask-cors>=5.0.0
+flask-apscheduler>=1.13.0
+gunicorn>=23.0.0
+sqlalchemy>=2.0.50
+kokoro>=0.9.0
+# edge-tts: free Microsoft Edge neural voices, the TTS_BACKEND=edge provider.
+# Unofficial endpoint - can break, which is why Kokoro stays the fallback.
+edge-tts==7.3.1
+soundfile>=0.13.0
+feedparser>=6.0.0
+httpx>=0.28.0
+anthropic>=0.52.0
+openai>=1.82.0
+pydub>=0.25.0
+python-dotenv>=1.0.0
+beautifulsoup4>=4.12.0
+markdownify>=1.2.0
+numpy<2.0
+pytest>=8.0.0
+rapidfuzz>=3.0.0
+unidecode>=1.3.0
+dspy>=2.6.0
+optuna>=3.0.0
+# Impersonates Chrome's TLS/JA3 + HTTP2 fingerprint. Sending Chrome's headers
+# over Python's TLS stack is a contradiction bot detection reads easily:
+# measured on 18 real URLs, this recovered 8 domains httpx could not and lost
+# on none. Cheaper than a headless browser, which the evidence says we do not
+# need - the article text is in the HTML.
+curl_cffi>=0.7
+# Real Chromium for hosts whose bot gate rejects TLS impersonation - nytimes.com
+# returns a DataDome 403 challenge before the subscriber cookie is evaluated.
+# Used ONLY for credentialed hosts after the cheap path fails (browser_fetch.py).
+playwright==1.63.0

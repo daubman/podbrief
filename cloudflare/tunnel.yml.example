@@ -1,0 +1,21 @@
+# Cloudflare Tunnel config for PodBrief
+#
+# Setup:
+#   1. Install cloudflared: https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/downloads/
+#   2. Login: cloudflared tunnel login
+#   3. Create tunnel: cloudflared tunnel create podbrief
+#   4. Copy the credentials JSON to cloudflare/credentials/<TUNNEL_UUID>.json
+#   5. Copy this file to tunnel.yml and update the tunnel UUID below
+#   6. Add DNS: cloudflared tunnel route dns podbrief your-subdomain.your-domain.com
+#   7. Start: docker compose --profile tunnel up -d
+
+tunnel: YOUR_TUNNEL_UUID_HERE
+credentials-file: /etc/cloudflared/YOUR_TUNNEL_UUID_HERE.json
+
+ingress:
+  - hostname: your-subdomain.your-domain.com
+    service: http://podbrief:5124
+    originRequest:
+      noTLSVerify: true
+
+  - service: http_status:404

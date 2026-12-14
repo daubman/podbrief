@@ -1,0 +1,2480 @@
+{
+ "0": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "sex_sexuality",
+  "id": 69594,
+  "title": "Peptide Therapy for Women: GLP-1 Weight Loss, Sexual Health and What to Know - FOX 26 Houston"
+ },
+ "1": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 64999,
+  "title": "'I've had no hot water or heating for most of my pregnancy'"
+ },
+ "2": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "relationships",
+  "id": 70335,
+  "title": "The Evolution of Marriage Vows"
+ },
+ "3": {
+  "class": "NEWS",
+  "arm": "kept",
+  "topic": "world_news",
+  "id": 59290,
+  "title": "India rejects court order to uphold decades-old water-sharing treaty with Pakistan"
+ },
+ "4": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "health_tech",
+  "id": 70146,
+  "title": "Beyond reimbursement: The business case for permanent virtual care"
+ },
+ "5": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "relationships",
+  "id": 71138,
+  "title": "Grandparenting Is Wonderful; It's Also Complicated"
+ },
+ "6": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 68239,
+  "title": "Canada offers air defense support for Ukraine as Zelenskyy visits"
+ },
+ "7": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "surrogacy",
+  "id": 70813,
+  "title": "Her daughter was born via surrogacy. For 2 years, the state didn\u2019t recognize her as a mom - USA Today"
+ },
+ "8": {
+  "class": "THIN",
+  "arm": "kept",
+  "topic": "world_news",
+  "id": 66976,
+  "title": "The Catholic Church in Poland Takes a Stand on Surrogacy and Faces a Battle to Defend Religious Education Classes"
+ },
+ "9": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "fertility",
+  "id": 69553,
+  "title": "High IVF Costs Are Driving More Americans Abroad for Fertility Treatment"
+ },
+ "10": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "surrogacy",
+  "id": 68996,
+  "title": "Inside the Collapse of a Surrogacy Agency That Cost Surrogates and Hopeful Parents Their Dreams and Money - Organized Crime and Corruption Reporting Project | OCCRP"
+ },
+ "11": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "relationships",
+  "id": 64699,
+  "title": "Your Office Romance Isn\u2019t Just Between Two People"
+ },
+ "12": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "health_tech",
+  "id": 67973,
+  "title": "Why $500 checks won\u2019t help Americans facing 15% increases in Obamacare premiums next year"
+ },
+ "13": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 69382,
+  "title": "As China rises, Australia is increasingly enmeshed in the US war machine. Is the alliance still worth the risk?"
+ },
+ "14": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 64948,
+  "title": "Containing Germany\u2019s Far Right"
+ },
+ "15": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "running_weightlifting",
+  "id": 63563,
+  "title": "Why Runners Don\u2019t Make It to the Starting Line on Marathon Day\u2014and Expert Advice for Getting There Feeling Strong and Fast"
+ },
+ "16": {
+  "class": "NEWS",
+  "arm": "kept",
+  "topic": "world_news",
+  "id": 61877,
+  "title": "How much oil is going through Hormuz? Why data doesn\u2019t match US claims"
+ },
+ "17": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 66142,
+  "title": "Conflict over Taiwan would be disastrous, de facto US ambassador warns"
+ },
+ "18": {
+  "class": "NEWS",
+  "arm": "kept",
+  "topic": "world_news",
+  "id": 59756,
+  "title": "Drones helped find people after Nepal floods but the search inside hydropower tunnels is a challenge"
+ },
+ "19": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 69492,
+  "title": "Iran war live: Houthis control Red Sea coast, Saudi pipeline shut down"
+ },
+ "20": {
+  "class": "PROMO",
+  "arm": "dropped",
+  "topic": "sex_sexuality",
+  "id": 71220,
+  "title": "the silence during Sexual Health Awareness Month - 90.5 Exeter Today"
+ },
+ "21": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 68646,
+  "title": "\u2018Everything changed\u2019: The human cost of 25 years of US wars"
+ },
+ "22": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "fertility",
+  "id": 69554,
+  "title": "After Her Infertility Diagnosis and a Successful IVF Journey, She Painted Lucky Clovers All Over Her Son\u2019s Nursery - Yahoo Lifestyle Canada"
+ },
+ "23": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 67302,
+  "title": "Netanyahu to sue Haaretz over claims UAE warned him before October 7 attack"
+ },
+ "24": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "parenting_family",
+  "id": 67916,
+  "title": "The Best Baby Bathtubs and Bath Seats"
+ },
+ "25": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "surrogacy",
+  "id": 68526,
+  "title": "Surrogate who had baby against parents\u2019 wishes pulls Supreme Court into high-profile custody fight"
+ },
+ "26": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "health_tech",
+  "id": 67429,
+  "title": "Healthcare AI\u2019s next test is integration"
+ },
+ "27": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "relationships",
+  "id": 67669,
+  "title": "How to trade a well-paying job for more work-life balance \u2014 without going broke"
+ },
+ "28": {
+  "class": "NEWS",
+  "arm": "kept",
+  "topic": "health_tech",
+  "id": 64743,
+  "title": "Tiny polymer particles keep water jets stable for longer"
+ },
+ "29": {
+  "class": "PROMO",
+  "arm": "dropped",
+  "topic": "sex_sexuality",
+  "id": 62483,
+  "title": "Lifter Unveils Digital Advertising Playbook for Navigating Men\u2019s Sexual Health Categories - EIN Presswire"
+ },
+ "30": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 64963,
+  "title": "Iran foreign ministry takes aim at Canada for support of U.S. actions in Strait of Hormuz"
+ },
+ "31": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "fertility",
+  "id": 66002,
+  "title": "TikTok Stars Squirmy and Grubs Expecting First Baby Together After Previously Sharing Unsuccessful IVF Journey"
+ },
+ "32": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 67759,
+  "title": "The Trump loyalty test: Will his supporters ever disagree with him?"
+ },
+ "33": {
+  "class": "PROMO",
+  "arm": "dropped",
+  "topic": "personal_finance_fire",
+  "id": 68705,
+  "title": "Varo Money $300 Bonus Via Finder"
+ },
+ "34": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 65733,
+  "title": "Fourteen on trial over deadliest English Channel crossing on record"
+ },
+ "35": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 64306,
+  "title": "Indonesia volcano eruption leaves 270,000 stranded as airports extend closure"
+ },
+ "36": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 67753,
+  "title": "Trump promises $5,000 payouts if GOP wins midterms: Can the US afford it?"
+ },
+ "37": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 70566,
+  "title": "More Than 120 Unaccounted for After Ferry Sinks in Indonesia"
+ },
+ "38": {
+  "class": "NEWS",
+  "arm": "kept",
+  "topic": "world_news",
+  "id": 63609,
+  "title": "Iran accuses the US of targeting a tanker near Kharg Island, and other Mideast news"
+ },
+ "39": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "relationships",
+  "id": 65053,
+  "title": "My Great Expectations and the Pursuit of Worth"
+ },
+ "40": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "personal_finance_fire",
+  "id": 70491,
+  "title": "Wrapping Up Our House Hacking Journey"
+ },
+ "41": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "surrogacy",
+  "id": 66670,
+  "title": "EPrivateClient - Parliamentary debate reignites calls for surrogacy law reform - Pam Insight"
+ },
+ "42": {
+  "class": "NEWS",
+  "arm": "kept",
+  "topic": "world_news",
+  "id": 59039,
+  "title": "Three minors killed in Colombia armed group crackdown"
+ },
+ "43": {
+  "class": "NEWS",
+  "arm": "kept",
+  "topic": "world_news",
+  "id": 63033,
+  "title": "Russia\u2019s jet-powered drones overwhelm Ukraine, killing dozens"
+ },
+ "44": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "relationships",
+  "id": 63541,
+  "title": "Why does almost nobody want to befriend older people like me \u2014 except scammers?"
+ },
+ "45": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "fertility",
+  "id": 66184,
+  "title": "Doctor explains how to help children understand puberty, reproductive health - Central Oregon Daily"
+ },
+ "46": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "personal_finance_fire",
+  "id": 66812,
+  "title": "\u2018We fear financial exploitation\u2019: Who will manage our finances if my wife and I become incapacitated?"
+ },
+ "47": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "surrogacy",
+  "id": 70366,
+  "title": "Testing the ethical boundaries of surrogacy - Yahoo"
+ },
+ "48": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "running_weightlifting",
+  "id": 65688,
+  "title": "In the Footsteps of a Hero"
+ },
+ "49": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "running_weightlifting",
+  "id": 71022,
+  "title": "The Best Spring Marathons to Run in 2026"
+ },
+ "50": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "relationships",
+  "id": 71439,
+  "title": "Secure Attachment and Youth Loneliness"
+ },
+ "51": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 65341,
+  "title": "Chrystia Freeland negotiated with Trump. Now she's watching a trade war unfold"
+ },
+ "52": {
+  "class": "NEWS",
+  "arm": "kept",
+  "topic": "world_news",
+  "id": 63029,
+  "title": "Bride walks down the aisle despite waist-deep flooding"
+ },
+ "53": {
+  "class": "NEWS",
+  "arm": "kept",
+  "topic": "world_news",
+  "id": 63463,
+  "title": "UAE pardons Egyptian dissident-poet al-Qaradawi facing 10 years in prison"
+ },
+ "54": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "running_weightlifting",
+  "id": 62171,
+  "title": "Strava Local Legends Reward Consistency, Not Speed. So Why Separate Them by Gender?"
+ },
+ "55": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "running_weightlifting",
+  "id": 64070,
+  "title": "Start Your Marathon Too Fast, and You Could Pay for It Later. Here\u2019s How to Stay in Control."
+ },
+ "56": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 65361,
+  "title": "U.S. sanctions Iranian airlines in aim to tighten economic squeeze as war spreads, oil rises"
+ },
+ "57": {
+  "class": "PROMO",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 70283,
+  "title": "The end times fascists are plotting their escape from our world. Our mission is clear | Naomi Klein and Astra Taylor"
+ },
+ "58": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "relationships",
+  "id": 64104,
+  "title": "Why potluck parties are making a big comeback in America"
+ },
+ "59": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 70437,
+  "title": "Ukrainian drone evades Russian helicopter fire to strike oil tanker"
+ },
+ "60": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "fertility",
+  "id": 61346,
+  "title": "How to Choose an IVF Treatment Program - Mass General Brigham"
+ },
+ "61": {
+  "class": "NEWS",
+  "arm": "kept",
+  "topic": "running_weightlifting",
+  "id": 62169,
+  "title": "After Surviving a Mid-Race Heart Attack, Ultrarunner Jeff Browning Says \u2018There Is a Path Forward\u2019 to Getting Back on the Trails"
+ },
+ "62": {
+  "class": "THIN",
+  "arm": "dropped",
+  "topic": "fertility",
+  "id": 68957,
+  "title": "Choi Si-hoon Addresses Post-IVF Struggles With Fitness Journey - \uc870\uc120\uc77c\ubcf4"
+ },
+ "63": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 63848,
+  "title": "Indonesia\u2019s main airport suspends flights due to Anak Krakatau eruption"
+ },
+ "64": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "personal_finance_fire",
+  "id": 63963,
+  "title": "The Sunday Best (09/06/2026)"
+ },
+ "65": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "health_tech",
+  "id": 68619,
+  "title": "Sean Duffy plans Omada Health (OMDA) stock sale from newly vested shares - Stock Titan"
+ },
+ "66": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "parenting_family",
+  "id": 67525,
+  "title": "How A.D.H.D. Changes as You Age"
+ },
+ "67": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "relationships",
+  "id": 68979,
+  "title": "How to End a Relationship Thoughtfully"
+ },
+ "68": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 66799,
+  "title": "Ukraine\u2019s Unexpected $27 Billion Budget Gap Rattles Europe"
+ },
+ "69": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "muscle_building",
+  "id": 64887,
+  "title": "The High Performance Journal"
+ },
+ "70": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "surrogacy",
+  "id": 68522,
+  "title": "Surrogate isn\u2019t the parent of the child she carried, Texas rules"
+ },
+ "71": {
+  "class": "NEWS",
+  "arm": "kept",
+  "topic": "glp1_weight_loss",
+  "id": 68898,
+  "title": "Eating only 8 hours a day may help control Type 1 diabetes"
+ },
+ "72": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 64813,
+  "title": "Russia shutters German consulate as diplomatic freeze deepens"
+ },
+ "73": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "running_weightlifting",
+  "id": 64068,
+  "title": "I Documented Every Problem in My Half Marathon Training. Here\u2019s How I Solved Each One\u2014and PR\u2019d."
+ },
+ "74": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "relationships",
+  "id": 69808,
+  "title": "The Hidden Burden of Being Loved Too Much"
+ },
+ "75": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 68647,
+  "title": "NAZA, the Israeli film revealing new layers of the Gaza genocide"
+ },
+ "76": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 67460,
+  "title": "Gander Welcomed Americans in 2001. Now, U.S.-Canada Tensions Hit Home"
+ },
+ "77": {
+  "class": "THIN",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 69646,
+  "title": "\u2018A lot of reminders of him\u2019: Dracut remembers Flight 11 pilot who was killed in Sept. 11 attacks - The Boston Globe"
+ },
+ "78": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 68575,
+  "title": "Iran-backed Houthi rebels seize strategic Red Sea port in Yemen"
+ },
+ "79": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 64526,
+  "title": "German chancellor faces tough times after first far-right party's state election win since Nazi era"
+ },
+ "80": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "relationships",
+  "id": 63942,
+  "title": "QUIZ: Ugh, I'll do it later. How much do you know about procrastination?"
+ },
+ "81": {
+  "class": "PROMO",
+  "arm": "dropped",
+  "topic": "sex_sexuality",
+  "id": 65851,
+  "title": "Stellenbosch nurse uses music campaign to promote adolescent sexual health - IOL"
+ },
+ "82": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 69770,
+  "title": "Yemen government forces say Houthi \u2018members, vehicles\u2019 targeted in Mocha"
+ },
+ "83": {
+  "class": "NEWS",
+  "arm": "kept",
+  "topic": "world_news",
+  "id": 59175,
+  "title": "U.S. Sanctions on Iran Cut Off Students from Tests Needed for Study Abroad"
+ },
+ "84": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "relationships",
+  "id": 63834,
+  "title": "Why more women carry the 'mental load' - and how couples can share it"
+ },
+ "85": {
+  "class": "PROMO",
+  "arm": "dropped",
+  "topic": "sex_sexuality",
+  "id": 65577,
+  "title": "Ohangwena schools to get sexual health and anti-GBV services - The Namibian -"
+ },
+ "86": {
+  "class": "NEWS",
+  "arm": "kept",
+  "topic": "world_news",
+  "id": 62022,
+  "title": "Israel releases Lebanese civilian, says five prisoners will be freed"
+ },
+ "87": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "muscle_building",
+  "id": 67589,
+  "title": "How Fast Do You Actually Lose Strength? Slower Than You Think"
+ },
+ "88": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "relationships",
+  "id": 71140,
+  "title": "Confessions of a Therapist Who Got Hooked on AI"
+ },
+ "89": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 68387,
+  "title": "A year after Charlie Kirk\u2019s death, are young voters turning on Trump?"
+ },
+ "90": {
+  "class": "NEWS",
+  "arm": "kept",
+  "topic": "world_news",
+  "id": 60541,
+  "title": "Summer transfers 2026: All to know as Premier League signings break records"
+ },
+ "91": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 66156,
+  "title": "Iran war live: US, Iran attack oil tankers; crude heads to $100"
+ },
+ "92": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 70750,
+  "title": "The New Moscow: A Digital Utopia Doubling as a Surveillance Trap"
+ },
+ "93": {
+  "class": "PROMO",
+  "arm": "dropped",
+  "topic": "health_tech",
+  "id": 68734,
+  "title": "Lifesaving Lincoln Laboratory device wins 2026 Excellence in Technology Transfer Award"
+ },
+ "94": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "running_weightlifting",
+  "id": 71024,
+  "title": "This Training Method Helped UTMB Winners Build World-Class Fatigue Resistance. It Can Boost Yours, Too."
+ },
+ "95": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "relationships",
+  "id": 70897,
+  "title": "How Many Times Can You Betray Me?"
+ },
+ "96": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 64053,
+  "title": "German far-right set for big win in eastern state - exit polls"
+ },
+ "97": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "relationships",
+  "id": 62937,
+  "title": "Do Premarital Sex Partners Still Reduce Marital Quality? An Update"
+ },
+ "98": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 69132,
+  "title": "Iran, Russia condemn Western economic sanctions and urge BRICS bloc to deepen economic ties"
+ },
+ "99": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 67284,
+  "title": "Land in limbo: BBC visits West Bank village in area earmarked by Israel for settlement"
+ },
+ "100": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 70613,
+  "title": "How to protect your laptop, phone and bike from thieves at uni"
+ },
+ "101": {
+  "class": "PROMO",
+  "arm": "dropped",
+  "topic": "health_tech",
+  "id": 64805,
+  "title": "Here's Why Teladoc's Integrated Care Business Deserves More Attention - TradingView"
+ },
+ "102": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "running_weightlifting",
+  "id": 62737,
+  "title": "We Tested Norr\u00f8na\u2019s Full Trail Running Collection\u2014Here\u2019s What\u2019s Worth Buying"
+ },
+ "103": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 64932,
+  "title": "Witness told Alan Jones he was \u2018the greatest broadcaster ever\u2019 while labelling SMH reporter a \u2018bitch\u2019"
+ },
+ "104": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 70707,
+  "title": "Russians are still fleeing abroad, citing fears of a new mobilization and a loss of freedom"
+ },
+ "105": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "surrogacy",
+  "id": 70115,
+  "title": "Surrogate who fled to Texas to avoid abortion appeals custody case to Supreme Court - The Hill"
+ },
+ "106": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "relationships",
+  "id": 70465,
+  "title": "4 Keys to Managing Endings"
+ },
+ "107": {
+  "class": "PROMO",
+  "arm": "dropped",
+  "topic": "relationships",
+  "id": 69520,
+  "title": "Stop Blaming Kids for Technology Designed to Capture Them"
+ },
+ "108": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 71385,
+  "title": "Could AI pose a threat to humanity, and can it be regulated?"
+ },
+ "109": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 68842,
+  "title": "Israel says it has destroyed major underground Hezbollah base"
+ },
+ "110": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "sex_sexuality",
+  "id": 64221,
+  "title": "MY HEALTH MY LIFE: MALE SEXUAL DYSFUNCTION: CAUSES, SYMPTOMS AND TREATMENT OPTIONS - Modern Ghana"
+ },
+ "111": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "relationships",
+  "id": 71440,
+  "title": "How to Measure Your Self-Discipline"
+ },
+ "112": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 64801,
+  "title": "Nepal holds a day of mourning after floods kill at least 1,300 people"
+ },
+ "113": {
+  "class": "PROMO",
+  "arm": "dropped",
+  "topic": "surrogacy",
+  "id": 67851,
+  "title": "Modern Family Surrogacy Celebrates Landmark Milestone of Over 600 Babies Delivered, Offering $80,000+ in Compensation to Empower Women and Build Families - Yahoo Finance"
+ },
+ "114": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "fertility",
+  "id": 66020,
+  "title": "Spain\u2019s FA to fund IVF, egg freezing for female football players, referees - Al Jazeera"
+ },
+ "115": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 64171,
+  "title": "Far-right AfD posts historic German state election win, exit polls show"
+ },
+ "116": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "running_weightlifting",
+  "id": 66486,
+  "title": "The 4-Week Comeback Training Plan for Runners Who Took the Summer Off Because of the Heat"
+ },
+ "117": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "health_tech",
+  "id": 68009,
+  "title": "As elective surgical volumes drag in 2026, health system execs say solid demand is still in sight"
+ },
+ "118": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "health_tech",
+  "id": 66454,
+  "title": "I did everything \u2018right\u2019 with my health insurance \u2014 and still got a surprise bill. Here\u2019s what I learned."
+ },
+ "119": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 69204,
+  "title": "Houthis take control of Yemen\u2019s entire Red Sea coast, reports say"
+ },
+ "120": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "relationships",
+  "id": 68084,
+  "title": "Looking Inward Won\u2019t Make You Authentic"
+ },
+ "121": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "surrogacy",
+  "id": 65086,
+  "title": "Surrogacy Costs: Fees, Pay and Insurance - Technology Org"
+ },
+ "122": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 65915,
+  "title": "U.S. Hits 5 Iranian Oil Tankers, Citing Attempted Strikes on Warship"
+ },
+ "123": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "relationships",
+  "id": 69773,
+  "title": "China\u2019s marriage crisis: The search for love"
+ },
+ "124": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "relationships",
+  "id": 69930,
+  "title": "My Friend Pocketed the Money From Our Charity Event. What Should I Do?"
+ },
+ "125": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 69491,
+  "title": "Former top US diplomat reveals mistakes made after 9/11 attacks"
+ },
+ "126": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 64282,
+  "title": "Germany\u2019s Far Right Just Misses Majority in Crucial State Election"
+ },
+ "127": {
+  "class": "PROMO",
+  "arm": "dropped",
+  "topic": "sex_sexuality",
+  "id": 67419,
+  "title": "Every Body: Rethinking Sexual Health Education - Observatory - Institute for the Future of Education"
+ },
+ "128": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "health_tech",
+  "id": 68005,
+  "title": "Optum Health CEO pulls back curtain on turnaround"
+ },
+ "129": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 64108,
+  "title": "How significant are the Yemeni government\u2019s military gains against Houthis?"
+ },
+ "130": {
+  "class": "PROMO",
+  "arm": "kept",
+  "topic": "sex_sexuality",
+  "id": 62608,
+  "title": "Two-for-one HIV test kits available for World Sexual Health Day - Taipei Times"
+ },
+ "131": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 67306,
+  "title": "Several dead, dozens missing after ferry fire in Philippines tourist spot"
+ },
+ "132": {
+  "class": "NEWS",
+  "arm": "kept",
+  "topic": "world_news",
+  "id": 63770,
+  "title": "Robin Morgan, Voice of Radical Feminism, Dies at 85"
+ },
+ "133": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "surrogacy",
+  "id": 70685,
+  "title": "How did US woman became surrogate for Chinese billionaire Xu Bo? Here's all we know about the surrogacy network | Hindustan Times - Hindustan Times"
+ },
+ "134": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "personal_finance_fire",
+  "id": 65185,
+  "title": "277.  \u201cHe has $100K of debt. Should I still marry him?\u201d"
+ },
+ "135": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "health_tech",
+  "id": 65692,
+  "title": "CMS puts more pressure on DME suppliers as part of anti-fraud push"
+ },
+ "136": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "relationships",
+  "id": 66443,
+  "title": "How to fight with the people we care about, illustrated"
+ },
+ "137": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "parenting_family",
+  "id": 64064,
+  "title": "Parents who are really good at handling tantrums do 5 things\u2014their kids become more emotionally intelligent, says psychologist"
+ },
+ "138": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 69866,
+  "title": "Saudi Arabia\u2019s Oil \u2018Lifeline\u2019 Was Attacked. Here\u2019s What to Know."
+ },
+ "139": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "relationships",
+  "id": 69519,
+  "title": "How to Build Hope When Your Relationship Feels Stuck"
+ },
+ "140": {
+  "class": "NEWS",
+  "arm": "kept",
+  "topic": "world_news",
+  "id": 67145,
+  "title": "Deadly Philippines ferry fire leaves scores of people missing"
+ },
+ "141": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 70593,
+  "title": "The GDR and Vietnam: From Fake Coffee to Coffee Empire"
+ },
+ "142": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "health_tech",
+  "id": 65694,
+  "title": "Cambia Health Solutions, Arkansas Blue Cross affiliation set for October closure"
+ },
+ "143": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 69496,
+  "title": "Saudi Arabia says East-West pipeline hit by drones launched from Iraq"
+ },
+ "144": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "running_weightlifting",
+  "id": 68318,
+  "title": "Norda 055 Review: The Plateless Trail Super Shoe That Performs Under Pressure"
+ },
+ "145": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "parenting_family",
+  "id": 68681,
+  "title": "Cold Plunge Tips for First-Timers"
+ },
+ "146": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 71363,
+  "title": "Houthis seize 2 strategic Red Sea islands, and other Mideast developments"
+ },
+ "147": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 68069,
+  "title": "Houthis capture Yemeni town of Mocha: Why it\u2019s important"
+ },
+ "148": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 64982,
+  "title": "The Iranian school struck in the war's earliest attacks is now a memorial for children"
+ },
+ "149": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 66133,
+  "title": "US strikes Iranian oil tankers as Tehran targets American base in Jordan"
+ },
+ "150": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "relationships",
+  "id": 71437,
+  "title": "What Happens to Siblings When Parents Age"
+ },
+ "151": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "relationships",
+  "id": 71438,
+  "title": "Why Mudita Is a Therapist's Superpower"
+ },
+ "152": {
+  "class": "NEWS",
+  "arm": "kept",
+  "topic": "world_news",
+  "id": 62096,
+  "title": "Norway Seizes Russian Ship, Testing Moscow in the High Arctic"
+ },
+ "153": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 69975,
+  "title": "One dead and more than 30 missing after ferry sinks off Vanuatu coast in rough seas"
+ },
+ "154": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 70759,
+  "title": "Trump urges Ukraine to stop \u2018knocking out\u2019 Russian oil refineries as U.S. diesel hits record"
+ },
+ "155": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "surrogacy",
+  "id": 64754,
+  "title": "Middle-aged men \u2018buying babies\u2019: Concerns raised over UK surrogacy applicants - christian.org.uk"
+ },
+ "156": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "parenting_family",
+  "id": 68479,
+  "title": "How to Do a Fall Reset, According to Artists, Chefs and Writers"
+ },
+ "157": {
+  "class": "PROMO",
+  "arm": "dropped",
+  "topic": "sex_sexuality",
+  "id": 62480,
+  "title": "Sexual Health Is Health: Testing, Treatment and Prevention for All, says AHF - Business Wire"
+ },
+ "158": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "personal_finance_fire",
+  "id": 65589,
+  "title": "How I use Savewise to stack shopping portals, credit card offers and cash back for bigger rewards"
+ },
+ "159": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 71328,
+  "title": "What Is Driving Diesel Prices Up? Energy Chaos Caused by Two Wars."
+ },
+ "160": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "relationships",
+  "id": 64002,
+  "title": "Dog parks are an antidote to the isolation and divisions that social media can fuel"
+ },
+ "161": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "surrogacy",
+  "id": 68123,
+  "title": "\"We gave it everything\": UK gay couple distraught after parliament refuses to update surrogacy laws - LGBTQ Nation"
+ },
+ "162": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 64322,
+  "title": "Watch: Anti-migrant boat protesters block roads in Portsmouth"
+ },
+ "163": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "running_weightlifting",
+  "id": 64792,
+  "title": "A Sports Cardiologist Explains When\u2014and Why\u2014to Cut Out Alcohol So You Can Run Stronger on Race Day"
+ },
+ "164": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 65322,
+  "title": "UK Imposes Sanctions on Israeli Settlements in West Bank, Accuses Settlers of Ethnic Cleansing"
+ },
+ "165": {
+  "class": "NEWS",
+  "arm": "kept",
+  "topic": "world_news",
+  "id": 60407,
+  "title": "Attacks in Black Sea Threaten to Strangle Global Grain Supply"
+ },
+ "166": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "relationships",
+  "id": 64025,
+  "title": "That sound you hear is not the world ending \u2013 it\u2019s liberalism being monstered | Waleed Aly"
+ },
+ "167": {
+  "class": "NEWS",
+  "arm": "kept",
+  "topic": "world_news",
+  "id": 61104,
+  "title": "Iran strikes Kuwait as Trump says renewed Mideast hostilities will not last 'too long'"
+ },
+ "168": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "personal_finance_fire",
+  "id": 68399,
+  "title": "I asked my husband to pay into my pension when we had a child - here's why"
+ },
+ "169": {
+  "class": "PROMO",
+  "arm": "dropped",
+  "topic": "running_weightlifting",
+  "id": 69143,
+  "title": "NordicTrack + iFIT Is the Personal Trainer That Takes You Everywhere"
+ },
+ "170": {
+  "class": "NEWS",
+  "arm": "kept",
+  "topic": "world_news",
+  "id": 59273,
+  "title": "Satsuki Katayama, the Woman at the Center of Japan\u2019s Currency Fight"
+ },
+ "171": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 67293,
+  "title": "The one thing you need to do to succeed - according to top bosses"
+ },
+ "172": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "surrogacy",
+  "id": 71206,
+  "title": "Surrogate mother who refused abortion makes emergency appeal to SCOTUS in custody dispute - Christian Post"
+ },
+ "173": {
+  "class": "THIN",
+  "arm": "dropped",
+  "topic": "fertility",
+  "id": 70166,
+  "title": "Monash IVF Group Ltd Share Price - MVF, RNS News, Articles, Quotes, & Charts (ASX:MVF) - Proactive financial news"
+ },
+ "174": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "health_tech",
+  "id": 66845,
+  "title": "How video games are changing medical education"
+ },
+ "175": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 71408,
+  "title": "U.S. Sanctions Russian Bank in Latest Target for Campaign Against Iran"
+ },
+ "176": {
+  "class": "NEWS",
+  "arm": "kept",
+  "topic": "world_news",
+  "id": 59614,
+  "title": "These Ukrainian Children Go to School Underground. They\u2019re the Lucky Ones."
+ },
+ "177": {
+  "class": "PROMO",
+  "arm": "dropped",
+  "topic": "personal_finance_fire",
+  "id": 66120,
+  "title": "H&R Block Coupon: 25% Off DIY + Tax Pro Assist"
+ },
+ "178": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "relationships",
+  "id": 70859,
+  "title": "Single Mothers Are Getting Older"
+ },
+ "179": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 64029,
+  "title": "Shoebridge criticises Labor response after IDF officer\u2019s \u2018reprehensible\u2019 comments on deadly Zomi Frankcom strike"
+ },
+ "180": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 64186,
+  "title": "Why is Argentina reviving the Falklands dispute?"
+ },
+ "181": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 65970,
+  "title": "What we know about masked anti-migrant protesters in the UK"
+ },
+ "182": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "relationships",
+  "id": 68680,
+  "title": "How to End a Relationship Thoughtfully"
+ },
+ "183": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 66088,
+  "title": "Tung Chee-hwa, Who Led Hong Kong After Its Return to China, Dies at 89"
+ },
+ "184": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 64440,
+  "title": "Germany's far-right achieves an electoral breakthrough in key state election"
+ },
+ "185": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 67161,
+  "title": "At Least 5 Dead, More Than 80 Missing After Ferry Fire in the Philippines"
+ },
+ "186": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 64435,
+  "title": "Germany's far-right AfD says 'democracy demands' parties work with them after state election win"
+ },
+ "187": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 70424,
+  "title": "Strike on Iranian cargo ship in the Strait of Hormuz kills 1, Iranian media say"
+ },
+ "188": {
+  "class": "PROMO",
+  "arm": "dropped",
+  "topic": "sex_sexuality",
+  "id": 62609,
+  "title": "Sexual health nurses spotlighted as \u2018unique and vital role\u2019 on World Sexual Health Day - Nursing in Practice"
+ },
+ "189": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "relationships",
+  "id": 71139,
+  "title": "Winning the Conversation, Losing the Connection"
+ },
+ "190": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "parenting_family",
+  "id": 64525,
+  "title": "The Last Thing Teenagers Will Let You Teach Them"
+ },
+ "191": {
+  "class": "PROMO",
+  "arm": "dropped",
+  "topic": "health_tech",
+  "id": 66844,
+  "title": "Judi Health, Employers Health team up to launch new PBM model, StarkRx"
+ },
+ "192": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 67757,
+  "title": "Houthis advance along Yemen\u2019s southern Red Sea coast"
+ },
+ "193": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "health_tech",
+  "id": 68620,
+  "title": "Omada Health CFO Steven L. Cook Forfeits 2,010 Shares at $22.77 Each (NASDAQ: OMDA) - Kalkine Media"
+ },
+ "194": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 69221,
+  "title": "Watch: Americans remember on 25th anniversary"
+ },
+ "195": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "relationships",
+  "id": 68592,
+  "title": "Dopamine Sites Sell Nothing, and People Cannot Get Enough"
+ },
+ "196": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 65660,
+  "title": "UK announces sanctions on West Bank settlements prompting furious Israeli response"
+ },
+ "197": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "parenting_family",
+  "id": 64136,
+  "title": "I\u2019m a father of three who studies the impact of artificial intelligence: this is what parents need to know about AI - The Guardian"
+ },
+ "198": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 64595,
+  "title": "5 dead after crash at Miami Airport. And, Germany's far-right wins state election"
+ },
+ "199": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "relationships",
+  "id": 69262,
+  "title": "Why making friends at university feels harder than it really is"
+ },
+ "200": {
+  "class": "PROMO",
+  "arm": "dropped",
+  "topic": "health_tech",
+  "id": 65796,
+  "title": "Put patients at the centre of medical AI governance"
+ },
+ "201": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 67190,
+  "title": "Four takeaways from Trump's speech at first Republican midterms convention"
+ },
+ "202": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 66864,
+  "title": "Watch: Europe's royalty pay last respects to King Harald V in Norway"
+ },
+ "203": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 69192,
+  "title": "US holds memorials for the 9/11 attacks, 25 years later"
+ },
+ "204": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "running_weightlifting",
+  "id": 65934,
+  "title": "Brooks Glycerin GTS 23 Adds Subtle Stability to Our Favorite Daily Trainer\u2014Without Changing the Plush Ride"
+ },
+ "205": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "surrogacy",
+  "id": 68686,
+  "title": "A ban on surrogacy limits women\u2019s options - telegraph.co.uk"
+ },
+ "206": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 67288,
+  "title": "Migraines and acne among five more conditions pharmacists can treat"
+ },
+ "207": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "parenting_family",
+  "id": 68492,
+  "title": "Has gentle parenting gone too far?"
+ },
+ "208": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "relationships",
+  "id": 67734,
+  "title": "Who People Talk to When They're Struggling"
+ },
+ "209": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "running_weightlifting",
+  "id": 67999,
+  "title": "The Hoka Tecton X 4 Review: They\u2019re Fast, Light, and Ready for Rocky Trails"
+ },
+ "210": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 70018,
+  "title": "One dead, 102 rescued from Indonesian ferry that went missing in Java Sea"
+ },
+ "211": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "relationships",
+  "id": 70466,
+  "title": "Two Ways to Unwittingly Make Your Loved One Feel Worse"
+ },
+ "212": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "personal_finance_fire",
+  "id": 70492,
+  "title": "617 | The Hidden Assumption in Every Retirement Calculator"
+ },
+ "213": {
+  "class": "NEWS",
+  "arm": "kept",
+  "topic": "world_news",
+  "id": 66416,
+  "title": "Thousands Gather for Funeral of Norway\u2019s King Harald"
+ },
+ "214": {
+  "class": "THIN",
+  "arm": "dropped",
+  "topic": "running_weightlifting",
+  "id": 64793,
+  "title": "He Ran One 5K. Now He\u2019s Training for the New York City Marathon."
+ },
+ "215": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "surrogacy",
+  "id": 68124,
+  "title": "McKenna West Asks Supreme Court to Intervene in Surrogacy Baby Fight"
+ },
+ "216": {
+  "class": "NEWS",
+  "arm": "kept",
+  "topic": "world_news",
+  "id": 62136,
+  "title": "South Korea's AI rally is reshaping romance, reality shows and academic preferences"
+ },
+ "217": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 70907,
+  "title": "The situation in Iran is dangerously escalating \u2013 but whatever you do, don\u2019t call it a war | Arwa Mahdawi"
+ },
+ "218": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 64185,
+  "title": "Trump administration appeals again to US Supreme Court over mail-in voting"
+ },
+ "219": {
+  "class": "THIN",
+  "arm": "dropped",
+  "topic": "relationships",
+  "id": 67499,
+  "title": "All grown-ups were once children, but only few of them remember it"
+ },
+ "220": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "relationships",
+  "id": 67568,
+  "title": "How Fatherhood Transforms Men: An Interview With Darby Saxbe"
+ },
+ "221": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "personal_finance_fire",
+  "id": 68102,
+  "title": "A Short History of Trend-Following and Momentum"
+ },
+ "222": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "running_weightlifting",
+  "id": 66487,
+  "title": "Focusing on This Simple Metric During Easy Days Makes Your Stride Feel Smoother so You Run With Less Effort"
+ },
+ "223": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 64433,
+  "title": "Social Media in China Is Getting Really Dark"
+ },
+ "224": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 64927,
+  "title": "Hijacking pirates exploit regional chaos to return to seas off Somalia"
+ },
+ "225": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "running_weightlifting",
+  "id": 68002,
+  "title": "At 71, Nora Cary Is Breaking Age-Group Records\u2014and Setting New Personal Bests. Her Secret Is Surprisingly Simple."
+ },
+ "226": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "relationships",
+  "id": 65220,
+  "title": "Motherhood in the Trenches: What Do We Owe Postpartum Women?"
+ },
+ "227": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "sex_sexuality",
+  "id": 71219,
+  "title": "Largest trans sex and health survey highlights resilience and progress - OUTinPerth"
+ },
+ "228": {
+  "class": "NEWS",
+  "arm": "kept",
+  "topic": "world_news",
+  "id": 65464,
+  "title": "Napoli\u2019s Scott McTominay undergoes successful heart surgery"
+ },
+ "229": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "personal_finance_fire",
+  "id": 67665,
+  "title": "Here\u2019s how to avoid a six-figure error that many retirees make with their company stock"
+ },
+ "230": {
+  "class": "NEWS",
+  "arm": "kept",
+  "topic": "world_news",
+  "id": 59026,
+  "title": "Oil prices climb as US, Iranian attacks stoke fears of escalation"
+ },
+ "231": {
+  "class": "PROMO",
+  "arm": "dropped",
+  "topic": "surrogacy",
+  "id": 71472,
+  "title": "Miracle Surrogacy Welcomes Over 100 Families to Back-to-School Celebrations"
+ },
+ "232": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 66116,
+  "title": "U.S. will ban dairy products, motorcycles and most alcoholic beverages from Canada"
+ },
+ "233": {
+  "class": "NEWS",
+  "arm": "kept",
+  "topic": "world_news",
+  "id": 59901,
+  "title": "Nepal rescuers race to reach 900 missing hydropower workers"
+ },
+ "234": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 69682,
+  "title": "The world reconsiders America"
+ },
+ "235": {
+  "class": "NEWS",
+  "arm": "kept",
+  "topic": "world_news",
+  "id": 60339,
+  "title": "Why do US troops have history with this Thai city?"
+ },
+ "236": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "fertility",
+  "id": 66001,
+  "title": "Jessel Taank Says Erin Lichy Sharing Her IVF Journey Was \"Not Her Story to Tell\" - Bravo"
+ },
+ "237": {
+  "class": "PROMO",
+  "arm": "dropped",
+  "topic": "health_tech",
+  "id": 66862,
+  "title": "Independent Model Estimates Up To $11,142 in Gross Medical Cost Savings Per Member Over Five Years for Omada\u2019s GLP-1 Program - The Manila Times"
+ },
+ "238": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 65744,
+  "title": "Yemen\u2019s war is back: A new battle for Sanaa and the Red Sea"
+ },
+ "239": {
+  "class": "THIN",
+  "arm": "dropped",
+  "topic": "health_tech",
+  "id": 70145,
+  "title": "SNFs face growing pressure to improve outcomes"
+ },
+ "240": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 68210,
+  "title": "Trump on Iran war regrets: \"You can always question yourself a little bit\""
+ },
+ "241": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 69104,
+  "title": "Houthis claim major advance in Yemen and tighten grip on Red Sea shipping lane"
+ },
+ "242": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 64168,
+  "title": "German exit polls suggest far-right party has big lead in regional election"
+ },
+ "243": {
+  "class": "NEWS",
+  "arm": "kept",
+  "topic": "relationships",
+  "id": 62439,
+  "title": "Beyond the 'Great Divide': What we really know about political polarization"
+ },
+ "244": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 65976,
+  "title": "Hundreds of flights delayed, cancelled after UK air traffic control glitch"
+ },
+ "245": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "health_tech",
+  "id": 70137,
+  "title": "Trinity Health Michigan lays off 557 in IT and engineering"
+ },
+ "246": {
+  "class": "NEWS",
+  "arm": "kept",
+  "topic": "world_news",
+  "id": 61279,
+  "title": "Homeward bound USS Abraham Lincoln stops in Pattaya"
+ },
+ "247": {
+  "class": "PROMO",
+  "arm": "dropped",
+  "topic": "relationships",
+  "id": 71141,
+  "title": "How Many Times Can You Betray Me? (Ad Free)"
+ },
+ "248": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "relationships",
+  "id": 70464,
+  "title": "Why Common Annoyances Corrode Romantic Love"
+ },
+ "249": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 67947,
+  "title": "Yemen's Houthis reportedly seize strategic Red Sea port of Mokha"
+ },
+ "250": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "running_weightlifting",
+  "id": 66485,
+  "title": "Don\u2019t Let a Calf Strain Sideline You. Learn the Causes, Treatments, and Prevention Tips Every Runner Needs to Know."
+ },
+ "251": {
+  "class": "NEWS",
+  "arm": "kept",
+  "topic": "world_news",
+  "id": 60451,
+  "title": "Nepal intensifies relief and recovery efforts after deadly floods, UN says"
+ },
+ "252": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "relationships",
+  "id": 70611,
+  "title": "Why I'm doing a September reset and how you can create a new routine"
+ },
+ "253": {
+  "class": "NEWS",
+  "arm": "kept",
+  "topic": "world_news",
+  "id": 59893,
+  "title": "Munitions vehicle explodes killing five in Idlib"
+ },
+ "254": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "relationships",
+  "id": 70178,
+  "title": "This Is What Women\u2019s Self-Defense Looks Like"
+ },
+ "255": {
+  "class": "NEWS",
+  "arm": "kept",
+  "topic": "world_news",
+  "id": 59388,
+  "title": "Why did Modi urge Putin to end Ukraine war - and will he listen?"
+ },
+ "256": {
+  "class": "PROMO",
+  "arm": "dropped",
+  "topic": "health_tech",
+  "id": 65154,
+  "title": "From fragmented healthcare data to intelligent action in the age of AI"
+ },
+ "257": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 70755,
+  "title": "Inside Moscow\u2019s High-Tech Surveillance Turn"
+ },
+ "258": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "running_weightlifting",
+  "id": 68000,
+  "title": "Master These 2 Skills to Finish Long Runs Strong"
+ },
+ "259": {
+  "class": "NEWS",
+  "arm": "kept",
+  "topic": "world_news",
+  "id": 63019,
+  "title": "'I'd rather die than ring the police': Distrust and fear in Middlesbrough after A66 crash"
+ },
+ "260": {
+  "class": "PROMO",
+  "arm": "dropped",
+  "topic": "sex_sexuality",
+  "id": 62481,
+  "title": "This World Sexual Health Day, we highlight the importance of consent and protection."
+ },
+ "261": {
+  "class": "THIN",
+  "arm": "dropped",
+  "topic": "parenting_family",
+  "id": 70371,
+  "title": "Goshen Community Schools hold parenting strategy summit to build student confidence - WSBT"
+ },
+ "262": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "relationships",
+  "id": 69109,
+  "title": "I went to a dinner party, brought an appetizer and wine \u2014 and the host charged me $60. Should I cut ties with her?"
+ },
+ "263": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "personal_finance_fire",
+  "id": 70537,
+  "title": "People Hate Paying Taxes More Than They Like Making Money"
+ },
+ "264": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 64931,
+  "title": "Canada\u2019s retaliatory US tariffs take effect as trade dispute grows"
+ },
+ "265": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 70308,
+  "title": "Fighting continues between Yemen gov\u2019t forces, Houthis: What is the latest?"
+ },
+ "266": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "relationships",
+  "id": 62661,
+  "title": "Gloria Steinem hosted salons in her living room for decades\u2014how to gather for conversation and connection, says expert"
+ },
+ "267": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "relationships",
+  "id": 69233,
+  "title": "What Is \u2018Dial-Toning\u2019 in Dating"
+ },
+ "268": {
+  "class": "THIN",
+  "arm": "dropped",
+  "topic": "health_tech",
+  "id": 64197,
+  "title": "Omada Health, Inc. Common Stock (NASDAQ: OMDA) Share Price, OMDA Stock News, OMDA Share Price & Updates - Kalkine"
+ },
+ "269": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 70565,
+  "title": "Russian Strikes on Ukraine Hits Near David Petraeus, ex-C.I.A. Chief"
+ },
+ "270": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "glp1_weight_loss",
+  "id": 70918,
+  "title": "How $500 explains Republican health policy, and the GLP-1 Rx wave"
+ },
+ "271": {
+  "class": "PROMO",
+  "arm": "dropped",
+  "topic": "health_tech",
+  "id": 68021,
+  "title": "Members and revenue nearly tripled at Omada Health - Stock Titan"
+ },
+ "272": {
+  "class": "PROMO",
+  "arm": "dropped",
+  "topic": "surrogacy",
+  "id": 64494,
+  "title": "Polish Bishops Conference calls for an end to surrogacy"
+ },
+ "273": {
+  "class": "THIN",
+  "arm": "dropped",
+  "topic": "sex_sexuality",
+  "id": 68700,
+  "title": "Cambodia Urged to Invest in Sex Education as Youth Face Health Information Gaps - Kiripost"
+ },
+ "274": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 65134,
+  "title": "Highest paid world leader to get salary increase of $1 million"
+ },
+ "275": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 71364,
+  "title": "After decades of insurgency, Muslim region in Philippines votes in its first parliamentary election"
+ },
+ "276": {
+  "class": "NEWS",
+  "arm": "kept",
+  "topic": "world_news",
+  "id": 63724,
+  "title": "US military hits 3 Iranian oil tankers after saying Navy warships were targeted with missiles"
+ },
+ "277": {
+  "class": "PROMO",
+  "arm": "dropped",
+  "topic": "surrogacy",
+  "id": 62586,
+  "title": "Gloria Steinem, a Voice Against Commercial Surrogacy - National Review"
+ },
+ "278": {
+  "class": "PROMO",
+  "arm": "dropped",
+  "topic": "personal_finance_fire",
+  "id": 70355,
+  "title": "The Sunday Best (09/13/2026)"
+ },
+ "279": {
+  "class": "THIN",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 68272,
+  "title": "At BRICS Summit, China and India Vie for Influence"
+ },
+ "280": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 71071,
+  "title": "Can a party be leftist and Zionist?"
+ },
+ "281": {
+  "class": "PROMO",
+  "arm": "dropped",
+  "topic": "sex_sexuality",
+  "id": 71218,
+  "title": "Sexual Health Awareness Week: Council urges young women to get tested as chlamydia screening rates fall - West Sussex County Council"
+ },
+ "282": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 64651,
+  "title": "Plans for major overhaul of councils halted"
+ },
+ "283": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "health_tech",
+  "id": 66253,
+  "title": "Hospitals need better SUD care. Team-based approaches are bringing results"
+ },
+ "284": {
+  "class": "THIN",
+  "arm": "dropped",
+  "topic": "health_tech",
+  "id": 68618,
+  "title": "Omada Health (OMDA) holder plans sale after RSU vesting - Stock Titan"
+ },
+ "285": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "relationships",
+  "id": 69235,
+  "title": "The Psychology of Asking Your Partner for Help"
+ },
+ "286": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 68772,
+  "title": "9/11 widow blasts Saudi Arabia in annual ceremony"
+ },
+ "287": {
+  "class": "NEWS",
+  "arm": "kept",
+  "topic": "world_news",
+  "id": 60517,
+  "title": "Fatal Sydney shooting could be another case of mistaken identity, police say"
+ },
+ "288": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "running_weightlifting",
+  "id": 68001,
+  "title": "The Runner\u2019s World Guide to Picking Your Ideal Race"
+ },
+ "289": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "glp1_weight_loss",
+  "id": 71050,
+  "title": "No more Nordisk as Novo goes it alone amid rebranding push"
+ },
+ "290": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "relationships",
+  "id": 64616,
+  "title": "'Ah! Rejected, yet again': How this 45-year-old turned his 'demoralizing' job search into a one-man show"
+ },
+ "291": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "health_tech",
+  "id": 69624,
+  "title": "SCAN CEO Sachin Jain is publishing a book on ethical healthcare leadership. Here's why"
+ },
+ "292": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 64187,
+  "title": "Witkoff says peace talks have been \u2018very meaningful\u2019 in Ukraine"
+ },
+ "293": {
+  "class": "PROMO",
+  "arm": "dropped",
+  "topic": "personal_finance_fire",
+  "id": 64584,
+  "title": "Talk Your Book: AI Winners & Losers"
+ },
+ "294": {
+  "class": "NEWS",
+  "arm": "kept",
+  "topic": "world_news",
+  "id": 59912,
+  "title": "U.S. officials defend deal with controversial Venezuelan oil baron"
+ },
+ "295": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "personal_finance_fire",
+  "id": 65794,
+  "title": "\u201cI\u2019d Testify, But I\u2019m Not Senior Enough\u201d and Other Physician Misconceptions About Expert Witness Roles"
+ },
+ "296": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 64671,
+  "title": "Serbia holds funeral for convicted war criminal Ratko Mladic"
+ },
+ "297": {
+  "class": "NEWS",
+  "arm": "kept",
+  "topic": "world_news",
+  "id": 60654,
+  "title": "Oh My: Syria\u2019s Passport Photo Was Stolen, Watermark And All"
+ },
+ "298": {
+  "class": "NEWS",
+  "arm": "kept",
+  "topic": "world_news",
+  "id": 63789,
+  "title": "Majority Russian-speaking city in Ukraine considers language ban in the arts"
+ },
+ "299": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 69479,
+  "title": "When an avalanche killed climber Nirmal Purja, his friends faced the hardest mission of all"
+ },
+ "300": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 71379,
+  "title": "Man admits drugging and raping wife over 20 years"
+ },
+ "301": {
+  "class": "NEWS",
+  "arm": "kept",
+  "topic": "world_news",
+  "id": 63469,
+  "title": "Bolivian military barracks explosion kills at least 10"
+ },
+ "302": {
+  "class": "NEWS",
+  "arm": "kept",
+  "topic": "world_news",
+  "id": 70528,
+  "title": "Alan Jones told prominent athlete \u2018I would like to be kissing you all night\u2019 after alleged assault, trial hears"
+ },
+ "303": {
+  "class": "THIN",
+  "arm": "dropped",
+  "topic": "health_tech",
+  "id": 68022,
+  "title": "Omada Health President Shao Wei-Li Forfeits 1,843 Shares at $22.77 Each (NASDAQ: OMDA)"
+ },
+ "304": {
+  "class": "THIN",
+  "arm": "dropped",
+  "topic": "surrogacy",
+  "id": 68527,
+  "title": "Don\u2019t regulate surrogacy. Abolish it, says daughter of surrogate mother - The Catholic Weekly"
+ },
+ "305": {
+  "class": "PROMO",
+  "arm": "dropped",
+  "topic": "relationships",
+  "id": 68100,
+  "title": "Master Gottman Therapist Brings Research-Based Couples Workshop to Raleigh September 19th \u2013 20th, 2026 - The National Law Review"
+ },
+ "306": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 65268,
+  "title": "First Thing: Trade dispute escalates as new Canadian tariffs on US goods come into effect"
+ },
+ "307": {
+  "class": "NEWS",
+  "arm": "kept",
+  "topic": "world_news",
+  "id": 64991,
+  "title": "A&E did not get the basics right - my son's life was ruined at 32"
+ },
+ "308": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 64663,
+  "title": "Will Trump succeed in restarting Russia-Ukraine peace talks?"
+ },
+ "309": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 65347,
+  "title": "New Yorkers were 'lied' to about toxic air after 9/11 attacks, says Mamdani"
+ },
+ "310": {
+  "class": "NEWS",
+  "arm": "kept",
+  "topic": "world_news",
+  "id": 58941,
+  "title": "Mansour Abbas Recruits Yoav Segalovitz to Join Raam Party in Israeli Election"
+ },
+ "311": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 65967,
+  "title": "Chris Mason: Burnham looks to show he will go further than Starmer with West Bank sanctions"
+ },
+ "312": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "running_weightlifting",
+  "id": 69752,
+  "title": "What Runners Actually Eat When Carb Loading for Race Day"
+ },
+ "313": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 63789,
+  "title": "Majority Russian-speaking city in Ukraine considers language ban in the arts"
+ },
+ "314": {
+  "class": "PROMO",
+  "arm": "dropped",
+  "topic": "parenting_family",
+  "id": 70370,
+  "title": "Goshen Community Schools hold parenting strategy summit to build student confidence - WSBT"
+ },
+ "315": {
+  "class": "THIN",
+  "arm": "dropped",
+  "topic": "health_tech",
+  "id": 68616,
+  "title": "Omada Health (NASDAQ: OMDA) officer lines up new stock sale after plan trades - Stock Titan"
+ },
+ "316": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 67472,
+  "title": "'I'll never trust them again': Some Afghans who helped the U.S. post-9/11 regret it"
+ },
+ "317": {
+  "class": "PROMO",
+  "arm": "dropped",
+  "topic": "glp1_weight_loss",
+  "id": 62730,
+  "title": "The Oral GLP-1 Tracker: Novo's Wegovy pill, Lilly's Foundayo grow scripts"
+ },
+ "318": {
+  "class": "NEWS",
+  "arm": "kept",
+  "topic": "world_news",
+  "id": 60394,
+  "title": "ICE says it now has enough body cameras. And, Congress averts shutdown before midterms"
+ },
+ "319": {
+  "class": "PROMO",
+  "arm": "dropped",
+  "topic": "sex_sexuality",
+  "id": 65576,
+  "title": "Stellenbosch nurse uses music campaign to promote adolescent sexual health - Cape Times"
+ },
+ "320": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 68639,
+  "title": "From hours at security to bulletproof cockpits: How 9/11 changed air travel"
+ },
+ "321": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "relationships",
+  "id": 65281,
+  "title": "From The Archives: Self-Accountability in Relationships"
+ },
+ "322": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "relationships",
+  "id": 63788,
+  "title": "'He was a lifeline' - Families at a loss after Haitian caregivers let go in US"
+ },
+ "323": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 69209,
+  "title": "MPs vote against fresh attempt to legalise assisted dying"
+ },
+ "324": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 64098,
+  "title": "US envoys hold \u2018substantive\u2019 talks with Zelenskyy in first visit to Kyiv"
+ },
+ "325": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "running_weightlifting",
+  "id": 71025,
+  "title": "A 14-Week Half Marathon Training Plan for Beginners"
+ },
+ "326": {
+  "class": "NEWS",
+  "arm": "kept",
+  "topic": "world_news",
+  "id": 63460,
+  "title": "Orangutan mother and infant rescued from wildfire-hit forest in Indonesia"
+ },
+ "327": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 68573,
+  "title": "Why Houthi gains in Yemen could push gas prices even higher"
+ },
+ "328": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "sex_sexuality",
+  "id": 67350,
+  "title": "Do You Distance Regulate in Your Relationships?"
+ },
+ "329": {
+  "class": "PROMO",
+  "arm": "dropped",
+  "topic": "fertility",
+  "id": 66611,
+  "title": "Open Call: Shaping the Future of Sexual and Reproductive Health and Rights - fundsforNGOs"
+ },
+ "330": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 71037,
+  "title": "Saudi oil pipeline hit in strikes will be mostly out of service for several weeks"
+ },
+ "331": {
+  "class": "PROMO",
+  "arm": "dropped",
+  "topic": "health_tech",
+  "id": 69147,
+  "title": "Op-ed: Our healthcare affordability crisis is a structural problem. We need structural solutions"
+ },
+ "332": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "surrogacy",
+  "id": 71205,
+  "title": "Rachael Lang and her daughter Delaney Lang, with friend and gestational carrier Emily Murray Joseph. When the Langs were looking for surrogates, they had several people they knew who offered to help."
+ },
+ "333": {
+  "class": "NEWS",
+  "arm": "kept",
+  "topic": "world_news",
+  "id": 68067,
+  "title": "UN expert Albanese, protesters warn against Italy\u2019s anti-Semitism bill"
+ },
+ "334": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "fertility",
+  "id": 61472,
+  "title": "Anushka Ranjan OPENS up about difficult pregnancy phase and IVF journey: 'Doctors advised us to try to conceive for six months or one year' - The Times of India"
+ },
+ "335": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 70042,
+  "title": "Death toll from Philippine ferry fire rises to 76"
+ },
+ "336": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "muscle_building",
+  "id": 64888,
+  "title": "The High Performance Journal"
+ },
+ "337": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "surrogacy",
+  "id": 66667,
+  "title": "The Wild West of Commercial Surrogacy - The Atlantic"
+ },
+ "338": {
+  "class": "NEWS",
+  "arm": "kept",
+  "topic": "world_news",
+  "id": 65004,
+  "title": "Forest fires force evacuations near resorts in Antalya"
+ },
+ "339": {
+  "class": "NEWS",
+  "arm": "kept",
+  "topic": "world_news",
+  "id": 66881,
+  "title": "78 people including newborn rescued in Mediterranean"
+ },
+ "340": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 64310,
+  "title": "Europe wrestles with impact of historic regional gains for Germany's AfD"
+ },
+ "341": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "glp1_weight_loss",
+  "id": 64841,
+  "title": "Bariatric surgery restores menstrual cycles and reduces polycystic ovaries in obese women"
+ },
+ "342": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 71082,
+  "title": "Why the Houthi advance towards Yemen\u2019s Marib, Taiz matters"
+ },
+ "343": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "health_tech",
+  "id": 66860,
+  "title": "Insider Alert: Omada Health CEO Sean Duffy Sells 31,457 Shares"
+ },
+ "344": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 70548,
+  "title": "Watch: Why a Russian strike on train near Ukraine-Poland border could mark an escalation"
+ },
+ "345": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "health_tech",
+  "id": 66855,
+  "title": "Top Democrat investigates No Surprises arbiters"
+ },
+ "346": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "health_tech",
+  "id": 65155,
+  "title": "Why leading Medicare Advantage plans are rethinking care transitions"
+ },
+ "347": {
+  "class": "THIN",
+  "arm": "kept",
+  "topic": "world_news",
+  "id": 62494,
+  "title": "The Risk of Russian Sabotage in Europe: A Fight That Spirals Out of Control"
+ },
+ "348": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "parenting_family",
+  "id": 67387,
+  "title": "The Good List: 6 Things to Bring Joy to Your Day"
+ },
+ "349": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 69434,
+  "title": "Iran-backed Houthis seize island at entrance to Red Sea, threatening Saudi oil exports"
+ },
+ "350": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "sex_sexuality",
+  "id": 64764,
+  "title": "Diversity, sexual health, and respect were topics discussed at CUCS. - Universidad de Guadalajara"
+ },
+ "351": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "world_news",
+  "id": 69876,
+  "title": "Saudi Arabia has few options as it faces mounting threats from Iran and its allies"
+ },
+ "352": {
+  "class": "NEWS",
+  "arm": "dropped",
+  "topic": "surrogacy",
+  "id": 64757,
+  "title": "The more things change, the more they stay the same: findings of the Surrogacy UK Working Group on Surrogacy Law Reform and recommendations for the future - Family Law publishers"
+ },
+ "353": {
+  "class": "EVERGREEN",
+  "arm": "dropped",
+  "topic": "running_weightlifting",
+  "id": 70273,
+  "title": "Missed Miles During Marathon Training? Here\u2019s How to Get Back on Track Without Overdoing It."
+ }
+}

@@ -1,0 +1,39 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  lint-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          pip install -r requirements.txt
+          pip install ruff pytest bandit
+
+      - name: Lint (ruff - undefined names, unused imports, syntax errors)
+        run: ruff check .
+
+      - name: Security scan (bandit)
+        run: bandit -r pipeline/ routes/ models/ sources/ app.py config.py -ll -q
+
+      - name: Syntax check (all Python files compile)
+        run: python -m py_compile app.py config.py && find pipeline/ routes/ models/ sources/ tests/ -name "*.py" -exec python -m py_compile {} +
+
+      - name: Test
+        run: |
+          python -m pytest tests/ \
+            --ignore=tests/test_story_selection.py \
+            --ignore=tests/test_llm_integration.py \
+            --ignore=tests/test_weather.py \
+            -v

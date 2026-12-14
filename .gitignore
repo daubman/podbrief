@@ -1,0 +1,24 @@
+__pycache__/
+*.pyc
+.env
+.deploy.env
+*.db
+data/
+llm-models/
+node_modules/
+static/dist/
+.venv/
+venv/
+*.log
+.DS_Store
+cloudflare/credentials/
+cloudflare/tunnel.yml
+secrets/
+docs/home-server-build-guide.md
+docs/hardware-recommendations.md
+
+# Personal ops state - session handoffs, standing alerts, agent config.
+# The pattern is documented in AGENTS.md; the content is per-install.
+HANDOFF.md
+NEEDS_YOU.md
+.devin/

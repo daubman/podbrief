@@ -1,0 +1,1864 @@
+{
+ "_meta": {
+  "labeled_by": "agent, before any arm output was read",
+  "definition": "local = belongs in local_news for a listener in the near-town ring; home region = Massachusetts and New England",
+  "sample": {
+   "78014": {
+    "title": "Baby girls\u2019 greater interest in faces offers clue to nature v nurture debate",
+    "topic": "science_discovery",
+    "src": "Guardian Science (full text)"
+   },
+   "78123": {
+    "title": "The Big, Bad, Whites - The Trek",
+    "topic": "outdoor_activities",
+    "src": "Google News: AMC"
+   },
+   "78133": {
+    "title": "Witchcraft history tours return in Oct. - Eagle-Tribune",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "78134": {
+    "title": "Andover's biggest day brings the crowd downtown - Eagle-Tribune",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "78135": {
+    "title": "Teradyne Introduces Iris 100: Production-Proven Test System for MicroLED Devices - Eagle-Tribune",
+    "topic": "technology",
+    "src": "Local News (auto)"
+   },
+   "78200": {
+    "title": "Your Fall Activity Roundup",
+    "topic": "outdoor_activities",
+    "src": "Outside Magazine"
+   },
+   "78201": {
+    "title": "Your Fall Activity Roundup",
+    "topic": "outdoor_activities",
+    "src": "Backpacker"
+   },
+   "78226": {
+    "title": "Federal judge reinstates Trump-cancelled \u2018Solar For All\u2019 program",
+    "topic": "solar_energy",
+    "src": "Solar Builder"
+   },
+   "78241": {
+    "title": "ES Foundry partners with MIT to advance solar manufacturing workforce",
+    "topic": "solar_energy",
+    "src": "Solar Builder"
+   },
+   "78353": {
+    "title": "Man Found Guilty of Shooting Three Palestinian Students in Vermont",
+    "topic": "us_news",
+    "src": "NYT US"
+   },
+   "78357": {
+    "title": "Lindsay Clancy\u2019s Defense Lawyer Asks Judge to Investigate Holdout Juror After Mistrial",
+    "topic": "us_news",
+    "src": "NYT US"
+   },
+   "78363": {
+    "title": "Paramount to Settle States\u2019 Lawsuit, Clearing Way for Warner Bros. Merger",
+    "topic": "finance",
+    "src": "NYT Business"
+   },
+   "78513": {
+    "title": "Bessent Targets OpenAI Managers for Hugging Face Incident Blame",
+    "topic": "ai_technology",
+    "src": "Google News: AI"
+   },
+   "78561": {
+    "title": "Beloved burger, ice cream spot in Boston suburb to close after 22 years",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "78562": {
+    "title": "Former College Dean Rakesh Khurana Criticizes Gay, Other Presidents Over 2023 Antisemitism Testimony - The Harvard Crimson",
+    "topic": "world_news",
+    "src": "Local News (auto)"
+   },
+   "78563": {
+    "title": "Mercedes crashes into pro shop at Newton country club, sending driver and two employees to hospital - The Boston Globe",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "78564": {
+    "title": "The Harvard Brand Is Not for Sale - The Harvard Crimson",
+    "topic": "world_news",
+    "src": "Local News (auto)"
+   },
+   "78565": {
+    "title": "SmartLabs exiting Boston Landing amid mounting troubles - The Business Journals",
+    "topic": "finance",
+    "src": "Local News (auto)"
+   },
+   "78566": {
+    "title": "Green Street landlord makes arrangements to clean up house lot",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "78567": {
+    "title": "11 Harvard Law Faculty Join Call for UCLA Chancellor to Retract 9/11 Conference Statement - The Harvard Crimson",
+    "topic": "world_news",
+    "src": "Local News (auto)"
+   },
+   "78568": {
+    "title": "Lynner arrested for unlawfully voting twice - Itemlive",
+    "topic": "us_news",
+    "src": "Local News (auto)"
+   },
+   "78569": {
+    "title": "Town Day bonds neighbors through community and shared causes - Your Arlington",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "78570": {
+    "title": "Worried About the Grade Cap? Study More. - The Harvard Crimson",
+    "topic": "education_edtech",
+    "src": "Local News (auto)"
+   },
+   "78571": {
+    "title": "Nashua man charged with assaulting children after school reports injuries - Lowell Sun",
+    "topic": "us_news",
+    "src": "Local News (auto)"
+   },
+   "78572": {
+    "title": "LETTER: Advocating for Changes to Watertown\u2019s Demolition Delay Ordinance",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "78573": {
+    "title": "New Wellness Studio Opens In Sudbury - Patch",
+    "topic": "beauty_aesthetics",
+    "src": "Local News (auto)"
+   },
+   "78625": {
+    "title": "Swimmer made of quantum light breaks Newton\u2019s third law",
+    "topic": "science_discovery",
+    "src": "New Scientist"
+   },
+   "78640": {
+    "title": "The Chicken Dinner Maine Chef Devin Finigan Makes on Nights Off",
+    "topic": "food_cooking",
+    "src": "NYT Dining & Wine"
+   },
+   "78698": {
+    "title": "Vermont man convicted of attempted murder of three Palestinian students",
+    "topic": "us_news",
+    "src": "Guardian US (full text)"
+   },
+   "78702": {
+    "title": "Jury convicts Vermont man of attempted murder in shooting of 3 Palestinian students",
+    "topic": "us_news",
+    "src": "AP News US"
+   },
+   "78716": {
+    "title": "\"People are pissed off\": House Dems sneer as one of their own backs a Republican",
+    "topic": "us_news",
+    "src": "Axios Top"
+   },
+   "78737": {
+    "title": "Lindsay Clancy\u2019s defense lawyer asks judge to investigate lone juror",
+    "topic": "us_news",
+    "src": "The Guardian US"
+   },
+   "78824": {
+    "title": "Jury convicts Vermont man of attempted murder in shooting of 3 Palestinian students",
+    "topic": "us_news",
+    "src": "PBS NewsHour"
+   },
+   "78848": {
+    "title": "US halts flights at busy East Coast airports, says fiber line cut",
+    "topic": "world_news",
+    "src": "Hacker News"
+   },
+   "78851": {
+    "title": "The Journey of a Migratory Shorebird",
+    "topic": "animal_nature",
+    "src": "Hacker News"
+   },
+   "78866": {
+    "title": "US man convicted in 2023 shooting of three Palestinian students in Vermont",
+    "topic": "us_news",
+    "src": "Al Jazeera"
+   },
+   "78867": {
+    "title": "FAA halts flights to major US East Coast airports amid outage",
+    "topic": "technology",
+    "src": "Al Jazeera"
+   },
+   "78873": {
+    "title": "Man guilty of attempted murder for shooting three men of Palestinian descent in Vermont",
+    "topic": "us_news",
+    "src": "BBC US & Canada"
+   },
+   "78889": {
+    "title": "Man arrested for allegedly exposing self on Maynard, Mass., rail trail, police say - WCVB",
+    "topic": "us_news",
+    "src": "Local News (auto)"
+   },
+   "78890": {
+    "title": "Alexandria proposes converting Moderna's former Cambridge headquarters into affordable housing",
+    "topic": "real_estate",
+    "src": "Local News (auto)"
+   },
+   "78891": {
+    "title": "Mass. families warn federal changes threaten care that keeps disabled adults in their communities - WCVB",
+    "topic": "longevity_health",
+    "src": "Local News (auto)"
+   },
+   "78892": {
+    "title": "Group of teens assault McDonald\u2019s employee - Itemlive",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "78893": {
+    "title": "Explosive device worn by man detonates during Charlestown encounter with police - NBC Boston",
+    "topic": "us_news",
+    "src": "Local News (auto)"
+   },
+   "78894": {
+    "title": "Community Spirit Shines at Bedford Day 2026 - The Bedford Citizen",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "78895": {
+    "title": "New Rourke Bridge rises from Merrimack River - Lowell Sun",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "78896": {
+    "title": "Customer starts fundraiser for Simon\u2019s staff - Cambridge Day",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "79015": {
+    "title": "Donald Trump Loses in Court, Solar Energy Funds to be Reinstated",
+    "topic": "solar_energy",
+    "src": "CleanTechnica"
+   },
+   "79016": {
+    "title": "Federal Court Rules Cancellation Of Solar For All Program Was Unlawful",
+    "topic": "solar_energy",
+    "src": "CleanTechnica"
+   },
+   "79025": {
+    "title": "Massachusetts awards $40.3 million for battery storage, backup power at critical sites - The Cool Down",
+    "topic": "solar_energy",
+    "src": "Google News: Home Solar"
+   },
+   "79026": {
+    "title": "Police: Possibly dangerous man wanted in NH arson believed to be in Tyngsborough, Mass. - WCVB",
+    "topic": "us_news",
+    "src": "Local News (auto)"
+   },
+   "79027": {
+    "title": "Gordon Sets Bedford Office Hours for September - The Bedford Citizen",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "79097": {
+    "title": "Princeton Is No Longer No. 1 in the U.S. News Rankings",
+    "topic": "education_edtech",
+    "src": "NYT Education"
+   },
+   "79152": {
+    "title": "MIT claims top spot in U.S. News rankings of national colleges - The Boston Globe",
+    "topic": "education_edtech",
+    "src": "Local News (auto)"
+   },
+   "79179": {
+    "title": "Attempted murder for the man who shot three Palestinians in Vermont",
+    "topic": "world_news",
+    "src": "Al Jazeera"
+   },
+   "79239": {
+    "title": "The \u2018Kid\u2019 Takes Over: David Ellison Becomes a Hollywood Colossus",
+    "topic": "entertainment",
+    "src": "NYT Business"
+   },
+   "79325": {
+    "title": "Why Sterling College faltered \u2014 and how some plan to keep its legacy alive",
+    "topic": "education_edtech",
+    "src": "Higher Ed Dive"
+   },
+   "79350": {
+    "title": "Patti Harrison Had Dreams of a Tech Utopia. Silicon Valley Smashed Them",
+    "topic": "entertainment",
+    "src": "Wired"
+   },
+   "79421": {
+    "title": "'Ultimate Privacy Meets Modern Living': Home For Sale In Burlington - Patch",
+    "topic": "real_estate",
+    "src": "Local News (auto)"
+   },
+   "79503": {
+    "title": "Brockton woman charged with screaming at orthodox Jewish men at Brighton torah school that they're pedophiles who can't even tan - Universal Hub",
+    "topic": "us_news",
+    "src": "Local News (auto)"
+   },
+   "79560": {
+    "title": "Popular Massachusetts burger, ice cream shop closing for good after 22 years - Boston 25 News",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "79561": {
+    "title": "'Ultimate Privacy Meets Modern Living': Home For Sale In Burlington - Patch",
+    "topic": "real_estate",
+    "src": "Local News (auto)"
+   },
+   "79562": {
+    "title": "Andover's Olivia Landers - Eagle-Tribune",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "79613": {
+    "title": "Women's shelter has a new home in Methuen - Eagle-Tribune",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "79657": {
+    "title": "\u2018Looksmaxxing\u2019 influencer Clavicular charged with rape and drug offenses",
+    "topic": "us_news",
+    "src": "Guardian US (full text)"
+   },
+   "79695": {
+    "title": "Lindsay Clancy's lawyer asks judge to investigate juror and check his phone",
+    "topic": "us_news",
+    "src": "BBC US & Canada"
+   },
+   "79703": {
+    "title": "Three Harvard Researchers Leave for Canadian Universities Amid Funding Struggles - The Harvard Crimson",
+    "topic": "world_news",
+    "src": "Local News (auto)"
+   },
+   "79704": {
+    "title": "Lynnfield Schools discuss improvement plan - Itemlive",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "79739": {
+    "title": "SmartLabs exiting Boston Landing HQ amid mounting troubles - NBC Boston",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "79797": {
+    "title": "'Looksmaxxing' influencer 'Clavicular' charged with rape in Massachusetts",
+    "topic": "entertainment",
+    "src": "BBC Top Stories"
+   },
+   "79804": {
+    "title": "Massachusetts Invests $40 Million in On-Site Battery Storage to Enhance Grid Resiliency - Microgrid Knowledge",
+    "topic": "solar_energy",
+    "src": "Google News: Home Solar"
+   },
+   "79806": {
+    "title": "Town of Acton Marks Recovery Month With Community Film Screening - John Guilfoil Public Relations",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "79807": {
+    "title": "Driver in double fatal crash undergoes more evaluation",
+    "topic": "us_news",
+    "src": "Local News (auto)"
+   },
+   "79907": {
+    "title": "How Paramount Won Warner Bros.",
+    "topic": "finance",
+    "src": "NYT Business"
+   },
+   "79918": {
+    "title": "Clavicular, \u2018Looksmaxxing\u2019 Influencer, Charged With Raping a 17-Year-Old",
+    "topic": "us_news",
+    "src": "NYT US"
+   },
+   "79983": {
+    "title": "Third suspect charged in death of Cambridge DPW worker - WHDH",
+    "topic": "us_news",
+    "src": "Local News (auto)"
+   },
+   "79984": {
+    "title": "2 Mass Lottery Players Score Big Prizes - Patch",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "79985": {
+    "title": "Fire truck\u2019s ability to enter proposed Chick-fil-A discussed at Planning Board",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "79986": {
+    "title": "City Council thrilled about Oct. 4 Farmer\u2019s Market in Woburn Center",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "79987": {
+    "title": "Before Taking Attendance, Make Childcare Accessible. - The Harvard Crimson",
+    "topic": "education_edtech",
+    "src": "Local News (auto)"
+   },
+   "79988": {
+    "title": "Details Released On Vaccine Clinics In Reading - Patch",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "80091": {
+    "title": "Featured video: Behind the lens at Lincoln Laboratory",
+    "topic": "science_discovery",
+    "src": "MIT News"
+   },
+   "80106": {
+    "title": "F.B.I. Shut Down Inquiry Into Top Ally of Senator Susan Collins",
+    "topic": "us_news",
+    "src": "NYT US"
+   },
+   "80145": {
+    "title": "Massachusetts ballot puts lot density up for a vote of the people",
+    "topic": "real_estate",
+    "src": "HousingWire"
+   },
+   "80238": {
+    "title": "Death investigation by Reading Chili's restaurant prompts large police presence - NBC Boston",
+    "topic": "us_news",
+    "src": "Local News (auto)"
+   },
+   "80239": {
+    "title": "To boldly go \u2026 on display at the MIT Museum - The Boston Globe",
+    "topic": "science_discovery",
+    "src": "Local News (auto)"
+   },
+   "80240": {
+    "title": "New IOP Director Betsy Fischer Martin to Pair Each Fellow With a Student Program - The Harvard Crimson",
+    "topic": "education_edtech",
+    "src": "Local News (auto)"
+   },
+   "80241": {
+    "title": "Harvard Math Professor Joins Independent Group Advising AI Companies on Research Standards - The Harvard Crimson",
+    "topic": "ai_technology",
+    "src": "Local News (auto)"
+   },
+   "80242": {
+    "title": "Man arrested for murder in deadly Lawrence shooting - NBC Boston",
+    "topic": "us_news",
+    "src": "Local News (auto)"
+   },
+   "80243": {
+    "title": "Boston Globe runs Tufts student op-ed criticizing TCU Senate community seats - The Tufts Daily",
+    "topic": "education_edtech",
+    "src": "Local News (auto)"
+   },
+   "80244": {
+    "title": "Wilmington Police Provide Update On Flock Cameras - Patch",
+    "topic": "cybersecurity",
+    "src": "Local News (auto)"
+   },
+   "80245": {
+    "title": "South African Playwright to Perform Play About Apartheid in Watertown",
+    "topic": "entertainment",
+    "src": "Local News (auto)"
+   },
+   "80272": {
+    "title": "Light beam 'swims' upstream through a quantum fluid by violating Newton's third law",
+    "topic": "science_discovery",
+    "src": "Phys.org"
+   },
+   "80338": {
+    "title": "The best colleges in the country in 2027, according to U.S. News",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "80351": {
+    "title": "Europe for 88(!) miles and business class lounge access you might have for 1 more week (Nick Wild Card journal)",
+    "topic": "travel_points",
+    "src": "Frequent Miler"
+   },
+   "80367": {
+    "title": "Woman's brain worm infection confirmed after eggs grow tails in lab test",
+    "topic": "longevity_health",
+    "src": "Ars Technica"
+   },
+   "80392": {
+    "title": "TechCrunch Founder Summit\u2019s agenda revealed: Unlock\u00a0fundraising, hiring, and AI\u00a0insights in Boston on November 4",
+    "topic": "technology",
+    "src": "TechCrunch"
+   },
+   "80397": {
+    "title": "Hospitals Shut Youth Gender Clinics in Deal with Trump Administration",
+    "topic": "health_tech",
+    "src": "NYT US"
+   },
+   "80469": {
+    "title": "Boston officials slam USPS move to not replace closed Allston post office - The Boston Globe",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "80470": {
+    "title": "26-year-old man charged with killing his father in Lawrence - WHDH",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "80471": {
+    "title": "Tyngsboro police search for Nashua arson suspect - Lowell Sun",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "80472": {
+    "title": "\u2018Gut punch:\u2019 2026 MCAS English scores fall, all statewide scores remain behind pre-pandemic levels - Boston Herald",
+    "topic": "education_edtech",
+    "src": "Local News (auto)"
+   },
+   "80473": {
+    "title": "One lane of Veterans Memorial Bridge in Hudson shut down after inspection - WMUR",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "80482": {
+    "title": "Queasy plesiosaurs swam to shore to vomit, Jurassic fossils reveal",
+    "topic": "science_discovery",
+    "src": "Phys.org"
+   },
+   "80529": {
+    "title": "Dr. Anthony Robbins, Who Expanded Health Care for the Poor, Dies at 85",
+    "topic": "longevity_health",
+    "src": "NYT Health"
+   },
+   "80590": {
+    "title": "Details Released On Annual Tewksbury Halloween Event",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "80591": {
+    "title": "SEAS Pilots Client-Facing Capstone Option for Engineering Students - The Harvard Crimson",
+    "topic": "education_edtech",
+    "src": "Local News (auto)"
+   },
+   "80592": {
+    "title": "Wilmington Police Provide Update On Flock Cameras",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "80622": {
+    "title": "BU students displaced after off-campus apartment building condemned in Brookline - The Boston Globe",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "80652": {
+    "title": "Battle of undefeateds: Central roars back to beat Andover, 3-2 - Eagle-Tribune",
+    "topic": "sports",
+    "src": "Local News (auto)"
+   },
+   "80664": {
+    "title": "WATCH: Teens swarm Lynn McDonald\u2019s, assault employee behind counter - Boston News, Weather, Sports - WHDH",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "80727": {
+    "title": "How Scientists Contained a Threat That Could Have Destroyed Humanity",
+    "topic": "science_discovery",
+    "src": "NYT US"
+   },
+   "80757": {
+    "title": "Which $700,000 Home Would You Choose?",
+    "topic": "real_estate",
+    "src": "NYT Real Estate"
+   },
+   "80774": {
+    "title": "What Palestinian children endure in Israeli detention",
+    "topic": "world_news",
+    "src": "Al Jazeera"
+   },
+   "80789": {
+    "title": "Cambridge\u2019s MCAS data improves overall, but gaps widen - Cambridge Day",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "80790": {
+    "title": "NH man wanted on felony arson charge found near scene of fire after cross-border search - WMUR",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "80791": {
+    "title": "These New England universities are in the Top 50 of US News rankings. See the list. - The Boston Globe",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "80837": {
+    "title": "Two Men Charged for Their Roles in July 4th Fatal Shooting in Cambridge - middlesexda |",
+    "topic": "us_news",
+    "src": "Local News (auto)"
+   },
+   "80856": {
+    "title": "Where to See Fall Foliage This Weekend | 2026",
+    "topic": "outdoor_activities",
+    "src": "New England.com"
+   },
+   "80860": {
+    "title": "5 New England Coastal Towns to Visit for Fall Foliage",
+    "topic": "outdoor_activities",
+    "src": "New England.com"
+   },
+   "80956": {
+    "title": "Central Square\u2019s Carl Barron Plaza set to reopen after 3 years - Cambridge Day",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "81122": {
+    "title": "Students are shine at annual Town Day - Your Arlington",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "81151": {
+    "title": "New York and Boston face weekend nor\u2019easter with high winds",
+    "topic": "climate_environment",
+    "src": "Guardian US (full text)"
+   },
+   "81175": {
+    "title": "Huge Lottery Winner Sold At Woburn Store - Patch",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "81191": {
+    "title": "Irreversible blindness: Mass. man details shocking side effect of GLP-1 drug. | Full interview - Boston 25 News",
+    "topic": "glp1_weight_loss",
+    "src": "Google News: GLP-1"
+   },
+   "81196": {
+    "title": "\u00bfPor qu\u00e9 los hispanos en Estados Unidos est\u00e1n perdiendo la fe en el sue\u00f1o americano?",
+    "topic": "world_news",
+    "src": "The Conversation US"
+   },
+   "81247": {
+    "title": "Physics Faculty Lose Bid to Preserve Grant Administrator\u2019s Role Under FAS Restructuring - The Harvard Crimson",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "81264": {
+    "title": "Irreversible blindness: Mass. man shares shocking side effect of GLP-1 drug | Full interview - Boston 25 News",
+    "topic": "glp1_weight_loss",
+    "src": "Google News: GLP-1"
+   },
+   "81295": {
+    "title": "Question 8 \u201ca doomsday scenario,\u201d say cannabis business owners - Cambridge Day",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "81351": {
+    "title": "HLS Must Draw the Line on AI - The Harvard Crimson",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "81352": {
+    "title": "Lowell City Council votes to suspend use of Flock cameras amid privacy concerns - Boston 25 News",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "81398": {
+    "title": "America Won\u2019t Beat China by Beating Harvard - The Harvard Crimson",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "81399": {
+    "title": "Mosquitoes Test Positive For West Nile Virus In Chelmsford - Patch",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "81400": {
+    "title": "After prolonged legal battle with home insurance carrier\u2026 Winstead Avenue homeowners obtain permits to rebuild house",
+    "topic": "real_estate",
+    "src": "Local News (auto)"
+   },
+   "81585": {
+    "title": "US lawmakers seek sanctions for Israel\u2019s \u2018E1\u2019 West Bank settlement plan",
+    "topic": "world_news",
+    "src": "Al Jazeera"
+   },
+   "81622": {
+    "title": "Clutching a sign saying \u2018Flock yeah,\u2019 Krampus the Christmas demon testifies at Billerica town meeting - The Boston Globe",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "81623": {
+    "title": "Another Mass. city dumps Flock cameras after audit into data, privacy concerns - WCVB",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "81624": {
+    "title": "Watertown building pivots from life sciences to self-storage conversion - The Business Journals",
+    "topic": "real_estate",
+    "src": "Local News (auto)"
+   },
+   "81625": {
+    "title": "Strong Storm Forecast to Hit Watertown Area Over the Weekend",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "81626": {
+    "title": "Harvard Kennedy School Hired EY-Parthenon to Study Demand for Tech Policy Degree - The Harvard Crimson",
+    "topic": "education_edtech",
+    "src": "Local News (auto)"
+   },
+   "81627": {
+    "title": "Councilor Dan Rourke resigns from Lowell City Council - Lowell Sun",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "81693": {
+    "title": "Fall Shopping the Smart Way at Renys",
+    "topic": "outdoor_activities",
+    "src": "New England.com"
+   },
+   "81710": {
+    "title": "Paul LePage, a Trump Ally, Says a Family Member Is Being Deported",
+    "topic": "us_news",
+    "src": "NYT US"
+   },
+   "81747": {
+    "title": "Woman arrested after allegedly shouting at Orthodox Jewish men, assaulting officer outside Brighton synagogue",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "81748": {
+    "title": "Injured dog found at Mass. mall may have been abused, MSPCA says - WCVB",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "81749": {
+    "title": "Lowell suspends use of Flock cameras - Lowell Sun",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "81769": {
+    "title": "Susan Collins Dismissed Our Reporting as Old News. Some of Her Claims Aren\u2019t True.",
+    "topic": "us_news",
+    "src": "ProPublica"
+   },
+   "81770": {
+    "title": "Democrats accuse Susan Collins of corruption after bombshell \u2018pay-to-play\u2019 report",
+    "topic": "us_news",
+    "src": "Guardian US (full text)"
+   },
+   "81900": {
+    "title": "Maine Dems hammer Collins over report of pay-to-play probe. GOP senator calls it 'completely false'",
+    "topic": "us_news",
+    "src": "PBS NewsHour"
+   },
+   "81958": {
+    "title": "Biden-era grant for solar panels might be restored - Indiana Public Media",
+    "topic": "solar_energy",
+    "src": "Google News: Home Solar"
+   },
+   "81963": {
+    "title": "The rumors were true: Blanchard\u2019s in Allston is closing",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "81964": {
+    "title": "These 2 RI colleges ranked among the top universities in the US - The Providence Journal",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "81965": {
+    "title": "Drought eases for Cambridge, but it may need to buy water - Cambridge Day",
+    "topic": "climate_environment",
+    "src": "Local News (auto)"
+   },
+   "81966": {
+    "title": "Man accused of setting Nashua home on fire will remain in jail - WMUR",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "82046": {
+    "title": "Potential Buyer Interested In Acquiring The Bedford Plaza Hotel - The Bedford Citizen",
+    "topic": "real_estate",
+    "src": "Local News (auto)"
+   },
+   "82047": {
+    "title": "NH high school student seriously hurt in e-scooter crash - NBC Boston",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "82066": {
+    "title": "They Traded L.A. for Rhode Island. Which House Did They Choose?",
+    "topic": "real_estate",
+    "src": "NYT Real Estate"
+   },
+   "82121": {
+    "title": "Aerial maps reveal successful woodland expansion in Scotland's Cairngorms",
+    "topic": "climate_environment",
+    "src": "Phys.org"
+   },
+   "82131": {
+    "title": "Lynnfield approves Sawmill Road construction",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "82132": {
+    "title": "Police Log: Sept. 16 to 21; Identity fraud, neighbor dispute",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "82181": {
+    "title": "Methuen board to vote on jailed ex-police chief Joseph Solomon\u2019s nearly $184,000 pension - The Boston Globe",
+    "topic": "us_news",
+    "src": "Local News (auto)"
+   },
+   "82204": {
+    "title": "Eye on Art: There\u2019s a lot of art in Lowell this week - Lowell Sun",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "82215": {
+    "title": "Man pleads guilty in strangling attacks on women in Andover home, restaurant - MassLive",
+    "topic": "us_news",
+    "src": "Local News (auto)"
+   },
+   "82271": {
+    "title": "Democrats Show Strength in Michigan Senate Race but Trail in Maine, Polls Find",
+    "topic": "us_news",
+    "src": "NYT US"
+   },
+   "82316": {
+    "title": "Witchcraft history tours return in October",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "82375": {
+    "title": "New Belmont MA cafe will combine coffee with fiber arts. What to know - Wicked Local",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "82452": {
+    "title": "A Harvard-trained lawyer, Fox News, and a fight over trans identity: How one Mass. school drew the federal government\u2019s wrath - The Boston Globe",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "82453": {
+    "title": "Encore casino strike nears 3 weeks as workers push for pay increase - MassLive",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "82454": {
+    "title": "Family-Friendly Seasonal Event Scheduled For This Weekend In Chelmsford - Patch",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "82455": {
+    "title": "\u2018This is revitalization\u2019 Officials cut the ribbon on more housing in Lowell - Lowell Sun",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "82524": {
+    "title": "Linda (St. Lawrence) Crowell",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "82559": {
+    "title": "Engaged Home Shoppers Rose 20% This Spring, a Sign of Pent-Up Demand",
+    "topic": "real_estate",
+    "src": "Zillow Research"
+   },
+   "82603": {
+    "title": "Westford Man Cashes $475K Prize On Mass Lottery Game - Patch",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "82659": {
+    "title": "Which English Countryside Home Would These Musicians Choose?",
+    "topic": "entertainment",
+    "src": "NYT Real Estate"
+   },
+   "82684": {
+    "title": "Krampus crashed Billerica\u2019s Select Board meeting to \u2018support\u2019 Flock license plate cameras",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "82685": {
+    "title": "How Netflix\u2019s \u2018Unabomber\u2019 movie tackles Ted Kaczynski\u2019s time at Harvard - The Boston Globe",
+    "topic": "entertainment",
+    "src": "Local News (auto)"
+   },
+   "82686": {
+    "title": "DOGE the HUA - The Harvard Crimson",
+    "topic": "education_edtech",
+    "src": "Local News (auto)"
+   },
+   "82719": {
+    "title": "Tides to Pines: A New Way to Stay in (and REALLY Experience) Maine",
+    "topic": "travel_points",
+    "src": "New England.com"
+   },
+   "82756": {
+    "title": "Collins Leads Jackson in Maine Senate Race: 7 Takeaways From a New Poll",
+    "topic": "us_news",
+    "src": "NYT US"
+   },
+   "82770": {
+    "title": "Typical down payment down year-over-year in Q2",
+    "topic": "real_estate",
+    "src": "HousingWire"
+   },
+   "82810": {
+    "title": "Julia Child\u2019s Cambridge home hits the market for $6.475 million",
+    "topic": "real_estate",
+    "src": "Local News (auto)"
+   },
+   "82811": {
+    "title": "Crack confirmed in Veterans Memorial Bridge in Hudson - WMUR",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "82812": {
+    "title": "Leave the Phone at Home - The Harvard Crimson",
+    "topic": "education_edtech",
+    "src": "Local News (auto)"
+   },
+   "82813": {
+    "title": "Grad Students, Academic Workers Rally at Science Center as HGSU-UAW Sets Strike Authorization Vote - The Harvard Crimson",
+    "topic": "us_news",
+    "src": "Local News (auto)"
+   },
+   "82814": {
+    "title": "Voter Registration Session Coming Up In Tewksbury - Patch",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "82976": {
+    "title": "Weeks Before the Election, Collins\u2019s Ties to a Fund-Raiser Are Under Scrutiny",
+    "topic": "us_news",
+    "src": "NYT US"
+   },
+   "82977": {
+    "title": "New Hampshire Senate Race: 5 Takeaways From a New Poll",
+    "topic": "us_news",
+    "src": "NYT US"
+   },
+   "83023": {
+    "title": "Man jailed for two years over throwing bottle at Portsmouth migrant protest",
+    "topic": "world_news",
+    "src": "BBC Top Stories"
+   },
+   "83078": {
+    "title": "Otovo and InCharge Energy Partner to Offer Solar, Battery Storage and EV Charging Services Across U.S. - Eagle-Tribune",
+    "topic": "climate_environment",
+    "src": "Google News: Home Solar"
+   },
+   "83084": {
+    "title": "Julia Child\u2019s Cambridge home hits the market for $6.475 million - The Boston Globe",
+    "topic": "entertainment",
+    "src": "Local News (auto)"
+   },
+   "83085": {
+    "title": "The region\u2019s housing crisis is raging on. Should cities ease requirements on builders to help spur more construction? - The Boston Globe",
+    "topic": "real_estate",
+    "src": "Local News (auto)"
+   },
+   "83086": {
+    "title": "Maine man sentenced to at least 12 years in Andover attacks - NBC Boston",
+    "topic": "us_news",
+    "src": "Local News (auto)"
+   },
+   "83087": {
+    "title": "Fire rips through vacant home in Somerville, Massachusetts - WCVB",
+    "topic": "us_news",
+    "src": "Local News (auto)"
+   },
+   "83088": {
+    "title": "Want a Chanel bag, but don\u2019t have the budget? The RealReal is coming to Boston. - The Boston Globe",
+    "topic": "finance",
+    "src": "Local News (auto)"
+   },
+   "83089": {
+    "title": "New surveillance video captures moments before deadly Lawrence shooting - Boston 25 News",
+    "topic": "us_news",
+    "src": "Local News (auto)"
+   },
+   "83090": {
+    "title": "Harvard Business School Ends Required Global Immersion for First-Year MBAs - The Harvard Crimson",
+    "topic": "education_edtech",
+    "src": "Local News (auto)"
+   },
+   "83113": {
+    "title": "Monumental baths reveal where pilgrims may have purified themselves before entering Jerusalem's Temple",
+    "topic": "science_discovery",
+    "src": "Phys.org"
+   },
+   "83227": {
+    "title": "Nor\u2019easter cancels some events in Lowell - Lowell Sun",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "83228": {
+    "title": "Former Groton Housing Authority director arrested - The Day",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "83229": {
+    "title": "Parole granted for Eduardo Lopez, 35 years after Nashua murder conviction - WMUR",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "83279": {
+    "title": "VLOG Thursday 507:GrrCON, Projects, & Homelab Q&A",
+    "topic": "homelab",
+    "src": "Lawrence Systems"
+   },
+   "83309": {
+    "title": "Massachusetts Is Investigating Gambling Companies\u2019 Use of A.I.",
+    "topic": "technology",
+    "src": "NYT Business"
+   },
+   "83408": {
+    "title": "Arrest made after woman allegedly held captive in Mass. home - WCVB",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "83409": {
+    "title": "AI firm Blitzy signs Cambridge\u2019s largest office lease this year - The Boston Globe",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "83410": {
+    "title": "Former Groton Housing Authority director charged with wire fraud, money laundering - The Day",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "83411": {
+    "title": "Blanchards announces closure of historic Allston location - WCVB",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "83412": {
+    "title": "The latest \u2018ideological assault\u2019 on Harvard? Trump administration seeks admissions data - The Boston Globe",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "83413": {
+    "title": "AG's Office Announces Indictments Against Lawrence Mayor For Wiretap Statute Violations And Witness Intimidation",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "83414": {
+    "title": "Harvard Astronomers to Lead NASA-Funded Research on New Roman Space Telescope - The Harvard Crimson",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "83434": {
+    "title": "More than 60 years of beach survey data reveal the extent of shoreline erosion",
+    "topic": "climate_environment",
+    "src": "Phys.org"
+   },
+   "83473": {
+    "title": "Maine governor urges Prime Healthcare hospital to reinstate fired nurses ahead of heated union vote",
+    "topic": "us_news",
+    "src": "Fierce Healthcare"
+   },
+   "83501": {
+    "title": "Safe Energy Groups Oppose New England Governors\u2019 Pro-Nuclear Summit in Lowell, MA, September 30 - Amherst Indy",
+    "topic": "climate_environment",
+    "src": "Local News (auto)"
+   },
+   "83532": {
+    "title": "Cambridge Abandons Plans to Fully Investigate Its Hiring of Jason Arday",
+    "topic": "education_edtech",
+    "src": "NYT World"
+   },
+   "83543": {
+    "title": "These 3 NH colleges ranked among the top universities in the US",
+    "topic": "education_edtech",
+    "src": "Local News (auto)"
+   },
+   "83554": {
+    "title": "\u2018I don't know why they did it': Newton elevated bike lane divides public - NBC Boston",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "83597": {
+    "title": "Stop the Slop - The Harvard Crimson",
+    "topic": "education_edtech",
+    "src": "Local News (auto)"
+   },
+   "83598": {
+    "title": "Celebrate Latinx Heritage Month at UMass Lowell - UMass Lowell",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "83600": {
+    "title": "Slow-speed pursuit on Mass. highway ends with tireless truck in cornfield - Boston 25 News",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "83601": {
+    "title": "Employees of Cala Systems, located in Wilmington are celebrating the one year anniversary",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "83604": {
+    "title": "Anthropic Chief Economist Says Company Is Exploring Ways to Steer AI Toward Augmenting Workers - The Harvard Crimson",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "83694": {
+    "title": "'20/20' segment to highlight Claire Gravel case - Eagle-Tribune",
+    "topic": "us_news",
+    "src": "Local News (auto)"
+   },
+   "83867": {
+    "title": "Education boss visits Billerica as state grapples with MCAS results - Lowell Sun",
+    "topic": "education_edtech",
+    "src": "Local News (auto)"
+   },
+   "83868": {
+    "title": "Wilmington Store Sells Huge Winner In Scratch-Off Game - Patch",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "83958": {
+    "title": "20/20 segment to highlight Claire Gravel case",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "83959": {
+    "title": "Four juveniles arrested following McDonald\u2019s attack - Itemlive",
+    "topic": "local_news",
+    "src": "Local News (auto)"
+   },
+   "84026": {
+    "title": "Wake Up! Team USA Just Won 3 World Titles",
+    "topic": "sports",
+    "src": "Trail Runner"
+   },
+   "84055": {
+    "title": "Somerville life sciences building lands first tenant amid slow market - The Business Journals",
+    "topic": "real_estate",
+    "src": "Local News (auto)"
+   },
+   "84086": {
+    "title": "Polls Show Advantage for Incumbent Parties in 4 Governor\u2019s Races",
+    "topic": "us_news",
+    "src": "NYT US"
+   },
+   "84087": {
+    "title": "A Small Hawaiian Island Rode Out a Storm With Faith and Little Help",
+    "topic": "climate_environment",
+    "src": "NYT US"
+   },
+   "84134": {
+    "title": "Ed Sheeran's next US concerts cancelled due to bad weather",
+    "topic": "entertainment",
+    "src": "BBC Top Stories"
+   },
+   "78429": {
+    "title": "Kamala Harris campaigning for Democrats in 2026 midterms as her 2028 decision looms",
+    "topic": "us_news",
+    "src": "PBS NewsHour"
+   },
+   "82663": {
+    "title": "WATCH LIVE: Senators question Heidi Overton in confirmation hearing for FDA commissioner",
+    "topic": "us_news",
+    "src": "PBS NewsHour"
+   },
+   "83231": {
+    "title": "Prison admissions rose 3% in district attorney election years during 'tough on crime' era",
+    "topic": "us_news",
+    "src": "Phys.org"
+   },
+   "79067": {
+    "title": "Trump\u2019s U.N. Speech Comes at a Time of Tumult",
+    "topic": "world_news",
+    "src": "NYT US"
+   },
+   "83029": {
+    "title": "Israel\u2019s policies threaten \u2018very existence\u2019 of Palestinians, Abbas tells UN",
+    "topic": "world_news",
+    "src": "Al Jazeera"
+   },
+   "79243": {
+    "title": "AI solved one of math's hardest problems. Humanity learned nothing (so far)",
+    "topic": "us_news",
+    "src": "NPR News"
+   },
+   "79605": {
+    "title": "Sri Lanka court convicts 14 over deadly Easter bombings",
+    "topic": "world_news",
+    "src": "Al Jazeera"
+   },
+   "83357": {
+    "title": "ICE has wasted tens of millions of dollars with 'uninformed' detention plans, GAO finds",
+    "topic": "us_news",
+    "src": "PBS NewsHour"
+   },
+   "80199": {
+    "title": "Trump: US-Iran meeting at UN was \u2018very good\u2019",
+    "topic": "world_news",
+    "src": "Al Jazeera"
+   },
+   "82878": {
+    "title": "Abbas condemns Israel\u2019s \u2018malicious colonial plan\u2019 ahead of Netanyahu UN speech",
+    "topic": "world_news",
+    "src": "Guardian World (full text)"
+   },
+   "79411": {
+    "title": "Is the global appeal of the WSL becoming a problem for homegrown talent?",
+    "topic": "world_news",
+    "src": "BBC Top Stories"
+   },
+   "81936": {
+    "title": "Trump greets China\u2019s Xi Jinping on arrival for three-day US trip",
+    "topic": "world_news",
+    "src": "Al Jazeera"
+   },
+   "79191": {
+    "title": "Angus Taylor distances himself from Andrew Bragg\u2019s proposal to let first home buyers use super",
+    "topic": "world_news",
+    "src": "The Guardian World"
+   },
+   "82875": {
+    "title": "ICE has wasted tens of millions to carry out Trump\u2019s mass detention agenda \u2013 report",
+    "topic": "us_news",
+    "src": "Guardian US (full text)"
+   },
+   "83185": {
+    "title": "In one of their last votes before November, Senate GOP blocks effort to end Iran war",
+    "topic": "us_news",
+    "src": "NPR News"
+   },
+   "78170": {
+    "title": "JD Vance says Trump\u2019s White House media ban is \u2018totally appropriate\u2019 as networks halt TV pool coverage in response \u2013 live",
+    "topic": "us_news",
+    "src": "Guardian US (full text)"
+   },
+   "78037": {
+    "title": "Think Australia would be better off with less migration? The numbers tell a different story",
+    "topic": "world_news",
+    "src": "The Guardian World"
+   },
+   "82345": {
+    "title": "Democrats demand answers after DoJ drops bribery case against Indian billionaire",
+    "topic": "us_news",
+    "src": "Guardian US (full text)"
+   },
+   "83042": {
+    "title": "Mahmoud Abbas: What will it take to \u2018protect\u2019 Palestine?",
+    "topic": "world_news",
+    "src": "Al Jazeera"
+   },
+   "80027": {
+    "title": "Trump praises relations with Burnham despite tensions over AI and Iran",
+    "topic": "world_news",
+    "src": "Guardian US (full text)"
+   },
+   "82022": {
+    "title": "U.N. Updates: Zelensky Warns of Growing Global Cost of Russia\u2019s War in Ukraine",
+    "topic": "world_news",
+    "src": "NYT World"
+   },
+   "79852": {
+    "title": "Davey promises tax cuts for millions if UK rejoins EU single market",
+    "topic": "world_news",
+    "src": "BBC Top Stories"
+   },
+   "80741": {
+    "title": "Poll: Most voters agree the 2026 midterms are all about Trump \u2014 and they disapprove",
+    "topic": "us_news",
+    "src": "NPR News"
+   },
+   "83443": {
+    "title": "The Netherlands joins Europe's gradual migration from Windows to Linux on government PCs",
+    "topic": "world_news",
+    "src": "XDA Developers"
+   },
+   "82570": {
+    "title": "Trump rolls out red carpet for Xi as high-stakes summit begins",
+    "topic": "world_news",
+    "src": "NPR World"
+   },
+   "79360": {
+    "title": "Trump set to address UNGA with Middle East and Ukraine on agenda \u2013 US politics live",
+    "topic": "us_news",
+    "src": "Guardian US (full text)"
+   },
+   "81868": {
+    "title": "Does the UN have a future?",
+    "topic": "world_news",
+    "src": "NPR World"
+   },
+   "79004": {
+    "title": "Schools not ready for AI and 'crying out' for government guidance, report warns",
+    "topic": "world_news",
+    "src": "BBC Top Stories"
+   },
+   "82020": {
+    "title": "Beau Lamarre-Condon sized up surfboard bag against friend before allegedly murdering Sydney couple, court told",
+    "topic": "world_news",
+    "src": "The Guardian World"
+   },
+   "78231": {
+    "title": "Russian drones slam a southern Ukraine city after Kyiv's 1,000-drone weekend barrage",
+    "topic": "world_news",
+    "src": "AP News World"
+   },
+   "80849": {
+    "title": "Nazi jokes and \u2018cum trophies\u2019: meet the Texas gunfluencer who could soon represent Uvalde",
+    "topic": "us_news",
+    "src": "Guardian US (full text)"
+   },
+   "79916": {
+    "title": "'I have never felt heat like that' - a survivor on watching 33 cellmates die in Nigeria",
+    "topic": "world_news",
+    "src": "BBC World"
+   },
+   "83683": {
+    "title": "Mamdani plants olive tree with Gaza families",
+    "topic": "world_news",
+    "src": "Al Jazeera"
+   },
+   "84069": {
+    "title": "How Trump Has Disrupted National Parks",
+    "topic": "us_news",
+    "src": "NYT Travel"
+   },
+   "81513": {
+    "title": "Trump faced the sting of cancellation this week.",
+    "topic": "world_news",
+    "src": "NYT Business"
+   },
+   "80730": {
+    "title": "It\u2019s Not the Oscars: U.N. Speakers Love to Ignore Its 15-Minute Rule",
+    "topic": "world_news",
+    "src": "NYT World"
+   },
+   "79603": {
+    "title": "White House launches \u2018Trump TV\u2019 after press bans",
+    "topic": "us_news",
+    "src": "Al Jazeera"
+   },
+   "81560": {
+    "title": "Mississippi police make 2nd arrest in death of Tasia Fortune, seek 3rd suspect",
+    "topic": "us_news",
+    "src": "PBS NewsHour"
+   },
+   "82667": {
+    "title": "Some reporters denied White House access despite judge overturning Trump media ban",
+    "topic": "world_news",
+    "src": "BBC Top Stories"
+   },
+   "80704": {
+    "title": "Judge sets hearing for Venezuelan man shot by ICE and police in Texas release some video from scene",
+    "topic": "us_news",
+    "src": "AP News US"
+   },
+   "80196": {
+    "title": "American power, AI and a walkout - key moments from Trump's UN speech",
+    "topic": "world_news",
+    "src": "BBC Top Stories"
+   },
+   "78196": {
+    "title": "Chancellor vows to stay on for Germany\u2019s \u2018democratic future\u2019 after latest loss to far-right AfD",
+    "topic": "world_news",
+    "src": "Guardian World (full text)"
+   },
+   "82953": {
+    "title": "In Trumpeting His Ballroom Project, Trump Has Used China as an Example",
+    "topic": "world_news",
+    "src": "NYT World"
+   },
+   "80430": {
+    "title": "IMF tells advanced economies to 'bring debt down' as borrowing costs rise",
+    "topic": "world_news",
+    "src": "BBC Top Stories"
+   },
+   "78477": {
+    "title": "Southport killer accused of throwing boiling water mixed with sugar at prison officer",
+    "topic": "world_news",
+    "src": "BBC Top Stories"
+   },
+   "79212": {
+    "title": "ISIL-linked detainees report night raids, extortion, violence at Roj camp",
+    "topic": "world_news",
+    "src": "Al Jazeera"
+   },
+   "78715": {
+    "title": "US TV networks suspend White House pool coverage over Trump media ban",
+    "topic": "us_news",
+    "src": "Guardian US (full text)"
+   },
+   "82253": {
+    "title": "Alarm bells sound in Brussels as EU sales of Chinese hybrid cars rocket",
+    "topic": "world_news",
+    "src": "The Guardian World"
+   },
+   "78772": {
+    "title": "Two Killed in Helicopter Crash While Fighting Yosemite Wildfire",
+    "topic": "us_news",
+    "src": "NYT US"
+   },
+   "78179": {
+    "title": "What Philly can \u2013 and can\u2019t \u2013 do to reduce the number of people killed in car crashes",
+    "topic": "us_news",
+    "src": "The Conversation US"
+   },
+   "78545": {
+    "title": "World leaders in New York to grapple with climate. Fuel prices, AI and disasters complicate things - Boston Herald",
+    "topic": "world_news",
+    "src": "Google News: Home Solar"
+   },
+   "83035": {
+    "title": "Jerusalem Daily: Ben-Gvir sets out bid to become defence minister",
+    "topic": "world_news",
+    "src": "Al Jazeera"
+   },
+   "80201": {
+    "title": "Brazil\u2019s Lula: Gaza\u2019s \u2018pain and trauma\u2019 will last generations",
+    "topic": "world_news",
+    "src": "Al Jazeera"
+   },
+   "79116": {
+    "title": "Italy\u2019s Prisons Were Overcrowded. Then They Overheated.",
+    "topic": "world_news",
+    "src": "NYT World"
+   },
+   "78489": {
+    "title": "Jerusalem Daily: Ben-Gvir demands death penalty for Palestinian who killed",
+    "topic": "world_news",
+    "src": "Al Jazeera"
+   },
+   "80735": {
+    "title": "Ukraine's Zelenskyy proposes energy truce with Russia during meeting with Trump",
+    "topic": "world_news",
+    "src": "NPR World"
+   },
+   "80210": {
+    "title": "US signs \u2018tremendous\u2019 Arctic security deal with Denmark, Greenland",
+    "topic": "world_news",
+    "src": "Al Jazeera"
+   },
+   "81870": {
+    "title": "Epstein\u2019s Accountant and Lawyer Are Said to Be Under Federal Investigation",
+    "topic": "us_news",
+    "src": "NYT Business"
+   },
+   "83577": {
+    "title": "Friday briefing: How a \u200bgrassroots \u200bfilm \u200bis \u200bturning \u200bclimate anxiety \u200binto \u200baction",
+    "topic": "world_news",
+    "src": "Guardian World (full text)"
+   },
+   "81572": {
+    "title": "Orkney island welcomes first baby in more than three decades",
+    "topic": "world_news",
+    "src": "BBC Top Stories"
+   },
+   "80119": {
+    "title": "Macron Criticizes Israel and Russia in Final U.N. Speech as France\u2019s President",
+    "topic": "world_news",
+    "src": "NYT World"
+   },
+   "83644": {
+    "title": "A Russian Software Company Duped the Secret Service, U.S. Prosecutors Say",
+    "topic": "world_news",
+    "src": "NYT World"
+   },
+   "78481": {
+    "title": "Katya Adler: Merz's political crisis threatens Germany's obsession with stability",
+    "topic": "world_news",
+    "src": "BBC Top Stories"
+   },
+   "79094": {
+    "title": "US strikes on alleged drug boats may be \u2018crimes against humanity\u2019, UN says",
+    "topic": "world_news",
+    "src": "Al Jazeera"
+   },
+   "78249": {
+    "title": "The AfD thrives in the absence of mainstream parties that speak to people\u2019s daily lives",
+    "topic": "world_news",
+    "src": "Guardian World (full text)"
+   },
+   "80684": {
+    "title": "Pakistan\u2019s new drone deal is with Trump-backed firm also selling to India",
+    "topic": "world_news",
+    "src": "Al Jazeera"
+   },
+   "78366": {
+    "title": "CNN, MS NOW and Politico to Sue Trump Administration Over White House Access",
+    "topic": "us_news",
+    "src": "NYT Business"
+   },
+   "83396": {
+    "title": "Canada prosecutors drop charges against two in Toronto gold heist",
+    "topic": "us_news",
+    "src": "BBC US & Canada"
+   },
+   "82727": {
+    "title": "Rick Wakeman performs piano concert to 150 rescued moon bears in Vietnam",
+    "topic": "world_news",
+    "src": "Guardian World (full text)"
+   },
+   "78188": {
+    "title": "CNN, MS Now and Politico sue Trump after being blocked from White House",
+    "topic": "us_news",
+    "src": "Guardian US (full text)"
+   },
+   "78765": {
+    "title": "Bush and Cornyn Leave Out Paxton as They Raise Cash for Senate Candidates",
+    "topic": "us_news",
+    "src": "NYT US"
+   },
+   "79757": {
+    "title": "Republican calls for Senate investigation of Trump Jr wedding paid for by Russian oligarch",
+    "topic": "us_news",
+    "src": "Guardian US (full text)"
+   },
+   "83170": {
+    "title": "Federal judge blasts ICE over \"inhumane\" NYC detention conditions",
+    "topic": "world_news",
+    "src": "Axios Top"
+   },
+   "78478": {
+    "title": "BBC removes 11 Mitchell and Webb comedy sketches from iPlayer",
+    "topic": "world_news",
+    "src": "BBC Top Stories"
+   },
+   "79752": {
+    "title": "Mississippi grand jury decides not to charge anyone in death of Nolan Wells",
+    "topic": "us_news",
+    "src": "Guardian US (full text)"
+   },
+   "80619": {
+    "title": "Chris Mason: In the room with the president and the prime minister",
+    "topic": "world_news",
+    "src": "BBC Top Stories"
+   },
+   "84092": {
+    "title": "Iran has suggested a deal to reopen the Strait of Hormuz in 7 days",
+    "topic": "world_news",
+    "src": "PBS NewsHour"
+   },
+   "83848": {
+    "title": "Some BBC channels and radio stations 'may well' have to close, director general says",
+    "topic": "world_news",
+    "src": "BBC Top Stories"
+   },
+   "80728": {
+    "title": "The Big Beautiful Bill Is Starting to Bite Before the Election",
+    "topic": "us_news",
+    "src": "NYT US"
+   },
+   "81168": {
+    "title": "How much is UK supporting Saudi Arabia in its war with Iran-backed Houthis?",
+    "topic": "world_news",
+    "src": "Al Jazeera"
+   }
+  }
+ },
+ "labels": {
+  "78014": "not-local",
+  "78037": "not-local",
+  "78123": "borderline",
+  "78133": "local",
+  "78134": "local",
+  "78135": "borderline",
+  "78170": "not-local",
+  "78179": "not-local",
+  "78188": "not-local",
+  "78196": "not-local",
+  "78200": "not-local",
+  "78201": "not-local",
+  "78226": "not-local",
+  "78231": "not-local",
+  "78241": "borderline",
+  "78249": "not-local",
+  "78353": "local",
+  "78357": "local",
+  "78363": "not-local",
+  "78366": "not-local",
+  "78429": "not-local",
+  "78477": "not-local",
+  "78478": "not-local",
+  "78481": "not-local",
+  "78489": "not-local",
+  "78513": "not-local",
+  "78545": "not-local",
+  "78561": "local",
+  "78562": "borderline",
+  "78563": "local",
+  "78564": "borderline",
+  "78565": "local",
+  "78566": "local",
+  "78567": "not-local",
+  "78568": "local",
+  "78569": "local",
+  "78570": "borderline",
+  "78571": "local",
+  "78572": "local",
+  "78573": "local",
+  "78625": "not-local",
+  "78640": "borderline",
+  "78698": "local",
+  "78702": "local",
+  "78715": "not-local",
+  "78716": "not-local",
+  "78737": "local",
+  "78765": "not-local",
+  "78772": "not-local",
+  "78824": "local",
+  "78848": "borderline",
+  "78851": "not-local",
+  "78866": "local",
+  "78867": "borderline",
+  "78873": "local",
+  "78889": "local",
+  "78890": "local",
+  "78891": "local",
+  "78892": "local",
+  "78893": "local",
+  "78894": "local",
+  "78895": "local",
+  "78896": "local",
+  "79004": "not-local",
+  "79015": "not-local",
+  "79016": "not-local",
+  "79025": "local",
+  "79026": "local",
+  "79027": "local",
+  "79067": "not-local",
+  "79094": "not-local",
+  "79097": "not-local",
+  "79116": "not-local",
+  "79152": "borderline",
+  "79179": "not-local",
+  "79191": "not-local",
+  "79212": "not-local",
+  "79239": "not-local",
+  "79243": "not-local",
+  "79325": "local",
+  "79350": "not-local",
+  "79360": "not-local",
+  "79411": "not-local",
+  "79421": "local",
+  "79503": "local",
+  "79560": "local",
+  "79561": "local",
+  "79562": "local",
+  "79603": "not-local",
+  "79605": "not-local",
+  "79613": "local",
+  "79657": "local",
+  "79695": "local",
+  "79703": "borderline",
+  "79704": "local",
+  "79739": "local",
+  "79752": "not-local",
+  "79757": "not-local",
+  "79797": "local",
+  "79804": "local",
+  "79806": "local",
+  "79807": "local",
+  "79852": "not-local",
+  "79907": "not-local",
+  "79916": "not-local",
+  "79918": "local",
+  "79983": "local",
+  "79984": "local",
+  "79985": "local",
+  "79986": "local",
+  "79987": "borderline",
+  "79988": "local",
+  "80027": "not-local",
+  "80091": "borderline",
+  "80106": "not-local",
+  "80119": "not-local",
+  "80145": "local",
+  "80196": "not-local",
+  "80199": "not-local",
+  "80201": "not-local",
+  "80210": "not-local",
+  "80238": "local",
+  "80239": "local",
+  "80240": "borderline",
+  "80241": "borderline",
+  "80242": "local",
+  "80243": "borderline",
+  "80244": "local",
+  "80245": "local",
+  "80272": "not-local",
+  "80338": "not-local",
+  "80351": "not-local",
+  "80367": "not-local",
+  "80392": "borderline",
+  "80397": "not-local",
+  "80430": "not-local",
+  "80469": "local",
+  "80470": "local",
+  "80471": "local",
+  "80472": "local",
+  "80473": "local",
+  "80482": "not-local",
+  "80529": "not-local",
+  "80590": "local",
+  "80591": "borderline",
+  "80592": "local",
+  "80619": "not-local",
+  "80622": "local",
+  "80652": "local",
+  "80664": "local",
+  "80684": "not-local",
+  "80704": "not-local",
+  "80727": "not-local",
+  "80728": "not-local",
+  "80730": "not-local",
+  "80735": "not-local",
+  "80741": "not-local",
+  "80757": "not-local",
+  "80774": "not-local",
+  "80789": "local",
+  "80790": "local",
+  "80791": "local",
+  "80837": "local",
+  "80849": "not-local",
+  "80856": "local",
+  "80860": "local",
+  "80956": "local",
+  "81122": "local",
+  "81151": "local",
+  "81168": "not-local",
+  "81175": "local",
+  "81191": "borderline",
+  "81196": "not-local",
+  "81247": "borderline",
+  "81264": "borderline",
+  "81295": "not-local",
+  "81351": "borderline",
+  "81352": "local",
+  "81398": "borderline",
+  "81399": "local",
+  "81400": "local",
+  "81513": "not-local",
+  "81560": "not-local",
+  "81572": "not-local",
+  "81585": "not-local",
+  "81622": "local",
+  "81623": "local",
+  "81624": "local",
+  "81625": "local",
+  "81626": "borderline",
+  "81627": "local",
+  "81693": "borderline",
+  "81710": "borderline",
+  "81747": "local",
+  "81748": "local",
+  "81749": "local",
+  "81769": "borderline",
+  "81770": "borderline",
+  "81868": "not-local",
+  "81870": "not-local",
+  "81900": "borderline",
+  "81936": "not-local",
+  "81958": "not-local",
+  "81963": "local",
+  "81964": "local",
+  "81965": "local",
+  "81966": "local",
+  "82020": "not-local",
+  "82022": "not-local",
+  "82046": "local",
+  "82047": "local",
+  "82066": "borderline",
+  "82121": "not-local",
+  "82131": "local",
+  "82132": "local",
+  "82181": "local",
+  "82204": "local",
+  "82215": "local",
+  "82253": "not-local",
+  "82271": "borderline",
+  "82316": "local",
+  "82345": "not-local",
+  "82375": "local",
+  "82452": "local",
+  "82453": "local",
+  "82454": "local",
+  "82455": "local",
+  "82524": "local",
+  "82559": "not-local",
+  "82570": "not-local",
+  "82603": "local",
+  "82659": "not-local",
+  "82663": "not-local",
+  "82667": "not-local",
+  "82684": "local",
+  "82685": "borderline",
+  "82686": "borderline",
+  "82719": "local",
+  "82727": "not-local",
+  "82756": "borderline",
+  "82770": "not-local",
+  "82810": "local",
+  "82811": "local",
+  "82812": "not-local",
+  "82813": "local",
+  "82814": "local",
+  "82875": "not-local",
+  "82878": "not-local",
+  "82953": "not-local",
+  "82976": "borderline",
+  "82977": "borderline",
+  "83023": "not-local",
+  "83029": "not-local",
+  "83035": "not-local",
+  "83042": "not-local",
+  "83078": "not-local",
+  "83084": "local",
+  "83085": "local",
+  "83086": "local",
+  "83087": "local",
+  "83088": "local",
+  "83089": "local",
+  "83090": "not-local",
+  "83113": "not-local",
+  "83170": "not-local",
+  "83185": "not-local",
+  "83227": "local",
+  "83228": "local",
+  "83229": "local",
+  "83231": "not-local",
+  "83279": "not-local",
+  "83309": "local",
+  "83357": "not-local",
+  "83396": "not-local",
+  "83408": "local",
+  "83409": "local",
+  "83410": "local",
+  "83411": "local",
+  "83412": "borderline",
+  "83413": "local",
+  "83414": "borderline",
+  "83434": "not-local",
+  "83443": "not-local",
+  "83473": "local",
+  "83501": "local",
+  "83532": "local",
+  "83543": "local",
+  "83554": "local",
+  "83577": "not-local",
+  "83597": "borderline",
+  "83598": "local",
+  "83600": "local",
+  "83601": "local",
+  "83604": "not-local",
+  "83644": "not-local",
+  "83683": "not-local",
+  "83694": "local",
+  "83848": "not-local",
+  "83867": "local",
+  "83868": "local",
+  "83958": "local",
+  "83959": "local",
+  "84026": "not-local",
+  "84055": "local",
+  "84069": "not-local",
+  "84086": "not-local",
+  "84087": "not-local",
+  "84092": "not-local",
+  "84134": "borderline"
+ }
+}

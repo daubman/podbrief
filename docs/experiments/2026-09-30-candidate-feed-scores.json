@@ -1,0 +1,116 @@
+{
+  "MakeUseOf": {
+    "feed_items": 10,
+    "in_window": 10,
+    "stage1_survivors": 9,
+    "scored": 9,
+    "median": 0.4,
+    "mean": 0.44,
+    "sample_titles": [
+      "Everyone worries about overnight charging, but this is much worse for ",
+      "Samsung gives you two of every app, and these are the ones I delete on",
+      "I tried the Galaxy Z Fold 8 naked, and it clicked the moment I added m",
+      "These are the apps that made my Android eReader better than a Kindle",
+      "Apple Watch finally has the fitness score Galaxy and Pixel users have "
+    ]
+  },
+  "Pocket-lint": {
+    "feed_items": 10,
+    "in_window": 10,
+    "stage1_survivors": 10,
+    "scored": 10,
+    "median": 0.45,
+    "mean": 0.47,
+    "sample_titles": [
+      "I found out why my new TV has a weird blue USB port",
+      "There's a new 4K UHD Blu-ray player in town, and it doesn't cost a for",
+      "Apple TV's October lineup features its best movie and TV show yet",
+      "A new Apple TV 4K could finally launch this October",
+      "Your USB-C port has an expiration date"
+    ]
+  },
+  "Android Police": {
+    "feed_items": 10,
+    "in_window": 10,
+    "stage1_survivors": 9,
+    "scored": 9,
+    "median": 0.5,
+    "mean": 0.53,
+    "sample_titles": [
+      "Bad news if you're waiting for the Galaxy S27, prices could go up agai",
+      "Stop tapping through Google Maps: these simple tricks will improve you",
+      "My Pixel 11 is failing at Tap to Pay one time out of five, and I can't",
+      "Skip the Galaxy SmartTag 3, and get the Android-compatible Moto Tag 2 ",
+      "I turned my phone's camera cutout into a shortcut hub; now I use it co"
+    ]
+  },
+  "Android Authority": {
+    "feed_items": 80,
+    "in_window": 80,
+    "stage1_survivors": 74,
+    "scored": 74,
+    "median": 0.5,
+    "mean": 0.52,
+    "sample_titles": [
+      "Samsung\u2019s smart glasses just took their next step toward launch",
+      "This camera company is taking over Google Photos\u2019 Print Store",
+      "Apple Music is giving its Android app the glow up it desperately neede",
+      "Google maps out transition plan to replace Gemini Gems with Skills",
+      "Play Store premium gaming listings are really starting to take shape"
+    ]
+  },
+  "CNX Software": {
+    "feed_items": 32,
+    "in_window": 6,
+    "stage1_survivors": 6,
+    "scored": 6,
+    "median": 0.47,
+    "mean": 0.49,
+    "sample_titles": [
+      "OpenArm 2.0 \u2013 An open-source 7-DOF robot arm with QDD joints, bilatera",
+      "ESP32-C5 devkit features 3.5-inch touch LCD, optional camera and batte",
+      "NXP FRDM-IMXRT1186 development board features i.MX RT1186 crossover MC",
+      "Walnut Pi CM2 \u2013 A cheaper Raspberry Pi CM5 alternative based on Allwin",
+      "Critical Link MitySOM-AM62x/A/P \u2013 TI Sitara AM62 SO-DIMM SoMs for edge"
+    ]
+  },
+  "selfh.st": {
+    "feed_items": 25,
+    "in_window": 0,
+    "stage1_survivors": 0,
+    "scored": 0,
+    "median": null,
+    "mean": null,
+    "sample_titles": []
+  },
+  "Linuxiac": {
+    "feed_items": 10,
+    "in_window": 10,
+    "stage1_survivors": 10,
+    "scored": 10,
+    "median": 0.45,
+    "mean": 0.5,
+    "sample_titles": [
+      "OpenTofu 1.13 IaC Tool Brings Windows ARM64 Support, Smarter Planning",
+      "Mozilla Thunderbird 157 Fixes 100% CPU Usage, OpenPGP, and IMAP Issues",
+      "Qt 6.12 LTS Released With QML Hot Reload, GPU-Accelerated CanvasPainte",
+      "Audacity 4.0.1 Audio Editor Fixes Project Corruption, Linux AppImage I",
+      "Tcl/Tk 9.1 Released With Screen Reader Support and RTL Text"
+    ]
+  },
+  "It's FOSS": {
+    "feed_items": 15,
+    "in_window": 7,
+    "stage1_survivors": 7,
+    "scored": 7,
+    "median": 0.5,
+    "mean": 0.55,
+    "sample_titles": [
+      "Local AI Weekly #4: The Fine Print of Running AI Locally",
+      "Microsoft Has Made WSL Containers Available to Everyone",
+      "The Netherlands Picked NixOS. France Was Already Using It",
+      "openSUSE Leap is The Immutable Distro Now, Leap Micro is Out",
+      "Firefox in a New Skin! Nova Redesign Has Become The Default"
+    ]
+  }
+}
